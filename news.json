@@ -1,43 +1,65 @@
 {
-  "lastUpdate": "2026-11-28T21:38:39.996Z",
+  "lastUpdate": "2026-11-29T02:56:14.078Z",
   "news": [
     {
-      "title": "Unai Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-11-28T21:28:43.000Z",
-      "excerpt": "Unai Emery is adamant Aston Villa are going in the right direction, but said he is \"a little bit worried\" about another lead thrown away in ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50624953/unai-emery-aston-villa-ipswich",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752623_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Real Madrid to sign Liverpool's Alexis Mac Allister?",
-      "league": "Premier League",
-      "time": "1h ago",
-      "published": "2026-11-28T20:25:23.000Z",
-      "excerpt": "Liverpool and Argentina midfielder Alexis Mac Allister is reportedly linked to a move to Real Madrid. Transfer Talk has the latest.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752603_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Atlético Madrid overcome Elche for ninth win in 10 La Liga games",
+      "title": "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
       "league": "La Liga",
-      "time": "1h ago",
-      "published": "2026-11-28T20:04:37.000Z",
-      "excerpt": "In-form Atlético Madrid overcame energetic Elche 3-2 for a ninth win in 10 LaLiga games.",
+      "time": "0h ago",
+      "published": "2026-11-29T02:13:22.000Z",
+      "excerpt": "José Mourinho urged journalists not to \"invent\" stories about Vinícius Júnior after he was whistled by fans.",
       "source": "ESPN",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401882793",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752574_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752719_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Burley: Man United players are weak",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-11-28T23:07:10.000Z",
+      "excerpt": "Craig Burley discusses Manchester United's 4-0 loss to Brentford in the Premier League.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50626133/man-united-players-weak",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Leboeuf: There are no leaders stepping up at Chelsea",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-11-28T23:06:52.000Z",
+      "excerpt": "Frank Leboeuf discusses what needs to change at Chelsea after their 3-2 loss to Nottingham Forest in the Premier League. ",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50626046/there-no-leaders-stepping-chelsea",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Leboeuf_There_are_no_leaders_stepping_up_at_Chelsea_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Leboeuf_There_are_no_leaders_stepping_up_at_Chelsea_20261128_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Did José Mourinho get the lineup wrong for Real Madrid?",
+      "league": "La Liga",
+      "time": "4h ago",
+      "published": "2026-11-28T22:33:37.000Z",
+      "excerpt": "The ESPN FC crew discuss Real Madrid's 2-1 loss to Deportivo Alavés in LaLiga.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Senny Mayulu and Ousmane Dembélé strike as PSG ease past Lorient",
+      "league": "Ligue 1",
+      "time": "5h ago",
+      "published": "2026-11-28T21:51:52.000Z",
+      "excerpt": "Paris Saint-Germain saw off Lorient 2-0 at Parc des Princes to close out a ninth straight Ligue 1 win.",
+      "source": "ESPN",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401876387",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752630_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Joshua Kimmich sent off as Bayern Munich held to goalless draw by Hamburg",
       "league": "Bundesliga",
-      "time": "4h ago",
+      "time": "9h ago",
       "published": "2026-11-28T17:13:10.000Z",
       "excerpt": "Joshua Kimmich was sent off for a hair-pull as Bayern Munich were held to a 0-0 draw by Hamburg SV on Saturday.",
       "source": "ESPN",
@@ -48,7 +70,7 @@
     {
       "title": "Bayern Munich's Joshua Kimmich sent off for hair-pull",
       "league": "Bundesliga",
-      "time": "5h ago",
+      "time": "10h ago",
       "published": "2026-11-28T16:36:41.000Z",
       "excerpt": "Bayern Munich captain Joshua Kimmich was sent off for pulling an opponent's hair during the Bundesliga goalless draw at Hamburg SV on Saturd",
       "source": "ESPN",
@@ -109,17 +131,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50584788/psg-luis-enrique-injuries-desire-doue-khvicha-kvaratskhelia",
       "image": "https://a.espncdn.com/photo/2026/1124/r1750714_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Paris Saint-Germain drop one of this season's best kits in latest Jordan collab",
-      "league": "Ligue 1",
-      "time": "24/11/2026",
-      "published": "2026-11-24T13:21:57.000Z",
-      "excerpt": "Three months into the season, Paris Saint-Germain finally unveiled their 2026-27 third kit in collaboration with the Jordan brand. It was wo",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50581189/psg-kit-nike-jordan-champions-league",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750534_1296x729_16-9.jpg",
       "category": "football"
     }
   ]
