@@ -1,10 +1,32 @@
 {
-  "lastUpdate": "2026-11-29T02:56:14.078Z",
+  "lastUpdate": "2026-11-29T13:09:55.385Z",
   "news": [
+    {
+      "title": "Premier League live updates: Liverpool at Everton for 249th Merseyside derby",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2026-11-29T12:45:07.000Z",
+      "excerpt": "Everton take on Liverpool in the first Merseyside derby of the Premier League season, kicking off another busy day of soccer across Europe.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752884_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Manchester United eye move for defender Calvin Bassey",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-11-29T09:57:40.000Z",
+      "excerpt": "Manchester United's path to signing Fulham Calvin Bassey looks clear as they try to strengthen their defense in January. Transfer Talk has t",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752856_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
       "league": "La Liga",
-      "time": "0h ago",
+      "time": "10h ago",
       "published": "2026-11-29T02:13:22.000Z",
       "excerpt": "José Mourinho urged journalists not to \"invent\" stories about Vinícius Júnior after he was whistled by fans.",
       "source": "ESPN",
@@ -13,31 +35,9 @@
       "category": "football"
     },
     {
-      "title": "Burley: Man United players are weak",
-      "league": "Premier League",
-      "time": "3h ago",
-      "published": "2026-11-28T23:07:10.000Z",
-      "excerpt": "Craig Burley discusses Manchester United's 4-0 loss to Brentford in the Premier League.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50626133/man-united-players-weak",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Leboeuf: There are no leaders stepping up at Chelsea",
-      "league": "Premier League",
-      "time": "3h ago",
-      "published": "2026-11-28T23:06:52.000Z",
-      "excerpt": "Frank Leboeuf discusses what needs to change at Chelsea after their 3-2 loss to Nottingham Forest in the Premier League. ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50626046/there-no-leaders-stepping-chelsea",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Leboeuf_There_are_no_leaders_stepping_up_at_Chelsea_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Leboeuf_There_are_no_leaders_stepping_up_at_Chelsea_20261128_GLOBAL.jpg",
-      "category": "football"
-    },
-    {
       "title": "Did José Mourinho get the lineup wrong for Real Madrid?",
       "league": "La Liga",
-      "time": "4h ago",
+      "time": "14h ago",
       "published": "2026-11-28T22:33:37.000Z",
       "excerpt": "The ESPN FC crew discuss Real Madrid's 2-1 loss to Deportivo Alavés in LaLiga.",
       "source": "ESPN",
@@ -48,7 +48,7 @@
     {
       "title": "Senny Mayulu and Ousmane Dembélé strike as PSG ease past Lorient",
       "league": "Ligue 1",
-      "time": "5h ago",
+      "time": "15h ago",
       "published": "2026-11-28T21:51:52.000Z",
       "excerpt": "Paris Saint-Germain saw off Lorient 2-0 at Parc des Princes to close out a ninth straight Ligue 1 win.",
       "source": "ESPN",
@@ -59,7 +59,7 @@
     {
       "title": "Joshua Kimmich sent off as Bayern Munich held to goalless draw by Hamburg",
       "league": "Bundesliga",
-      "time": "9h ago",
+      "time": "19h ago",
       "published": "2026-11-28T17:13:10.000Z",
       "excerpt": "Joshua Kimmich was sent off for a hair-pull as Bayern Munich were held to a 0-0 draw by Hamburg SV on Saturday.",
       "source": "ESPN",
@@ -70,7 +70,7 @@
     {
       "title": "Bayern Munich's Joshua Kimmich sent off for hair-pull",
       "league": "Bundesliga",
-      "time": "10h ago",
+      "time": "20h ago",
       "published": "2026-11-28T16:36:41.000Z",
       "excerpt": "Bayern Munich captain Joshua Kimmich was sent off for pulling an opponent's hair during the Bundesliga goalless draw at Hamburg SV on Saturd",
       "source": "ESPN",
