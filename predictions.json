@@ -1,157 +1,11 @@
 {
-  "date": "2026-11-30",
-  "lastUpdate": "2026-11-30T15:09:05.953Z",
-  "predictionGenerated": "2026-11-30T15:09:05.953Z",
-  "dataTimestamp": "2026-11-30T15:09:03.019Z",
+  "date": "2026-12-01",
+  "lastUpdate": "2026-12-01T06:39:11.918Z",
+  "predictionGenerated": "2026-12-01T06:39:11.918Z",
+  "dataTimestamp": "2026-12-01T06:39:09.065Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:33+tomorrow:1+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:1+tomorrow:10+upcoming:30+fixtures:60)",
   "matches": [
-    {
-      "id": "pt.1:2026-11-30:Casa Pia AC:Sporting Clube de Braga",
-      "slug": "casa-pia-ac-vs-sporting-clube-de-braga-prediction",
-      "utcDate": "2026-11-30T15:00:00Z",
-      "date": "2026-11-30",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "0h to kickoff",
-      "home": "Casa Pia AC",
-      "away": "Sporting Clube de Braga",
-      "league": "Primeira Liga",
-      "code": "PPL",
-      "flag": "🇵🇹",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 47,
-      "odds": "2.02",
-      "value": "+0%",
-      "probs": {
-        "home": 47,
-        "draw": 24,
-        "away": 29
-      },
-      "xg": {
-        "home": "1.50",
-        "away": "1.12",
-        "total": "2.62"
-      },
-      "doubleChance": {
-        "12": 76,
-        "1X": 71,
-        "X2": 53
-      },
-      "overUnder": {
-        "over2_5": 49,
-        "under2_5": 51,
-        "oddsOver": "1.94",
-        "oddsUnder": "1.86"
-      },
-      "btts": {
-        "yes": 51,
-        "no": 49
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 12
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 12
-        },
-        {
-          "score": "1-1",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 9
-        }
-      ],
-      "asianHandicap": "Home -0.50",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Casa Pia AC vs Sporting Clube de Braga: Dixon-Coles P(H)47% D24% A29% • xG 1.50-1.12 • most likely score 1-0 (12%) • Home Win confidence 47% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "pt.1:2026-11-30:Sport Lisboa e Benfica:FC Famalicão",
-      "slug": "sport-lisboa-e-benfica-vs-fc-famalicao-prediction",
-      "utcDate": "2026-11-30T15:00:00Z",
-      "date": "2026-11-30",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "0h to kickoff",
-      "home": "Sport Lisboa e Benfica",
-      "away": "FC Famalicão",
-      "league": "Primeira Liga",
-      "code": "PPL",
-      "flag": "🇵🇹",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 81,
-      "odds": "1.18",
-      "value": "+15%",
-      "probs": {
-        "home": 81,
-        "draw": 12,
-        "away": 7
-      },
-      "xg": {
-        "home": "2.68",
-        "away": "0.63",
-        "total": "3.31"
-      },
-      "doubleChance": {
-        "12": 88,
-        "1X": 93,
-        "X2": 19
-      },
-      "overUnder": {
-        "over2_5": 63,
-        "under2_5": 37,
-        "oddsOver": "1.51",
-        "oddsUnder": "2.57"
-      },
-      "btts": {
-        "yes": 43,
-        "no": 57
-      },
-      "correctScore": {
-        "score": "2-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "2-0",
-          "prob": 13
-        },
-        {
-          "score": "3-0",
-          "prob": 12
-        },
-        {
-          "score": "1-0",
-          "prob": 11
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Sport Lisboa e Benfica vs FC Famalicão: Dixon-Coles P(H)81% D12% A7% • xG 2.68-0.63 • most likely score 2-0 (13%) • Home Win confidence 81% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
     {
       "id": "401879221",
       "slug": "coventry-city-vs-ipswich-town-prediction",
@@ -159,7 +13,7 @@
       "date": "2026-12-01",
       "time": "20:00",
       "precise": "20:00 UTC • 21:00 CET",
-      "countdown": "28h to kickoff",
+      "countdown": "13h to kickoff",
       "home": "Coventry City",
       "away": "Ipswich Town",
       "league": "Premier League",
@@ -226,670 +80,13 @@
       "locked": false
     },
     {
-      "id": "en.1:2026-12-02:AFC Bournemouth:Brighton & Hove Albion FC",
-      "slug": "afc-bournemouth-vs-brighton-hove-albion-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 91,
-      "odds": "1.04",
-      "value": "+21%",
-      "probs": {
-        "home": 91,
-        "draw": 6,
-        "away": 3
-      },
-      "xg": {
-        "home": "3.57",
-        "away": "0.47",
-        "total": "4.04"
-      },
-      "doubleChance": {
-        "12": 94,
-        "1X": 97,
-        "X2": 9
-      },
-      "overUnder": {
-        "over2_5": 75,
-        "under2_5": 25,
-        "oddsOver": "1.27",
-        "oddsUnder": "3.80"
-      },
-      "btts": {
-        "yes": 36,
-        "no": 64
-      },
-      "correctScore": {
-        "score": "3-0",
-        "prob": 14
-      },
-      "topScores": [
-        {
-          "score": "3-0",
-          "prob": 14
-        },
-        {
-          "score": "4-0",
-          "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 12
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "AFC Bournemouth vs Brighton & Hove Albion: Dixon-Coles P(H)91% D6% A3% • xG 3.57-0.47 • most likely score 3-0 (14%) • Home Win confidence 91% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Newcastle United FC:Manchester United FC",
-      "slug": "newcastle-united-vs-manchester-united-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 81,
-      "odds": "1.17",
-      "value": "+16%",
-      "probs": {
-        "home": 81,
-        "draw": 11,
-        "away": 7
-      },
-      "xg": {
-        "home": "2.98",
-        "away": "0.77",
-        "total": "3.75"
-      },
-      "doubleChance": {
-        "12": 89,
-        "1X": 93,
-        "X2": 19
-      },
-      "overUnder": {
-        "over2_5": 71,
-        "under2_5": 29,
-        "oddsOver": "1.34",
-        "oddsUnder": "3.28"
-      },
-      "btts": {
-        "yes": 50,
-        "no": 50
-      },
-      "correctScore": {
-        "score": "2-0",
-        "prob": 11
-      },
-      "topScores": [
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "3-0",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 8
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Newcastle United vs Manchester United: Dixon-Coles P(H)81% D11% A7% • xG 2.98-0.77 • most likely score 2-0 (11%) • Home Win confidence 81% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Manchester City FC:Leeds United FC",
-      "slug": "manchester-city-vs-leeds-united-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 89,
-      "odds": "1.06",
-      "value": "+20%",
-      "probs": {
-        "home": 89,
-        "draw": 8,
-        "away": 3
-      },
-      "xg": {
-        "home": "3.11",
-        "away": "0.40",
-        "total": "3.51"
-      },
-      "doubleChance": {
-        "12": 92,
-        "1X": 97,
-        "X2": 11
-      },
-      "overUnder": {
-        "over2_5": 67,
-        "under2_5": 33,
-        "oddsOver": "1.42",
-        "oddsUnder": "2.88"
-      },
-      "btts": {
-        "yes": 31,
-        "no": 69
-      },
-      "correctScore": {
-        "score": "3-0",
-        "prob": 16
-      },
-      "topScores": [
-        {
-          "score": "3-0",
-          "prob": 16
-        },
-        {
-          "score": "2-0",
-          "prob": 15
-        },
-        {
-          "score": "4-0",
-          "prob": 12
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Manchester City vs Leeds United: Dixon-Coles P(H)89% D8% A3% • xG 3.11-0.40 • most likely score 3-0 (16%) • Home Win confidence 89% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Coventry City FC:Ipswich Town FC",
-      "slug": "coventry-city-vs-ipswich-town-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 57,
-      "odds": "1.68",
-      "value": "+3%",
-      "probs": {
-        "home": 57,
-        "draw": 20,
-        "away": 24
-      },
-      "xg": {
-        "home": "2.09",
-        "away": "1.28",
-        "total": "3.37"
-      },
-      "doubleChance": {
-        "12": 80,
-        "1X": 76,
-        "X2": 43
-      },
-      "overUnder": {
-        "over2_5": 65,
-        "under2_5": 35,
-        "oddsOver": "1.46",
-        "oddsUnder": "2.71"
-      },
-      "btts": {
-        "yes": 63,
-        "no": 37
-      },
-      "correctScore": {
-        "score": "2-1",
-        "prob": 10
-      },
-      "topScores": [
-        {
-          "score": "2-1",
-          "prob": 10
-        },
-        {
-          "score": "1-1",
-          "prob": 8
-        },
-        {
-          "score": "1-0",
-          "prob": 8
-        }
-      ],
-      "asianHandicap": "Home -0.75",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Coventry City vs Ipswich Town: Dixon-Coles P(H)57% D20% A24% • xG 2.09-1.28 • most likely score 2-1 (10%) • Home Win confidence 57% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Brentford FC:Arsenal FC",
-      "slug": "brentford-vs-arsenal-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 48,
-      "odds": "1.97",
-      "value": "+0%",
-      "probs": {
-        "home": 24,
-        "draw": 28,
-        "away": 48
-      },
-      "xg": {
-        "home": "0.77",
-        "away": "1.24",
-        "total": "2.01"
-      },
-      "doubleChance": {
-        "12": 72,
-        "1X": 52,
-        "X2": 76
-      },
-      "overUnder": {
-        "over2_5": 33,
-        "under2_5": 67,
-        "oddsOver": "2.88",
-        "oddsUnder": "1.42"
-      },
-      "btts": {
-        "yes": 37,
-        "no": 63
-      },
-      "correctScore": {
-        "score": "0-1",
-        "prob": 18
-      },
-      "topScores": [
-        {
-          "score": "0-1",
-          "prob": 18
-        },
-        {
-          "score": "0-0",
-          "prob": 12
-        },
-        {
-          "score": "1-1",
-          "prob": 12
-        }
-      ],
-      "asianHandicap": "Away +0.50",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Brentford vs Arsenal: Dixon-Coles P(H)24% D28% A48% • xG 0.77-1.24 • most likely score 0-1 (18%) • Away Win confidence 48% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Aston Villa FC:Everton FC",
-      "slug": "aston-villa-vs-everton-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 73,
-      "odds": "1.31",
-      "value": "+11%",
-      "probs": {
-        "home": 73,
-        "draw": 17,
-        "away": 10
-      },
-      "xg": {
-        "home": "2.09",
-        "away": "0.60",
-        "total": "2.69"
-      },
-      "doubleChance": {
-        "12": 83,
-        "1X": 90,
-        "X2": 27
-      },
-      "overUnder": {
-        "over2_5": 50,
-        "under2_5": 50,
-        "oddsOver": "1.90",
-        "oddsUnder": "1.90"
-      },
-      "btts": {
-        "yes": 39,
-        "no": 61
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 15
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 15
-        },
-        {
-          "score": "2-0",
-          "prob": 15
-        },
-        {
-          "score": "3-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.5",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Aston Villa vs Everton: Dixon-Coles P(H)73% D17% A10% • xG 2.09-0.60 • most likely score 1-0 (15%) • Home Win confidence 73% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Chelsea FC:Crystal Palace FC",
-      "slug": "chelsea-vs-crystal-palace-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 91,
-      "odds": "1.05",
-      "value": "+20%",
-      "probs": {
-        "home": 91,
-        "draw": 6,
-        "away": 3
-      },
-      "xg": {
-        "home": "4.20",
-        "away": "0.76",
-        "total": "4.96"
-      },
-      "doubleChance": {
-        "12": 94,
-        "1X": 97,
-        "X2": 9
-      },
-      "overUnder": {
-        "over2_5": 85,
-        "under2_5": 15,
-        "oddsOver": "1.12",
-        "oddsUnder": "6.33"
-      },
-      "btts": {
-        "yes": 52,
-        "no": 48
-      },
-      "correctScore": {
-        "score": "4-0",
-        "prob": 10
-      },
-      "topScores": [
-        {
-          "score": "4-0",
-          "prob": 10
-        },
-        {
-          "score": "3-0",
-          "prob": 10
-        },
-        {
-          "score": "5-0",
-          "prob": 9
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Chelsea vs Crystal Palace: Dixon-Coles P(H)91% D6% A3% • xG 4.20-0.76 • most likely score 4-0 (10%) • Home Win confidence 91% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Hull City AFC:Nottingham Forest FC",
-      "slug": "hull-city-a-vs-nottingham-forest-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Hull City A",
-      "away": "Nottingham Forest",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 45,
-      "odds": "2.10",
-      "value": "+0%",
-      "probs": {
-        "home": 29,
-        "draw": 26,
-        "away": 45
-      },
-      "xg": {
-        "home": "0.95",
-        "away": "1.28",
-        "total": "2.23"
-      },
-      "doubleChance": {
-        "12": 74,
-        "1X": 55,
-        "X2": 71
-      },
-      "overUnder": {
-        "over2_5": 38,
-        "under2_5": 62,
-        "oddsOver": "2.50",
-        "oddsUnder": "1.53"
-      },
-      "btts": {
-        "yes": 43,
-        "no": 57
-      },
-      "correctScore": {
-        "score": "0-1",
-        "prob": 15
-      },
-      "topScores": [
-        {
-          "score": "0-1",
-          "prob": 15
-        },
-        {
-          "score": "1-1",
-          "prob": 12
-        },
-        {
-          "score": "1-0",
-          "prob": 11
-        }
-      ],
-      "asianHandicap": "Away +0.25",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Hull City A vs Nottingham Forest: Dixon-Coles P(H)29% D26% A45% • xG 0.95-1.28 • most likely score 0-1 (15%) • Away Win confidence 45% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-02:Liverpool FC:Sunderland AFC",
-      "slug": "liverpool-vs-sunderland-a-prediction",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
-      "home": "Liverpool",
-      "away": "Sunderland A",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 96,
-      "odds": "1.01",
-      "value": "+23%",
-      "probs": {
-        "home": 96,
-        "draw": 3,
-        "away": 1
-      },
-      "xg": {
-        "home": "4.20",
-        "away": "0.30",
-        "total": "4.50"
-      },
-      "doubleChance": {
-        "12": 97,
-        "1X": 97,
-        "X2": 4
-      },
-      "overUnder": {
-        "over2_5": 80,
-        "under2_5": 20,
-        "oddsOver": "1.19",
-        "oddsUnder": "4.75"
-      },
-      "btts": {
-        "yes": 25,
-        "no": 75
-      },
-      "correctScore": {
-        "score": "4-0",
-        "prob": 17
-      },
-      "topScores": [
-        {
-          "score": "4-0",
-          "prob": 17
-        },
-        {
-          "score": "3-0",
-          "prob": 16
-        },
-        {
-          "score": "5-0",
-          "prob": 14
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Liverpool vs Sunderland A: Dixon-Coles P(H)96% D3% A1% • xG 4.20-0.30 • most likely score 4-0 (17%) • Home Win confidence 96% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
       "id": "en.1:2026-12-02:Tottenham Hotspur FC:Fulham FC",
       "slug": "tottenham-hotspur-vs-fulham-prediction",
       "utcDate": "2026-12-02T15:00:00Z",
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "47h to kickoff",
+      "countdown": "32h to kickoff",
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "league": "Premier League",
@@ -956,13 +153,670 @@
       "locked": false
     },
     {
+      "id": "en.1:2026-12-02:Liverpool FC:Sunderland AFC",
+      "slug": "liverpool-vs-sunderland-a-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Liverpool",
+      "away": "Sunderland A",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 96,
+      "odds": "1.01",
+      "value": "+23%",
+      "probs": {
+        "home": 96,
+        "draw": 3,
+        "away": 1
+      },
+      "xg": {
+        "home": "4.20",
+        "away": "0.30",
+        "total": "4.50"
+      },
+      "doubleChance": {
+        "12": 97,
+        "1X": 97,
+        "X2": 4
+      },
+      "overUnder": {
+        "over2_5": 80,
+        "under2_5": 20,
+        "oddsOver": "1.19",
+        "oddsUnder": "4.75"
+      },
+      "btts": {
+        "yes": 25,
+        "no": 75
+      },
+      "correctScore": {
+        "score": "4-0",
+        "prob": 17
+      },
+      "topScores": [
+        {
+          "score": "4-0",
+          "prob": 17
+        },
+        {
+          "score": "3-0",
+          "prob": 16
+        },
+        {
+          "score": "5-0",
+          "prob": 14
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Liverpool vs Sunderland A: Dixon-Coles P(H)96% D3% A1% • xG 4.20-0.30 • most likely score 4-0 (17%) • Home Win confidence 96% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Hull City AFC:Nottingham Forest FC",
+      "slug": "hull-city-a-vs-nottingham-forest-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Hull City A",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 45,
+      "odds": "2.10",
+      "value": "+0%",
+      "probs": {
+        "home": 29,
+        "draw": 26,
+        "away": 45
+      },
+      "xg": {
+        "home": "0.95",
+        "away": "1.28",
+        "total": "2.23"
+      },
+      "doubleChance": {
+        "12": 74,
+        "1X": 55,
+        "X2": 71
+      },
+      "overUnder": {
+        "over2_5": 38,
+        "under2_5": 62,
+        "oddsOver": "2.50",
+        "oddsUnder": "1.53"
+      },
+      "btts": {
+        "yes": 43,
+        "no": 57
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 15
+        },
+        {
+          "score": "1-1",
+          "prob": 12
+        },
+        {
+          "score": "1-0",
+          "prob": 11
+        }
+      ],
+      "asianHandicap": "Away +0.25",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Hull City A vs Nottingham Forest: Dixon-Coles P(H)29% D26% A45% • xG 0.95-1.28 • most likely score 0-1 (15%) • Away Win confidence 45% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Chelsea FC:Crystal Palace FC",
+      "slug": "chelsea-vs-crystal-palace-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 91,
+      "odds": "1.05",
+      "value": "+20%",
+      "probs": {
+        "home": 91,
+        "draw": 6,
+        "away": 3
+      },
+      "xg": {
+        "home": "4.20",
+        "away": "0.76",
+        "total": "4.96"
+      },
+      "doubleChance": {
+        "12": 94,
+        "1X": 97,
+        "X2": 9
+      },
+      "overUnder": {
+        "over2_5": 85,
+        "under2_5": 15,
+        "oddsOver": "1.12",
+        "oddsUnder": "6.33"
+      },
+      "btts": {
+        "yes": 52,
+        "no": 48
+      },
+      "correctScore": {
+        "score": "4-0",
+        "prob": 10
+      },
+      "topScores": [
+        {
+          "score": "4-0",
+          "prob": 10
+        },
+        {
+          "score": "3-0",
+          "prob": 10
+        },
+        {
+          "score": "5-0",
+          "prob": 9
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Chelsea vs Crystal Palace: Dixon-Coles P(H)91% D6% A3% • xG 4.20-0.76 • most likely score 4-0 (10%) • Home Win confidence 91% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Aston Villa FC:Everton FC",
+      "slug": "aston-villa-vs-everton-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 73,
+      "odds": "1.31",
+      "value": "+11%",
+      "probs": {
+        "home": 73,
+        "draw": 17,
+        "away": 10
+      },
+      "xg": {
+        "home": "2.09",
+        "away": "0.60",
+        "total": "2.69"
+      },
+      "doubleChance": {
+        "12": 83,
+        "1X": 90,
+        "X2": 27
+      },
+      "overUnder": {
+        "over2_5": 50,
+        "under2_5": 50,
+        "oddsOver": "1.90",
+        "oddsUnder": "1.90"
+      },
+      "btts": {
+        "yes": 39,
+        "no": 61
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 15
+        },
+        {
+          "score": "2-0",
+          "prob": 15
+        },
+        {
+          "score": "3-0",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.5",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Aston Villa vs Everton: Dixon-Coles P(H)73% D17% A10% • xG 2.09-0.60 • most likely score 1-0 (15%) • Home Win confidence 73% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Brentford FC:Arsenal FC",
+      "slug": "brentford-vs-arsenal-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 48,
+      "odds": "1.97",
+      "value": "+0%",
+      "probs": {
+        "home": 24,
+        "draw": 28,
+        "away": 48
+      },
+      "xg": {
+        "home": "0.77",
+        "away": "1.24",
+        "total": "2.01"
+      },
+      "doubleChance": {
+        "12": 72,
+        "1X": 52,
+        "X2": 76
+      },
+      "overUnder": {
+        "over2_5": 33,
+        "under2_5": 67,
+        "oddsOver": "2.88",
+        "oddsUnder": "1.42"
+      },
+      "btts": {
+        "yes": 37,
+        "no": 63
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 18
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 18
+        },
+        {
+          "score": "0-0",
+          "prob": 12
+        },
+        {
+          "score": "1-1",
+          "prob": 12
+        }
+      ],
+      "asianHandicap": "Away +0.50",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Brentford vs Arsenal: Dixon-Coles P(H)24% D28% A48% • xG 0.77-1.24 • most likely score 0-1 (18%) • Away Win confidence 48% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Coventry City FC:Ipswich Town FC",
+      "slug": "coventry-city-vs-ipswich-town-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 57,
+      "odds": "1.68",
+      "value": "+3%",
+      "probs": {
+        "home": 57,
+        "draw": 20,
+        "away": 24
+      },
+      "xg": {
+        "home": "2.09",
+        "away": "1.28",
+        "total": "3.37"
+      },
+      "doubleChance": {
+        "12": 80,
+        "1X": 76,
+        "X2": 43
+      },
+      "overUnder": {
+        "over2_5": 65,
+        "under2_5": 35,
+        "oddsOver": "1.46",
+        "oddsUnder": "2.71"
+      },
+      "btts": {
+        "yes": 63,
+        "no": 37
+      },
+      "correctScore": {
+        "score": "2-1",
+        "prob": 10
+      },
+      "topScores": [
+        {
+          "score": "2-1",
+          "prob": 10
+        },
+        {
+          "score": "1-1",
+          "prob": 8
+        },
+        {
+          "score": "1-0",
+          "prob": 8
+        }
+      ],
+      "asianHandicap": "Home -0.75",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Coventry City vs Ipswich Town: Dixon-Coles P(H)57% D20% A24% • xG 2.09-1.28 • most likely score 2-1 (10%) • Home Win confidence 57% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Manchester City FC:Leeds United FC",
+      "slug": "manchester-city-vs-leeds-united-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 89,
+      "odds": "1.06",
+      "value": "+20%",
+      "probs": {
+        "home": 89,
+        "draw": 8,
+        "away": 3
+      },
+      "xg": {
+        "home": "3.11",
+        "away": "0.40",
+        "total": "3.51"
+      },
+      "doubleChance": {
+        "12": 92,
+        "1X": 97,
+        "X2": 11
+      },
+      "overUnder": {
+        "over2_5": 67,
+        "under2_5": 33,
+        "oddsOver": "1.42",
+        "oddsUnder": "2.88"
+      },
+      "btts": {
+        "yes": 31,
+        "no": 69
+      },
+      "correctScore": {
+        "score": "3-0",
+        "prob": 16
+      },
+      "topScores": [
+        {
+          "score": "3-0",
+          "prob": 16
+        },
+        {
+          "score": "2-0",
+          "prob": 15
+        },
+        {
+          "score": "4-0",
+          "prob": 12
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Manchester City vs Leeds United: Dixon-Coles P(H)89% D8% A3% • xG 3.11-0.40 • most likely score 3-0 (16%) • Home Win confidence 89% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:Newcastle United FC:Manchester United FC",
+      "slug": "newcastle-united-vs-manchester-united-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 81,
+      "odds": "1.17",
+      "value": "+16%",
+      "probs": {
+        "home": 81,
+        "draw": 11,
+        "away": 7
+      },
+      "xg": {
+        "home": "2.98",
+        "away": "0.77",
+        "total": "3.75"
+      },
+      "doubleChance": {
+        "12": 89,
+        "1X": 93,
+        "X2": 19
+      },
+      "overUnder": {
+        "over2_5": 71,
+        "under2_5": 29,
+        "oddsOver": "1.34",
+        "oddsUnder": "3.28"
+      },
+      "btts": {
+        "yes": 50,
+        "no": 50
+      },
+      "correctScore": {
+        "score": "2-0",
+        "prob": 11
+      },
+      "topScores": [
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
+          "score": "3-0",
+          "prob": 11
+        },
+        {
+          "score": "2-1",
+          "prob": 8
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Newcastle United vs Manchester United: Dixon-Coles P(H)81% D11% A7% • xG 2.98-0.77 • most likely score 2-0 (11%) • Home Win confidence 81% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-02:AFC Bournemouth:Brighton & Hove Albion FC",
+      "slug": "afc-bournemouth-vs-brighton-hove-albion-prediction",
+      "utcDate": "2026-12-02T15:00:00Z",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "32h to kickoff",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 91,
+      "odds": "1.04",
+      "value": "+21%",
+      "probs": {
+        "home": 91,
+        "draw": 6,
+        "away": 3
+      },
+      "xg": {
+        "home": "3.57",
+        "away": "0.47",
+        "total": "4.04"
+      },
+      "doubleChance": {
+        "12": 94,
+        "1X": 97,
+        "X2": 9
+      },
+      "overUnder": {
+        "over2_5": 75,
+        "under2_5": 25,
+        "oddsOver": "1.27",
+        "oddsUnder": "3.80"
+      },
+      "btts": {
+        "yes": 36,
+        "no": 64
+      },
+      "correctScore": {
+        "score": "3-0",
+        "prob": 14
+      },
+      "topScores": [
+        {
+          "score": "3-0",
+          "prob": 14
+        },
+        {
+          "score": "4-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 12
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "AFC Bournemouth vs Brighton & Hove Albion: Dixon-Coles P(H)91% D6% A3% • xG 3.57-0.47 • most likely score 3-0 (14%) • Home Win confidence 91% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
       "id": "nl.1:2026-12-04:Telstar 1963:FC Groningen",
       "slug": "telstar-1963-vs-fc-groningen-prediction",
       "utcDate": "2026-12-04T15:00:00Z",
       "date": "2026-12-04",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "95h to kickoff",
+      "countdown": "80h to kickoff",
       "home": "Telstar 1963",
       "away": "FC Groningen",
       "league": "Eredivisie",
@@ -1035,7 +889,7 @@
       "date": "2026-12-04",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "95h to kickoff",
+      "countdown": "80h to kickoff",
       "home": "Sheffield United",
       "away": "West Ham United",
       "league": "Championship",
@@ -1108,7 +962,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Everton",
       "away": "Fulham",
       "league": "Premier League",
@@ -1181,7 +1035,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Nottingham Forest",
       "away": "Brighton & Hove Albion",
       "league": "Premier League",
@@ -1254,7 +1108,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Aston Villa",
       "away": "Crystal Palace",
       "league": "Premier League",
@@ -1327,7 +1181,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "AFC Bournemouth",
       "away": "Hull City A",
       "league": "Premier League",
@@ -1400,7 +1254,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Brentford",
       "away": "Manchester City",
       "league": "Premier League",
@@ -1473,7 +1327,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Chelsea",
       "away": "Liverpool",
       "league": "Premier League",
@@ -1546,7 +1400,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Newcastle United",
       "away": "Sunderland A",
       "league": "Premier League",
@@ -1619,7 +1473,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Leeds United",
       "away": "Ipswich Town",
       "league": "Premier League",
@@ -1692,7 +1546,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "119h to kickoff",
+      "countdown": "104h to kickoff",
       "home": "Manchester United",
       "away": "Coventry City",
       "league": "Premier League",
@@ -1757,9 +1611,715 @@
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
+    },
+    {
+      "id": "en.1:2026-12-05:Tottenham Hotspur FC:Arsenal FC",
+      "slug": "tottenham-hotspur-vs-arsenal-prediction",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "104h to kickoff",
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 44,
+      "odds": "2.15",
+      "value": "+0%",
+      "probs": {
+        "home": 23,
+        "draw": 33,
+        "away": 44
+      },
+      "xg": {
+        "home": "0.58",
+        "away": "0.96",
+        "total": "1.54"
+      },
+      "doubleChance": {
+        "12": 67,
+        "1X": 56,
+        "X2": 77
+      },
+      "overUnder": {
+        "over2_5": 20,
+        "under2_5": 80,
+        "oddsOver": "4.75",
+        "oddsUnder": "1.19"
+      },
+      "btts": {
+        "yes": 26,
+        "no": 74
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 21
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 21
+        },
+        {
+          "score": "0-0",
+          "prob": 21
+        },
+        {
+          "score": "1-0",
+          "prob": 13
+        }
+      ],
+      "asianHandicap": "Away +0.25",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Tottenham Hotspur vs Arsenal: Dixon-Coles P(H)23% D33% A44% • xG 0.58-0.96 • most likely score 0-1 (21%) • Away Win confidence 44% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "de.1:2026-12-05:FC Augsburg:1. FC Köln",
+      "slug": "fc-augsburg-vs-1-fc-koeln-prediction",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "104h to kickoff",
+      "home": "FC Augsburg",
+      "away": "1. FC Köln",
+      "league": "Bundesliga",
+      "code": "BL1",
+      "flag": "🇩🇪",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 85,
+      "odds": "1.12",
+      "value": "+18%",
+      "probs": {
+        "home": 85,
+        "draw": 10,
+        "away": 5
+      },
+      "xg": {
+        "home": "2.96",
+        "away": "0.57",
+        "total": "3.53"
+      },
+      "doubleChance": {
+        "12": 90,
+        "1X": 95,
+        "X2": 15
+      },
+      "overUnder": {
+        "over2_5": 67,
+        "under2_5": 33,
+        "oddsOver": "1.42",
+        "oddsUnder": "2.88"
+      },
+      "btts": {
+        "yes": 41,
+        "no": 59
+      },
+      "correctScore": {
+        "score": "2-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "2-0",
+          "prob": 13
+        },
+        {
+          "score": "3-0",
+          "prob": 13
+        },
+        {
+          "score": "4-0",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "FC Augsburg vs 1. FC Köln: Dixon-Coles P(H)85% D10% A5% • xG 2.96-0.57 • most likely score 2-0 (13%) • Home Win confidence 85% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
     }
   ],
   "results": [
+    {
+      "slug": "be-sat-kermanshah-fc-vs-shenavar-sazi-qeshm-prediction",
+      "home": "Be'sat Kermanshah FC",
+      "away": "Shenavar Sazi Qeshm",
+      "league": "Iran Azadegan League",
+      "code": "",
+      "utcDate": "2026-11-30T11:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 0,
+      "scoreText": "Be'sat Kermanshah FC 2-0 Shenavar Sazi Qeshm",
+      "homeLine": "Be'sat Kermanshah FC 2-0 Shenavar Sazi Qeshm",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "havadar-tehran-vs-shahin-bandar-anzali-prediction",
+      "home": "Havadar Tehran",
+      "away": "Shahin Bandar Anzali",
+      "league": "Iran Azadegan League",
+      "code": "",
+      "utcDate": "2026-11-30T11:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 1,
+      "scoreText": "Havadar Tehran 2-1 Shahin Bandar Anzali",
+      "homeLine": "Havadar Tehran 2-1 Shahin Bandar Anzali",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "kudrivka-vs-metalist-1925-kharkiv-prediction",
+      "home": "Kudrivka",
+      "away": "Metalist 1925 Kharkiv",
+      "league": "Ukrainian Premier League",
+      "code": "",
+      "utcDate": "2026-11-30T11:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 2,
+      "scoreText": "Kudrivka 2-2 Metalist 1925 Kharkiv",
+      "homeLine": "Kudrivka 2-2 Metalist 1925 Kharkiv",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "sadarakpat-vs-ararat-armenia-fc-prediction",
+      "home": "Sadarakpat",
+      "away": "Ararat-Armenia FC",
+      "league": "Armenian Premier League",
+      "code": "",
+      "utcDate": "2026-11-30T11:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 0,
+      "scoreAway": 4,
+      "scoreText": "Sadarakpat 0-4 Ararat-Armenia FC",
+      "homeLine": "Sadarakpat 0-4 Ararat-Armenia FC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "eastern-district-u22-vs-hong-kong-fc-u22-prediction",
+      "home": "Eastern District U22",
+      "away": "Hong Kong FC U22",
+      "league": "HK U22L",
+      "code": "",
+      "utcDate": "2026-11-30T11:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 0,
+      "scoreAway": 0,
+      "scoreText": "Eastern District U22 0-0 Hong Kong FC U22",
+      "homeLine": "Eastern District U22 0-0 Hong Kong FC U22",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "farul-constanta-women-vs-asu-politehnica-timisoara-women-prediction",
+      "home": "Farul Constanta Women",
+      "away": "ASU Politehnica Timisoara Women",
+      "league": "Romanian SuperLiga Feminină",
+      "code": "",
+      "utcDate": "2026-11-30T11:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "scoreText": "Farul Constanta Women 1-1 ASU Politehnica Timisoara Women",
+      "homeLine": "Farul Constanta Women 1-1 ASU Politehnica Timisoara Women",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "spitfire-vs-kabati-youth-prediction",
+      "home": "Spitfire",
+      "away": "Kabati Youth",
+      "league": "Kenyan National Super League",
+      "code": "",
+      "utcDate": "2026-11-30T10:35:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 0,
+      "scoreAway": 5,
+      "scoreText": "Spitfire 0-5 Kabati Youth",
+      "homeLine": "Spitfire 0-5 Kabati Youth",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "sreenidi-deccan-vs-gokulam-kerala-fc-prediction",
+      "home": "Sreenidi Deccan",
+      "away": "Gokulam Kerala FC",
+      "league": "Indian League Division 1",
+      "code": "",
+      "utcDate": "2026-11-30T10:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 1,
+      "scoreText": "Sreenidi Deccan 2-1 Gokulam Kerala FC",
+      "homeLine": "Sreenidi Deccan 2-1 Gokulam Kerala FC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "debre-birhan-ketema-vs-arba-minch-prediction",
+      "home": "Debre Birhan Ketema",
+      "away": "Arba Minch",
+      "league": "Ethiopian Higher League",
+      "code": "",
+      "utcDate": "2026-11-30T10:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 3,
+      "scoreText": "Debre Birhan Ketema 1-3 Arba Minch",
+      "homeLine": "Debre Birhan Ketema 1-3 Arba Minch",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "ahrobiznes-volochysk-vs-kolos-kovalivka-ii-prediction",
+      "home": "Ahrobiznes Volochysk",
+      "away": "Kolos Kovalivka II",
+      "league": "Ukrainian First League",
+      "code": "",
+      "utcDate": "2026-11-30T10:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 3,
+      "scoreAway": 0,
+      "scoreText": "Ahrobiznes Volochysk 3-0 Kolos Kovalivka II",
+      "homeLine": "Ahrobiznes Volochysk 3-0 Kolos Kovalivka II",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "fc-chernigiv-vs-probiy-horodenka-prediction",
+      "home": "FC Chernigiv",
+      "away": "Probiy Horodenka",
+      "league": "Ukrainian First League",
+      "code": "",
+      "utcDate": "2026-11-30T10:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 3,
+      "scoreText": "FC Chernigiv 1-3 Probiy Horodenka",
+      "homeLine": "FC Chernigiv 1-3 Probiy Horodenka",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "bea-mountain-ii-vs-bain-united-prediction",
+      "home": "BEA Mountain II",
+      "away": "Bain United",
+      "league": "Liberian second Division",
+      "code": "",
+      "utcDate": "2026-11-30T09:55:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 4,
+      "scoreText": "BEA Mountain II 1-4 Bain United",
+      "homeLine": "BEA Mountain II 1-4 Bain United",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "friends-united-vs-shastri-fc-prediction",
+      "home": "Friends United",
+      "away": "Shastri FC",
+      "league": "IND DSD",
+      "code": "",
+      "utcDate": "2026-11-30T09:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 0,
+      "scoreText": "Friends United 2-0 Shastri FC",
+      "homeLine": "Friends United 2-0 Shastri FC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "thitsar-arman-fc-vs-yadanarbon-fc-prediction",
+      "home": "Thitsar Arman FC",
+      "away": "Yadanarbon FC",
+      "league": "Myanmar Professional League",
+      "code": "",
+      "utcDate": "2026-11-30T09:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 4,
+      "scoreText": "Thitsar Arman FC 2-4 Yadanarbon FC",
+      "homeLine": "Thitsar Arman FC 2-4 Yadanarbon FC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "cyprus-women-vs-luxembourg-women-prediction",
+      "home": "Cyprus Women",
+      "away": "Luxembourg Women",
+      "league": "International Friendly",
+      "code": "",
+      "utcDate": "2026-11-30T09:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 3,
+      "scoreAway": 2,
+      "scoreText": "Cyprus Women 3-2 Luxembourg Women",
+      "homeLine": "Cyprus Women 3-2 Luxembourg Women",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "persiku-kudus-vs-psms-medan-prediction",
+      "home": "Persiku Kudus",
+      "away": "PSMS Medan",
+      "league": "Indonesian Championship",
+      "code": "",
+      "utcDate": "2026-11-30T08:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 0,
+      "scoreAway": 3,
+      "scoreText": "Persiku Kudus 0-3 PSMS Medan",
+      "homeLine": "Persiku Kudus 0-3 PSMS Medan",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "persipani-paniai-vs-donggala-united-prediction",
+      "home": "Persipani Paniai",
+      "away": "Donggala United",
+      "league": "Indonesia Liga Nusantara",
+      "code": "",
+      "utcDate": "2026-11-30T08:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "scoreText": "Persipani Paniai 1-1 Donggala United",
+      "homeLine": "Persipani Paniai 1-1 Donggala United",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "pasuruan-united-vs-psn-ngada-prediction",
+      "home": "Pasuruan United",
+      "away": "PSN Ngada",
+      "league": "Indonesia Liga Nusantara",
+      "code": "",
+      "utcDate": "2026-11-30T08:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 3,
+      "scoreAway": 2,
+      "scoreText": "Pasuruan United 3-2 PSN Ngada",
+      "homeLine": "Pasuruan United 3-2 PSN Ngada",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "persinab-nabire-vs-persikutim-united-prediction",
+      "home": "Persinab Nabire",
+      "away": "Persikutim United",
+      "league": "Indonesia Liga Nusantara",
+      "code": "",
+      "utcDate": "2026-11-30T08:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "scoreText": "Persinab Nabire 1-1 Persikutim United",
+      "homeLine": "Persinab Nabire 1-1 Persikutim United",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "persibangga-purbalingga-vs-persiba-bantul-prediction",
+      "home": "Persibangga Purbalingga",
+      "away": "Persiba Bantul",
+      "league": "Indonesia Liga Nusantara",
+      "code": "",
+      "utcDate": "2026-11-30T08:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 3,
+      "scoreText": "Persibangga Purbalingga 1-3 Persiba Bantul",
+      "homeLine": "Persibangga Purbalingga 1-3 Persiba Bantul",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "technico-ff-vs-fc-bengaluru-united-prediction",
+      "home": "Technico FF",
+      "away": "FC Bengaluru United",
+      "league": "Indian Bangalore Super Division",
+      "code": "",
+      "utcDate": "2026-11-30T08:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 7,
+      "scoreText": "Technico FF 1-7 FC Bengaluru United",
+      "homeLine": "Technico FF 1-7 FC Bengaluru United",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "persinga-ngawi-vs-persibo-bojonegoro-prediction",
+      "home": "Persinga Ngawi",
+      "away": "Persibo Bojonegoro",
+      "league": "Indonesia Liga Nusantara",
+      "code": "",
+      "utcDate": "2026-11-30T08:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 0,
+      "scoreAway": 1,
+      "scoreText": "Persinga Ngawi 0-1 Persibo Bojonegoro",
+      "homeLine": "Persinga Ngawi 0-1 Persibo Bojonegoro",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "waves-fc-vs-mumbai-ultras-fc-prediction",
+      "home": "Waves FC",
+      "away": "Mumbai Ultras FC",
+      "league": "Mumbai Premier League",
+      "code": "",
+      "utcDate": "2026-11-30T07:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 0,
+      "scoreAway": 3,
+      "scoreText": "Waves FC 0-3 Mumbai Ultras FC",
+      "homeLine": "Waves FC 0-3 Mumbai Ultras FC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
+    {
+      "slug": "garhwal-diamond-vs-northern-united-fc-prediction",
+      "home": "Garhwal Diamond",
+      "away": "Northern United FC",
+      "league": "IND DSD",
+      "code": "",
+      "utcDate": "2026-11-30T06:30:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 1,
+      "scoreAway": 0,
+      "scoreText": "Garhwal Diamond 1-0 Northern United FC",
+      "homeLine": "Garhwal Diamond 1-0 Northern United FC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "real-bengaluru-vs-fc-united-stars-prediction",
+      "home": "Real Bengaluru",
+      "away": "FC United Stars",
+      "league": "Indian Bangalore Super Division",
+      "code": "",
+      "utcDate": "2026-11-30T05:35:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 2,
+      "scoreText": "Real Bengaluru 2-2 FC United Stars",
+      "homeLine": "Real Bengaluru 2-2 FC United Stars",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "cruz-azul-vs-club-leon-prediction",
+      "home": "Cruz Azul",
+      "away": "Club Leon",
+      "league": "Mexico Liga MX",
+      "code": "",
+      "utcDate": "2026-11-30T03:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 2,
+      "scoreText": "Cruz Azul 2-2 Club Leon",
+      "homeLine": "Cruz Azul 2-2 Club Leon",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "X",
+      "result1X2": "X",
+      "hit": false
+    },
+    {
+      "slug": "club-deportivo-guadalajara-vs-pachuca-prediction",
+      "home": "Club Deportivo Guadalajara",
+      "away": "Pachuca",
+      "league": "Mexico Liga MX",
+      "code": "",
+      "utcDate": "2026-11-30T01:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 4,
+      "scoreAway": 1,
+      "scoreText": "Club Deportivo Guadalajara 4-1 Pachuca",
+      "homeLine": "Club Deportivo Guadalajara 4-1 Pachuca",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
+    {
+      "slug": "sv-dakota-vs-bubali-sc-prediction",
+      "home": "SV Dakota",
+      "away": "Bubali SC",
+      "league": "Aruba Division Di Honor",
+      "code": "",
+      "utcDate": "2026-11-30T00:00:00+00:00",
+      "date": "2026-11-30",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 4,
+      "scoreText": "SV Dakota 2-4 Bubali SC",
+      "homeLine": "SV Dakota 2-4 Bubali SC",
+      "pred": "Home Win",
+      "conf": null,
+      "odds": null,
+      "res": "2",
+      "result1X2": "2",
+      "hit": false
+    },
     {
       "slug": "mito-hollyhock-vs-v-varen-nagasaki-prediction",
       "home": "Mito Hollyhock",
@@ -1799,611 +2359,51 @@
       "res": "X",
       "result1X2": "X",
       "hit": false
-    },
-    {
-      "slug": "vegalta-sendai-vs-montedio-yamagata-prediction",
-      "home": "Vegalta Sendai",
-      "away": "Montedio Yamagata",
-      "league": "Japanese J2 League",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 3,
-      "scoreAway": 0,
-      "scoreText": "Vegalta Sendai 3-0 Montedio Yamagata",
-      "homeLine": "Vegalta Sendai 3-0 Montedio Yamagata",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "shonan-bellmare-vs-kataller-toyama-prediction",
-      "home": "Shonan Bellmare",
-      "away": "Kataller Toyama",
-      "league": "Japanese J2 League",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 0,
-      "scoreAway": 1,
-      "scoreText": "Shonan Bellmare 0-1 Kataller Toyama",
-      "homeLine": "Shonan Bellmare 0-1 Kataller Toyama",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "chungnam-asan-vs-busan-i-park-prediction",
-      "home": "Chungnam Asan",
-      "away": "Busan I Park",
-      "league": "Korean K League 2",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "scoreText": "Chungnam Asan 0-0 Busan I Park",
-      "homeLine": "Chungnam Asan 0-0 Busan I Park",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
-    },
-    {
-      "slug": "cheonan-city-vs-daegu-football-club-prediction",
-      "home": "Cheonan City",
-      "away": "Daegu Football Club",
-      "league": "Korean K League 2",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 1,
-      "scoreText": "Cheonan City 1-1 Daegu Football Club",
-      "homeLine": "Cheonan City 1-1 Daegu Football Club",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
-    },
-    {
-      "slug": "gimpo-fc-vs-hwaseong-fc-prediction",
-      "home": "Gimpo FC",
-      "away": "Hwaseong FC",
-      "league": "Korean K League 2",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 0,
-      "scoreAway": 1,
-      "scoreText": "Gimpo FC 0-1 Hwaseong FC",
-      "homeLine": "Gimpo FC 0-1 Hwaseong FC",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "gyeongnam-fc-vs-seoul-e-land-fc-prediction",
-      "home": "Gyeongnam FC",
-      "away": "Seoul E-Land FC",
-      "league": "Korean K League 2",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 0,
-      "scoreAway": 2,
-      "scoreText": "Gyeongnam FC 0-2 Seoul E-Land FC",
-      "homeLine": "Gyeongnam FC 0-2 Seoul E-Land FC",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "jeonnam-dragons-vs-suwon-samsung-bluewings-prediction",
-      "home": "Jeonnam Dragons",
-      "away": "Suwon Samsung Bluewings",
-      "league": "Korean K League 2",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 2,
-      "scoreText": "Jeonnam Dragons 2-2 Suwon Samsung Bluewings",
-      "homeLine": "Jeonnam Dragons 2-2 Suwon Samsung Bluewings",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
-    },
-    {
-      "slug": "suwon-football-club-vs-chungbuk-cheongju-fc-prediction",
-      "home": "Suwon Football Club",
-      "away": "Chungbuk Cheongju FC",
-      "league": "Korean K League 2",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 3,
-      "scoreAway": 3,
-      "scoreText": "Suwon Football Club 3-3 Chungbuk Cheongju FC",
-      "homeLine": "Suwon Football Club 3-3 Chungbuk Cheongju FC",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
-    },
-    {
-      "slug": "japan-women-vs-brazil-women-prediction",
-      "home": "Japan Women",
-      "away": "Brazil Women",
-      "league": "International Friendly",
-      "code": "",
-      "utcDate": "2026-11-29T04:55:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 2,
-      "scoreText": "Japan Women 2-2 Brazil Women",
-      "homeLine": "Japan Women 2-2 Brazil Women",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
-    },
-    {
-      "slug": "vanraure-hachinohe-fc-vs-fujieda-myfc-prediction",
-      "home": "Vanraure Hachinohe FC",
-      "away": "Fujieda MYFC",
-      "league": "Japanese J2 League",
-      "code": "",
-      "utcDate": "2026-11-29T04:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "scoreText": "Vanraure Hachinohe FC 1-0 Fujieda MYFC",
-      "homeLine": "Vanraure Hachinohe FC 1-0 Fujieda MYFC",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "roasso-kumamoto-vs-fc-osaka-prediction",
-      "home": "Roasso Kumamoto",
-      "away": "FC Osaka",
-      "league": "Japanese J3 League",
-      "code": "",
-      "utcDate": "2026-11-29T04:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 3,
-      "scoreText": "Roasso Kumamoto 1-3 FC Osaka",
-      "homeLine": "Roasso Kumamoto 1-3 FC Osaka",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "briobecca-urayasu-vs-fc-tiamo-hirakata-prediction",
-      "home": "Briobecca Urayasu",
-      "away": "FC Tiamo Hirakata",
-      "league": "Japanese Football League",
-      "code": "",
-      "utcDate": "2026-11-29T04:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 3,
-      "scoreText": "Briobecca Urayasu 1-3 FC Tiamo Hirakata",
-      "homeLine": "Briobecca Urayasu 1-3 FC Tiamo Hirakata",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "minebea-mitsumi-fc-vs-azul-claro-numazu-prediction",
-      "home": "Minebea Mitsumi FC",
-      "away": "Azul Claro Numazu",
-      "league": "Japanese Football League",
-      "code": "",
-      "utcDate": "2026-11-29T04:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 0,
-      "scoreAway": 1,
-      "scoreText": "Minebea Mitsumi FC 0-1 Azul Claro Numazu",
-      "homeLine": "Minebea Mitsumi FC 0-1 Azul Claro Numazu",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "j-lease-fc-vs-maruyasu-okazaki-prediction",
-      "home": "J-Lease FC",
-      "away": "Maruyasu Okazaki",
-      "league": "Japanese Football League",
-      "code": "",
-      "utcDate": "2026-11-29T04:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "scoreText": "J-Lease FC 1-0 Maruyasu Okazaki",
-      "homeLine": "J-Lease FC 1-0 Maruyasu Okazaki",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "tokyo-verdy-u21-vs-vissel-kobe-u21-prediction",
-      "home": "Tokyo Verdy U21",
-      "away": "Vissel Kobe U21",
-      "league": "J.League U-21",
-      "code": "",
-      "utcDate": "2026-11-29T04:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 3,
-      "scoreText": "Tokyo Verdy U21 1-3 Vissel Kobe U21",
-      "homeLine": "Tokyo Verdy U21 1-3 Vissel Kobe U21",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "portland-timbers-vs-fc-dallas-prediction",
-      "home": "Portland Timbers",
-      "away": "FC Dallas",
-      "league": "United States Major League Soccer",
-      "code": "",
-      "utcDate": "2026-11-29T03:50:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 5,
-      "scoreAway": 7,
-      "scoreText": "Portland Timbers 5-7 FC Dallas",
-      "homeLine": "Portland Timbers 5-7 FC Dallas",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "club-america-vs-rayados-de-monterrey-prediction",
-      "home": "Club America",
-      "away": "Rayados de Monterrey",
-      "league": "Mexico Liga MX",
-      "code": "",
-      "utcDate": "2026-11-29T03:10:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 0,
-      "scoreAway": 2,
-      "scoreText": "Club America 0-2 Rayados de Monterrey",
-      "homeLine": "Club America 0-2 Rayados de Monterrey",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "2",
-      "result1X2": "2",
-      "hit": false
-    },
-    {
-      "slug": "new-zealand-women-vs-philippines-women-prediction",
-      "home": "New Zealand Women",
-      "away": "Philippines Women",
-      "league": "International Friendly",
-      "code": "",
-      "utcDate": "2026-11-29T03:10:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 3,
-      "scoreAway": 0,
-      "scoreText": "New Zealand Women 3-0 Philippines Women",
-      "homeLine": "New Zealand Women 3-0 Philippines Women",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "birkenhead-united-vs-miramar-rangers-prediction",
-      "home": "Birkenhead United",
-      "away": "Miramar Rangers",
-      "league": "New Zealand Football Championship",
-      "code": "",
-      "utcDate": "2026-11-29T03:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 1,
-      "scoreText": "Birkenhead United 2-1 Miramar Rangers",
-      "homeLine": "Birkenhead United 2-1 Miramar Rangers",
-      "pred": "Away Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": false
-    },
-    {
-      "slug": "club-atletico-la-paz-vs-atletico-morelia-prediction",
-      "home": "Club Atletico La Paz",
-      "away": "Atletico Morelia",
-      "league": "Mexico Ascenso MX",
-      "code": "",
-      "utcDate": "2026-11-29T03:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 3,
-      "scoreAway": 1,
-      "scoreText": "Club Atletico La Paz 3-1 Atletico Morelia",
-      "homeLine": "Club Atletico La Paz 3-1 Atletico Morelia",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "atletico-independiente-vs-platense-prediction",
-      "home": "Atletico Independiente",
-      "away": "Platense",
-      "league": "Honduras Primera Division",
-      "code": "",
-      "utcDate": "2026-11-29T02:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 2,
-      "scoreText": "Atletico Independiente 2-2 Platense",
-      "homeLine": "Atletico Independiente 2-2 Platense",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
-    },
-    {
-      "slug": "dragones-de-oaxaca-vs-calor-de-san-pedro-prediction",
-      "home": "Dragones de Oaxaca",
-      "away": "Calor de San Pedro",
-      "league": "MEX Liga Premier",
-      "code": "",
-      "utcDate": "2026-11-29T02:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 0,
-      "scoreText": "Dragones de Oaxaca 2-0 Calor de San Pedro",
-      "homeLine": "Dragones de Oaxaca 2-0 Calor de San Pedro",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "los-angeles-fc-vs-st-louis-city-sc-prediction",
-      "home": "Los Angeles FC",
-      "away": "St. Louis City SC",
-      "league": "United States Major League Soccer",
-      "code": "",
-      "utcDate": "2026-11-29T01:40:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 4,
-      "scoreAway": 1,
-      "scoreText": "Los Angeles FC 4-1 St. Louis City SC",
-      "homeLine": "Los Angeles FC 4-1 St. Louis City SC",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "plaza-amador-vs-tauro-fc-prediction",
-      "home": "Plaza Amador",
-      "away": "Tauro FC",
-      "league": "Panamanian Liga de Futbol",
-      "code": "",
-      "utcDate": "2026-11-29T01:30:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 3,
-      "scoreAway": 1,
-      "scoreText": "Plaza Amador 3-1 Tauro FC",
-      "homeLine": "Plaza Amador 3-1 Tauro FC",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "fc-tokyo-u21-vs-v-varen-nagasaki-u21-prediction",
-      "home": "FC Tokyo U21",
-      "away": "V-Varen Nagasaki U21",
-      "league": "J.League U-21",
-      "code": "",
-      "utcDate": "2026-11-29T01:30:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 0,
-      "scoreText": "FC Tokyo U21 2-0 V-Varen Nagasaki U21",
-      "homeLine": "FC Tokyo U21 2-0 V-Varen Nagasaki U21",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "cd-fas-vs-cd-platense-municipal-zacatecoluca-prediction",
-      "home": "CD FAS",
-      "away": "CD Platense Municipal Zacatecoluca",
-      "league": "El Salvador Primera Division",
-      "code": "",
-      "utcDate": "2026-11-29T01:30:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "scoreText": "CD FAS 1-0 CD Platense Municipal Zacatecoluca",
-      "homeLine": "CD FAS 1-0 CD Platense Municipal Zacatecoluca",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "la-tribu-de-cd-juarez-vs-mineros-de-fresnillo-prediction",
-      "home": "La Tribu de Cd. Juarez",
-      "away": "Mineros de Fresnillo",
-      "league": "MEX Liga Premier",
-      "code": "",
-      "utcDate": "2026-11-29T01:10:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 5,
-      "scoreAway": 0,
-      "scoreText": "La Tribu de Cd. Juarez 5-0 Mineros de Fresnillo",
-      "homeLine": "La Tribu de Cd. Juarez 5-0 Mineros de Fresnillo",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
-    },
-    {
-      "slug": "cs-cartagines-vs-municipal-perez-zeledon-prediction",
-      "home": "CS Cartagines",
-      "away": "Municipal Pérez Zeledón",
-      "league": "Costa Rica Primera Division",
-      "code": "",
-      "utcDate": "2026-11-29T01:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 2,
-      "scoreAway": 0,
-      "scoreText": "CS Cartagines 2-0 Municipal Pérez Zeledón",
-      "homeLine": "CS Cartagines 2-0 Municipal Pérez Zeledón",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "1",
-      "result1X2": "1",
-      "hit": true
     }
   ],
   "news": [
     {
-      "title": "Mauricio Pochettino, Man United are improving: just don't look at the results",
+      "title": "Leboeuf: A Man City win would have meant more than just three points",
       "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-11-30T14:36:10.000Z",
-      "excerpt": "Yes, Man United lost 4-0 again this weekend, but there is faint progress under Mauricio Pochettino. Also: Arsenal 2-2 Man City was let down ",
+      "time": "6h ago",
+      "published": "2026-12-01T00:02:52.000Z",
+      "excerpt": "Frank Leboeuf believes Manchester City's 2-2 draw with Arsenal was a missed opportunity to gain valuable momentum in the Premier League titl",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50640909/man-united-pochettino-man-city-arsenal-var",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753511_2_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50648647/man-city-win-meant-more-just-three-points",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30.jpg",
       "category": "football"
     },
     {
-      "title": "VAR mocked by airport security over Viktor Gyökeres 'natural position' claim",
+      "title": "Hislop: This gives VAR's doubters more ammunition",
       "league": "Premier League",
-      "time": "1h ago",
-      "published": "2026-11-30T14:04:23.000Z",
-      "excerpt": "An airport has mocked the VAR decision not to punish Viktor Gyökeres for handball against Manchester City with a viral picture of a security",
+      "time": "6h ago",
+      "published": "2026-12-01T00:01:20.000Z",
+      "excerpt": "Shaka Hislop believes the VAR controversy in Manchester City's draw with Arsenal could do serious damage to the technology's reputation and ",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50644509/viktor-gyokeres-var-arsenal-man-city-airport",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753126_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50648629/gives-var-doubters-more-ammunition",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30.jpg",
       "category": "football"
     },
     {
-      "title": "Bayern hope Michael Olise, Luis Díaz can ease injury crisis - Vincent Kompany",
-      "league": "Bundesliga",
-      "time": "1h ago",
-      "published": "2026-11-30T13:32:00.000Z",
-      "excerpt": "Vincent Kompany is hoping Michael Olise and Luis Díaz are both available for Tuesday night's round of 16 German Cup tie against Hertha Berli",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50644406/bayern-munich-michael-olise-luis-diaz-vincent-kompany",
-      "image": "https://a.espncdn.com/photo/2026/0907/r1712702_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
+      "title": "Pulisic kept in check over 90 minutes as GK gaffe gifts Milan win",
       "league": "Serie A",
-      "time": "16h ago",
-      "published": "2026-11-29T22:42:25.000Z",
-      "excerpt": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender Álex Valle in the face in a Serie A match on ",
+      "time": "8h ago",
+      "published": "2026-11-30T22:13:19.000Z",
+      "excerpt": "AC Milan are back up to fourth in Serie A as a glaring mistake from Cagliari goalkeeper Elia Caprile allowed the Ruben Amorim's side to clai",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753272_1296x729_16-9.jpg",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401875019",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753730_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Espanyol vs. Getafe - Game Highlights",
+      "league": "La Liga",
+      "time": "8h ago",
+      "published": "2026-11-30T22:06:52.000Z",
+      "excerpt": "Watch the Game Highlights from Espanyol vs. Getafe, 12/01/2026",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50647744/espanyol-vs-getafe-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/a2d8e485-e1d7-4a25-8ef6-632d2b616daf/a2d8e485-e1d7-4a25-8ef6-632d2b616daf.jpg",
       "category": "football"
     }
   ],
