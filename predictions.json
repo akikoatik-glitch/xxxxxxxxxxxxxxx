@@ -1,80 +1,153 @@
 {
-  "date": "2026-12-01",
-  "lastUpdate": "2026-12-01T06:39:11.918Z",
-  "predictionGenerated": "2026-12-01T06:39:11.918Z",
-  "dataTimestamp": "2026-12-01T06:39:09.065Z",
+  "date": "2026-12-02",
+  "lastUpdate": "2026-12-02T05:38:44.091Z",
+  "predictionGenerated": "2026-12-02T05:38:44.091Z",
+  "dataTimestamp": "2026-12-02T05:38:41.510Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:1+tomorrow:10+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:51+upcoming:30+fixtures:60)",
   "matches": [
     {
-      "id": "401879221",
-      "slug": "coventry-city-vs-ipswich-town-prediction",
-      "utcDate": "2026-12-01T20:00:00.000Z",
-      "date": "2026-12-01",
-      "time": "20:00",
-      "precise": "20:00 UTC • 21:00 CET",
-      "countdown": "13h to kickoff",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "league": "Premier League",
-      "code": "eng.1",
+      "id": "8yomo4h1w5v0q0j",
+      "slug": "fc-seoul-vs-melbourne-victory-prediction",
+      "utcDate": "2026-12-02T10:00:00+00:00",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "precise": "10:00 UTC • 11:00 CET",
+      "countdown": "4h to kickoff",
+      "home": "FC Seoul",
+      "away": "Melbourne Victory",
+      "league": "AFC Champions League Two",
+      "code": "",
       "flag": "⚽",
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 57,
-      "odds": "1.68",
-      "value": "+3%",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
       "probs": {
-        "home": 57,
-        "draw": 20,
-        "away": 24
+        "home": 61,
+        "draw": 21,
+        "away": 19
       },
       "xg": {
-        "home": "2.09",
-        "away": "1.28",
-        "total": "3.37"
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
       },
       "doubleChance": {
-        "12": 80,
-        "1X": 76,
-        "X2": 43
+        "12": 79,
+        "1X": 81,
+        "X2": 39
       },
       "overUnder": {
-        "over2_5": 65,
-        "under2_5": 35,
-        "oddsOver": "1.46",
-        "oddsUnder": "2.71"
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
       },
       "btts": {
-        "yes": 63,
-        "no": 37
+        "yes": 49,
+        "no": 51
       },
       "correctScore": {
-        "score": "2-1",
-        "prob": 10
+        "score": "1-0",
+        "prob": 13
       },
       "topScores": [
         {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
           "score": "2-1",
           "prob": 10
-        },
-        {
-          "score": "1-1",
-          "prob": 8
-        },
-        {
-          "score": "1-0",
-          "prob": 8
         }
       ],
-      "asianHandicap": "Home -0.75",
+      "asianHandicap": "Home -1.0",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Coventry City vs Ipswich Town: Dixon-Coles P(H)57% D20% A24% • xG 2.09-1.28 • most likely score 2-1 (10%) • Home Win confidence 57% • strengths from real standings",
+      "whyWin": "FC Seoul vs Melbourne Victory: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "3glrw7hnxlynqdy",
+      "slug": "the-cong-viettel-vs-persib-bandung-prediction",
+      "utcDate": "2026-12-02T10:00:00+00:00",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "precise": "10:00 UTC • 11:00 CET",
+      "countdown": "4h to kickoff",
+      "home": "The Cong Viettel",
+      "away": "Persib Bandung",
+      "league": "AFC Champions League Two",
+      "code": "",
+      "flag": "⚽",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
+      "probs": {
+        "home": 61,
+        "draw": 21,
+        "away": 19
+      },
+      "xg": {
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
+      },
+      "doubleChance": {
+        "12": 79,
+        "1X": 81,
+        "X2": 39
+      },
+      "overUnder": {
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
+      },
+      "btts": {
+        "yes": 49,
+        "no": 51
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "The Cong Viettel vs Persib Bandung: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -86,7 +159,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "league": "Premier League",
@@ -104,9 +177,9 @@
         "away": 6
       },
       "xg": {
-        "home": "1.85",
+        "home": "1.86",
         "away": "0.32",
-        "total": "2.17"
+        "total": "2.18"
       },
       "doubleChance": {
         "12": 82,
@@ -147,7 +220,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Tottenham Hotspur vs Fulham: Dixon-Coles P(H)76% D18% A6% • xG 1.85-0.32 • most likely score 1-0 (22%) • Home Win confidence 76% • strengths from real standings",
+      "whyWin": "Tottenham Hotspur vs Fulham: Dixon-Coles P(H)76% D18% A6% • xG 1.86-0.32 • most likely score 1-0 (22%) • Home Win confidence 76% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -159,7 +232,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Liverpool",
       "away": "Sunderland A",
       "league": "Premier League",
@@ -232,7 +305,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Hull City A",
       "away": "Nottingham Forest",
       "league": "Premier League",
@@ -260,10 +333,10 @@
         "X2": 71
       },
       "overUnder": {
-        "over2_5": 38,
-        "under2_5": 62,
-        "oddsOver": "2.50",
-        "oddsUnder": "1.53"
+        "over2_5": 39,
+        "under2_5": 61,
+        "oddsOver": "2.44",
+        "oddsUnder": "1.56"
       },
       "btts": {
         "yes": 43,
@@ -305,7 +378,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Chelsea",
       "away": "Crystal Palace",
       "league": "Premier League",
@@ -378,7 +451,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Aston Villa",
       "away": "Everton",
       "league": "Premier League",
@@ -451,7 +524,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Brentford",
       "away": "Arsenal",
       "league": "Premier League",
@@ -461,7 +534,7 @@
       "pred": "Away Win",
       "sub": "2 • Full Time",
       "conf": 48,
-      "odds": "1.97",
+      "odds": "1.96",
       "value": "+0%",
       "probs": {
         "home": 24,
@@ -524,7 +597,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Coventry City",
       "away": "Ipswich Town",
       "league": "Premier League",
@@ -533,33 +606,33 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 57,
-      "odds": "1.68",
-      "value": "+3%",
+      "conf": 64,
+      "odds": "1.49",
+      "value": "+7%",
       "probs": {
-        "home": 57,
-        "draw": 20,
-        "away": 24
+        "home": 64,
+        "draw": 18,
+        "away": 18
       },
       "xg": {
-        "home": "2.09",
-        "away": "1.28",
-        "total": "3.37"
+        "home": "2.24",
+        "away": "1.09",
+        "total": "3.33"
       },
       "doubleChance": {
-        "12": 80,
-        "1X": 76,
-        "X2": 43
+        "12": 82,
+        "1X": 82,
+        "X2": 36
       },
       "overUnder": {
-        "over2_5": 65,
-        "under2_5": 35,
-        "oddsOver": "1.46",
-        "oddsUnder": "2.71"
+        "over2_5": 64,
+        "under2_5": 36,
+        "oddsOver": "1.48",
+        "oddsUnder": "2.64"
       },
       "btts": {
-        "yes": 63,
-        "no": 37
+        "yes": 59,
+        "no": 41
       },
       "correctScore": {
         "score": "2-1",
@@ -571,21 +644,21 @@
           "prob": 10
         },
         {
-          "score": "1-1",
-          "prob": 8
+          "score": "2-0",
+          "prob": 9
         },
         {
           "score": "1-0",
-          "prob": 8
+          "prob": 9
         }
       ],
-      "asianHandicap": "Home -0.75",
+      "asianHandicap": "Home -1.3",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Coventry City vs Ipswich Town: Dixon-Coles P(H)57% D20% A24% • xG 2.09-1.28 • most likely score 2-1 (10%) • Home Win confidence 57% • strengths from real standings",
+      "whyWin": "Coventry City vs Ipswich Town: Dixon-Coles P(H)64% D18% A18% • xG 2.24-1.09 • most likely score 2-1 (10%) • Home Win confidence 64% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -597,7 +670,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Manchester City",
       "away": "Leeds United",
       "league": "Premier League",
@@ -670,7 +743,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Newcastle United",
       "away": "Manchester United",
       "league": "Premier League",
@@ -679,33 +752,33 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 81,
-      "odds": "1.17",
+      "conf": 82,
+      "odds": "1.16",
       "value": "+16%",
       "probs": {
-        "home": 81,
+        "home": 82,
         "draw": 11,
         "away": 7
       },
       "xg": {
-        "home": "2.98",
+        "home": "2.99",
         "away": "0.77",
-        "total": "3.75"
+        "total": "3.76"
       },
       "doubleChance": {
         "12": 89,
         "1X": 93,
-        "X2": 19
+        "X2": 18
       },
       "overUnder": {
-        "over2_5": 71,
-        "under2_5": 29,
-        "oddsOver": "1.34",
-        "oddsUnder": "3.28"
+        "over2_5": 72,
+        "under2_5": 28,
+        "oddsOver": "1.32",
+        "oddsUnder": "3.39"
       },
       "btts": {
-        "yes": 50,
-        "no": 50
+        "yes": 51,
+        "no": 49
       },
       "correctScore": {
         "score": "2-0",
@@ -731,7 +804,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Newcastle United vs Manchester United: Dixon-Coles P(H)81% D11% A7% • xG 2.98-0.77 • most likely score 2-0 (11%) • Home Win confidence 81% • strengths from real standings",
+      "whyWin": "Newcastle United vs Manchester United: Dixon-Coles P(H)82% D11% A7% • xG 2.99-0.77 • most likely score 2-0 (11%) • Home Win confidence 82% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -743,7 +816,7 @@
       "date": "2026-12-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "32h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "AFC Bournemouth",
       "away": "Brighton & Hove Albion",
       "league": "Premier League",
@@ -816,7 +889,7 @@
       "date": "2026-12-04",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "80h to kickoff",
+      "countdown": "57h to kickoff",
       "home": "Telstar 1963",
       "away": "FC Groningen",
       "league": "Eredivisie",
@@ -889,7 +962,7 @@
       "date": "2026-12-04",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "80h to kickoff",
+      "countdown": "57h to kickoff",
       "home": "Sheffield United",
       "away": "West Ham United",
       "league": "Championship",
@@ -962,7 +1035,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "Everton",
       "away": "Fulham",
       "league": "Premier League",
@@ -980,9 +1053,9 @@
         "away": 18
       },
       "xg": {
-        "home": "1.25",
+        "home": "1.26",
         "away": "0.59",
-        "total": "1.84"
+        "total": "1.85"
       },
       "doubleChance": {
         "12": 72,
@@ -1023,7 +1096,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Everton vs Fulham: Dixon-Coles P(H)54% D28% A18% • xG 1.25-0.59 • most likely score 1-0 (21%) • Home Win confidence 54% • strengths from real standings",
+      "whyWin": "Everton vs Fulham: Dixon-Coles P(H)54% D28% A18% • xG 1.26-0.59 • most likely score 1-0 (21%) • Home Win confidence 54% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1035,7 +1108,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "Nottingham Forest",
       "away": "Brighton & Hove Albion",
       "league": "Premier League",
@@ -1063,10 +1136,10 @@
         "X2": 16
       },
       "overUnder": {
-        "over2_5": 59,
-        "under2_5": 41,
-        "oddsOver": "1.61",
-        "oddsUnder": "2.32"
+        "over2_5": 60,
+        "under2_5": 40,
+        "oddsOver": "1.58",
+        "oddsUnder": "2.38"
       },
       "btts": {
         "yes": 34,
@@ -1108,7 +1181,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "Aston Villa",
       "away": "Crystal Palace",
       "league": "Premier League",
@@ -1126,9 +1199,9 @@
         "away": 3
       },
       "xg": {
-        "home": "3.94",
-        "away": "0.68",
-        "total": "4.62"
+        "home": "3.95",
+        "away": "0.69",
+        "total": "4.64"
       },
       "doubleChance": {
         "12": 94,
@@ -1169,7 +1242,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Aston Villa vs Crystal Palace: Dixon-Coles P(H)90% D6% A3% • xG 3.94-0.68 • most likely score 3-0 (11%) • Home Win confidence 90% • strengths from real standings",
+      "whyWin": "Aston Villa vs Crystal Palace: Dixon-Coles P(H)90% D6% A3% • xG 3.95-0.69 • most likely score 3-0 (11%) • Home Win confidence 90% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1181,7 +1254,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "AFC Bournemouth",
       "away": "Hull City A",
       "league": "Premier League",
@@ -1254,7 +1327,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "Brentford",
       "away": "Manchester City",
       "league": "Premier League",
@@ -1272,9 +1345,9 @@
         "away": 47
       },
       "xg": {
-        "home": "1.29",
+        "home": "1.30",
         "away": "1.66",
-        "total": "2.95"
+        "total": "2.96"
       },
       "doubleChance": {
         "12": 78,
@@ -1282,10 +1355,10 @@
         "X2": 69
       },
       "overUnder": {
-        "over2_5": 56,
-        "under2_5": 44,
-        "oddsOver": "1.70",
-        "oddsUnder": "2.16"
+        "over2_5": 57,
+        "under2_5": 43,
+        "oddsOver": "1.67",
+        "oddsUnder": "2.21"
       },
       "btts": {
         "yes": 58,
@@ -1315,7 +1388,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Brentford vs Manchester City: Dixon-Coles P(H)31% D22% A47% • xG 1.29-1.66 • most likely score 1-1 (10%) • Away Win confidence 47% • strengths from real standings",
+      "whyWin": "Brentford vs Manchester City: Dixon-Coles P(H)31% D22% A47% • xG 1.30-1.66 • most likely score 1-1 (10%) • Away Win confidence 47% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1327,7 +1400,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "Chelsea",
       "away": "Liverpool",
       "league": "Premier League",
@@ -1336,13 +1409,13 @@
       "status": "TIMED",
       "pred": "Away Win",
       "sub": "2 • Full Time",
-      "conf": 53,
+      "conf": 54,
       "odds": "1.78",
       "value": "+2%",
       "probs": {
         "home": 25,
         "draw": 21,
-        "away": 53
+        "away": 54
       },
       "xg": {
         "home": "1.20",
@@ -1351,7 +1424,7 @@
       },
       "doubleChance": {
         "12": 79,
-        "1X": 47,
+        "1X": 46,
         "X2": 75
       },
       "overUnder": {
@@ -1388,7 +1461,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Chelsea vs Liverpool: Dixon-Coles P(H)25% D21% A53% • xG 1.20-1.86 • most likely score 1-2 (10%) • Away Win confidence 53% • strengths from real standings",
+      "whyWin": "Chelsea vs Liverpool: Dixon-Coles P(H)25% D21% A54% • xG 1.20-1.86 • most likely score 1-2 (10%) • Away Win confidence 54% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1400,7 +1473,7 @@
       "date": "2026-12-05",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
+      "countdown": "81h to kickoff",
       "home": "Newcastle United",
       "away": "Sunderland A",
       "league": "Premier League",
@@ -1465,301 +1538,29 @@
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
-    },
-    {
-      "id": "en.1:2026-12-05:Leeds United FC:Ipswich Town FC",
-      "slug": "leeds-united-vs-ipswich-town-prediction",
-      "utcDate": "2026-12-05T15:00:00Z",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 91,
-      "odds": "1.04",
-      "value": "+21%",
-      "probs": {
-        "home": 91,
-        "draw": 7,
-        "away": 2
-      },
-      "xg": {
-        "home": "3.35",
-        "away": "0.39",
-        "total": "3.74"
-      },
-      "doubleChance": {
-        "12": 93,
-        "1X": 97,
-        "X2": 9
-      },
-      "overUnder": {
-        "over2_5": 71,
-        "under2_5": 29,
-        "oddsOver": "1.34",
-        "oddsUnder": "3.28"
-      },
-      "btts": {
-        "yes": 31,
-        "no": 69
-      },
-      "correctScore": {
-        "score": "3-0",
-        "prob": 16
-      },
-      "topScores": [
-        {
-          "score": "3-0",
-          "prob": 16
-        },
-        {
-          "score": "2-0",
-          "prob": 14
-        },
-        {
-          "score": "4-0",
-          "prob": 13
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Leeds United vs Ipswich Town: Dixon-Coles P(H)91% D7% A2% • xG 3.35-0.39 • most likely score 3-0 (16%) • Home Win confidence 91% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-05:Manchester United FC:Coventry City FC",
-      "slug": "manchester-united-vs-coventry-city-prediction",
-      "utcDate": "2026-12-05T15:00:00Z",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
-      "home": "Manchester United",
-      "away": "Coventry City",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 91,
-      "odds": "1.04",
-      "value": "+21%",
-      "probs": {
-        "home": 91,
-        "draw": 6,
-        "away": 3
-      },
-      "xg": {
-        "home": "3.95",
-        "away": "0.63",
-        "total": "4.58"
-      },
-      "doubleChance": {
-        "12": 94,
-        "1X": 97,
-        "X2": 9
-      },
-      "overUnder": {
-        "over2_5": 82,
-        "under2_5": 18,
-        "oddsOver": "1.16",
-        "oddsUnder": "5.28"
-      },
-      "btts": {
-        "yes": 45,
-        "no": 55
-      },
-      "correctScore": {
-        "score": "3-0",
-        "prob": 12
-      },
-      "topScores": [
-        {
-          "score": "3-0",
-          "prob": 12
-        },
-        {
-          "score": "4-0",
-          "prob": 12
-        },
-        {
-          "score": "5-0",
-          "prob": 9
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Manchester United vs Coventry City: Dixon-Coles P(H)91% D6% A3% • xG 3.95-0.63 • most likely score 3-0 (12%) • Home Win confidence 91% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-05:Tottenham Hotspur FC:Arsenal FC",
-      "slug": "tottenham-hotspur-vs-arsenal-prediction",
-      "utcDate": "2026-12-05T15:00:00Z",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 44,
-      "odds": "2.15",
-      "value": "+0%",
-      "probs": {
-        "home": 23,
-        "draw": 33,
-        "away": 44
-      },
-      "xg": {
-        "home": "0.58",
-        "away": "0.96",
-        "total": "1.54"
-      },
-      "doubleChance": {
-        "12": 67,
-        "1X": 56,
-        "X2": 77
-      },
-      "overUnder": {
-        "over2_5": 20,
-        "under2_5": 80,
-        "oddsOver": "4.75",
-        "oddsUnder": "1.19"
-      },
-      "btts": {
-        "yes": 26,
-        "no": 74
-      },
-      "correctScore": {
-        "score": "0-1",
-        "prob": 21
-      },
-      "topScores": [
-        {
-          "score": "0-1",
-          "prob": 21
-        },
-        {
-          "score": "0-0",
-          "prob": 21
-        },
-        {
-          "score": "1-0",
-          "prob": 13
-        }
-      ],
-      "asianHandicap": "Away +0.25",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Tottenham Hotspur vs Arsenal: Dixon-Coles P(H)23% D33% A44% • xG 0.58-0.96 • most likely score 0-1 (21%) • Away Win confidence 44% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "de.1:2026-12-05:FC Augsburg:1. FC Köln",
-      "slug": "fc-augsburg-vs-1-fc-koeln-prediction",
-      "utcDate": "2026-12-05T15:00:00Z",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "104h to kickoff",
-      "home": "FC Augsburg",
-      "away": "1. FC Köln",
-      "league": "Bundesliga",
-      "code": "BL1",
-      "flag": "🇩🇪",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 85,
-      "odds": "1.12",
-      "value": "+18%",
-      "probs": {
-        "home": 85,
-        "draw": 10,
-        "away": 5
-      },
-      "xg": {
-        "home": "2.96",
-        "away": "0.57",
-        "total": "3.53"
-      },
-      "doubleChance": {
-        "12": 90,
-        "1X": 95,
-        "X2": 15
-      },
-      "overUnder": {
-        "over2_5": 67,
-        "under2_5": 33,
-        "oddsOver": "1.42",
-        "oddsUnder": "2.88"
-      },
-      "btts": {
-        "yes": 41,
-        "no": 59
-      },
-      "correctScore": {
-        "score": "2-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "2-0",
-          "prob": 13
-        },
-        {
-          "score": "3-0",
-          "prob": 13
-        },
-        {
-          "score": "4-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "FC Augsburg vs 1. FC Köln: Dixon-Coles P(H)85% D10% A5% • xG 2.96-0.57 • most likely score 2-0 (13%) • Home Win confidence 85% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
     }
   ],
   "results": [
+    {
+      "slug": "coventry-city-vs-ipswich-town-prediction",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "league": "Premier League",
+      "code": "eng.1",
+      "utcDate": "2026-12-01T20:00:00.000Z",
+      "date": "2026-12-01",
+      "status": "FINISHED",
+      "scoreHome": 2,
+      "scoreAway": 0,
+      "scoreText": "Coventry City 2-0 Ipswich Town",
+      "homeLine": "Coventry City 2-0 Ipswich Town",
+      "pred": "Home Win",
+      "conf": 57,
+      "odds": "1.68",
+      "res": "1",
+      "result1X2": "1",
+      "hit": true
+    },
     {
       "slug": "be-sat-kermanshah-fc-vs-shenavar-sazi-qeshm-prediction",
       "home": "Be'sat Kermanshah FC",
@@ -2339,71 +2140,51 @@
       "res": "1",
       "result1X2": "1",
       "hit": true
-    },
-    {
-      "slug": "yokohama-f-marinos-vs-fc-tokyo-prediction",
-      "home": "Yokohama F. Marinos",
-      "away": "FC Tokyo",
-      "league": "Japanese J1 League",
-      "code": "",
-      "utcDate": "2026-11-29T05:00:00+00:00",
-      "date": "2026-11-29",
-      "status": "FINISHED",
-      "scoreHome": 1,
-      "scoreAway": 1,
-      "scoreText": "Yokohama F. Marinos 1-1 FC Tokyo",
-      "homeLine": "Yokohama F. Marinos 1-1 FC Tokyo",
-      "pred": "Home Win",
-      "conf": null,
-      "odds": null,
-      "res": "X",
-      "result1X2": "X",
-      "hit": false
     }
   ],
   "news": [
     {
-      "title": "Leboeuf: A Man City win would have meant more than just three points",
+      "title": "Transfer rumors, news: Manchester United eye move for Mahamadou Nagida",
+      "league": "Premier League",
+      "time": "5h ago",
+      "published": "2026-12-01T23:58:21.000Z",
+      "excerpt": "Manchester United are reportedly continuing to look at options to improve their defense under Mauricio Pochettino. Transfer Talk has the lat",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1754183_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Moreno calls Arteta 'embarrassing' for not admitting to Gyökeres handball",
       "league": "Premier League",
       "time": "6h ago",
-      "published": "2026-12-01T00:02:52.000Z",
-      "excerpt": "Frank Leboeuf believes Manchester City's 2-2 draw with Arsenal was a missed opportunity to gain valuable momentum in the Premier League titl",
+      "published": "2026-12-01T23:23:51.000Z",
+      "excerpt": "Ale Moreno sounds off on Mikel Arteta's response to the controversial decision not to award Manchester City a late penalty against Arsenal.",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50648647/man-city-win-meant-more-just-three-points",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50657736/moreno-calls-arteta-embarrassing-not-admitting-gyokeres-handball",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Moreno_calls_Arteta_embarrassing_for_not_admitting_to_Gyokeres_handball/dm_261201_Moreno_calls_Arteta_embarrassing_for_not_admitting_to_Gyokeres_handball.jpg",
       "category": "football"
     },
     {
-      "title": "Hislop: This gives VAR's doubters more ammunition",
-      "league": "Premier League",
-      "time": "6h ago",
-      "published": "2026-12-01T00:01:20.000Z",
-      "excerpt": "Shaka Hislop believes the VAR controversy in Manchester City's draw with Arsenal could do serious damage to the technology's reputation and ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50648629/gives-var-doubters-more-ammunition",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Pulisic kept in check over 90 minutes as GK gaffe gifts Milan win",
-      "league": "Serie A",
-      "time": "8h ago",
-      "published": "2026-11-30T22:13:19.000Z",
-      "excerpt": "AC Milan are back up to fourth in Serie A as a glaring mistake from Cagliari goalkeeper Elia Caprile allowed the Ruben Amorim's side to clai",
-      "source": "ESPN",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401875019",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753730_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Espanyol vs. Getafe - Game Highlights",
+      "title": "Rodri's journey from university to the Ballon d'Or",
       "league": "La Liga",
-      "time": "8h ago",
-      "published": "2026-11-30T22:06:52.000Z",
-      "excerpt": "Watch the Game Highlights from Espanyol vs. Getafe, 12/01/2026",
+      "time": "9h ago",
+      "published": "2026-12-01T19:48:12.000Z",
+      "excerpt": "Martin Ainstein retraces the footsteps of a young Rodri to find out why the Ballon d'Or winner's career almost ended before it even began.",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50647744/espanyol-vs-getafe-game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/a2d8e485-e1d7-4a25-8ef6-632d2b616daf/a2d8e485-e1d7-4a25-8ef6-632d2b616daf.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50656346/rodri-journey-university-ballon-dor",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Bayern's Kimmich gets three-game Bundesliga ban for pulling rival's hair",
+      "league": "Bundesliga",
+      "time": "12h ago",
+      "published": "2026-12-01T17:26:59.000Z",
+      "excerpt": "Bayern Munich captain Joshua Kimmich has been banned for three Bundesliga games for pulling an opponent's hair against Hamburg SV last weeke",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50654968/bayern-munich-kimmich-3-game-bundesliga-ban-hair-pull",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1754063_1296x729_16-9.jpg",
       "category": "football"
     }
   ],
