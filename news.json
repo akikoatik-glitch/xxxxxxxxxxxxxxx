@@ -1,54 +1,87 @@
 {
-  "lastUpdate": "2026-12-03T06:54:16.449Z",
+  "lastUpdate": "2026-12-04T06:50:41.371Z",
   "news": [
     {
-      "title": "Lamine Yamal injury scare follows Barcelona masterclass vs. Atlético Madrid",
-      "league": "La Liga",
-      "time": "0h ago",
-      "published": "2026-12-03T06:34:57.000Z",
-      "excerpt": "Sam Marsden reports on Lamine Yamal's standout performance and injury scare in Barcelona's 2-1 win over Atlético Madrid.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50672759/lamine-yamal-injury-scare-follows-barcelona-masterclass-vs-atletico-madrid",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Watchfolder_Sequence_436_16/dm_261203_Watchfolder_Sequence_436_16.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Simeone wonders 'what would happen' if Yamal could play for Atlético",
-      "league": "La Liga",
-      "time": "6h ago",
-      "published": "2026-12-03T00:23:29.000Z",
-      "excerpt": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Mad",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754793_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
+      "title": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
       "league": "Premier League",
       "time": "6h ago",
-      "published": "2026-12-03T00:22:21.000Z",
-      "excerpt": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with",
+      "published": "2026-12-04T00:25:25.000Z",
+      "excerpt": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-      "league": "Premier League",
-      "time": "6h ago",
-      "published": "2026-12-03T00:14:33.000Z",
-      "excerpt": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's r",
+      "title": "Luis Enrique reveals he has 'already finished' GTA VI",
+      "league": "Ligue 1",
+      "time": "7h ago",
+      "published": "2026-12-03T23:41:29.000Z",
+      "excerpt": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Burley: Tottenham's attacking problems are clear",
+      "league": "Premier League",
+      "time": "7h ago",
+      "published": "2026-12-03T23:41:24.000Z",
+      "excerpt": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
+      "league": "Serie A",
+      "time": "9h ago",
+      "published": "2026-12-03T21:48:10.000Z",
+      "excerpt": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755257_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+      "league": "La Liga",
+      "time": "16h ago",
+      "published": "2026-12-03T14:35:38.000Z",
+      "excerpt": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754727_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Carlos Tevez reveals Real Madrid agreement, says Sir Alex Ferguson 'lied to my face'",
+      "league": "La Liga",
+      "time": "18h ago",
+      "published": "2026-12-03T12:03:01.000Z",
+      "excerpt": "Former Manchester United striker Carlos Tevez has revealed how close he was to joining Real Madrid in 2009.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50674158/carlos-tevez-alex-ferguson-manchester-united-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754989_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+      "league": "Champions League",
+      "time": "20h ago",
+      "published": "2026-12-03T10:46:25.000Z",
+      "excerpt": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
       "league": "Serie A",
-      "time": "7h ago",
+      "time": "02/12/2026",
       "published": "2026-12-02T23:03:05.000Z",
       "excerpt": "Manchester United are among the clubs interested in signing Lazio center back Oliver Provstgaard. Transfer Talk has the latest.",
       "source": "ESPN",
@@ -59,7 +92,7 @@
     {
       "title": "Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern",
       "league": "Bundesliga",
-      "time": "13h ago",
+      "time": "02/12/2026",
       "published": "2026-12-02T17:52:04.000Z",
       "excerpt": "Bayern Munich goalkeeper Jonas Urbig suffered bruising to his skull in the team's German Cup win over Hertha Berlin, the club said on Wednes",
       "source": "ESPN",
@@ -70,7 +103,7 @@
     {
       "title": "Dortmund legend Owomoyela: Matter of time before Bellingham's first Bundesliga goal",
       "league": "Bundesliga",
-      "time": "14h ago",
+      "time": "02/12/2026",
       "published": "2026-12-02T16:47:32.000Z",
       "excerpt": "Borussia Dortmund legend Patrick Owomoyela has been impressed by Jobe Bellingham's development at the club and says it's only a matter of ti",
       "source": "ESPN",
@@ -80,24 +113,13 @@
     },
     {
       "title": "January transfer window preview: What do Europe's big clubs need?",
-      "league": "Serie A",
-      "time": "21h ago",
+      "league": "Ligue 1",
+      "time": "02/12/2026",
       "published": "2026-12-02T09:12:07.000Z",
       "excerpt": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
       "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Manchester United eye move for Mahamadou Nagida",
-      "league": "Ligue 1",
-      "time": "01/12/2026",
-      "published": "2026-12-01T23:58:21.000Z",
-      "excerpt": "Manchester United are reportedly continuing to look at options to improve their defense under Mauricio Pochettino. Transfer Talk has the lat",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1754183_1296x729_16-9.jpg",
       "category": "football"
     },
     {
@@ -109,17 +131,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
       "image": "https://a.espncdn.com/photo/2026/1129/r1753016_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "José Mourinho hails Jude Bellingham but refuses Zinedine Zidane comparison",
-      "league": "Champions League",
-      "time": "27/11/2026",
-      "published": "2026-11-27T14:59:16.000Z",
-      "excerpt": "José Mourinho called Jude Bellingham \"one of the best players of his generation\" on Friday, but refused to compare the England star with Rea",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane",
-      "image": "https://a.espncdn.com/photo/2026/1126/r1751439_1296x729_16-9.jpg",
       "category": "football"
     }
   ]
