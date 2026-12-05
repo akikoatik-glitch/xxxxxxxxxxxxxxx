@@ -5,24 +5,8 @@
   <link>https://xwhiz.com</link>
   <description>Daily statistical football predictions powered by Dixon-Coles + Elo. 1X2, Over/Under 2.5, BTTS and correct score on real fixtures.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 16:49:50 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:49:06 GMT</lastBuildDate>
   <atom:link href="https://xwhiz.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title>Telstar 1963 vs FC Groningen — Away Win @ 2.42</title>
-    <link>https://xwhiz.com/predictions/telstar-1963-vs-fc-groningen-prediction.html</link>
-    <guid isPermaLink="true">https://xwhiz.com/predictions/telstar-1963-vs-fc-groningen-prediction.html</guid>
-    <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-    <description>Eredivisie — 39% confidence. Away Win at 2.42. Match kickoff: Fri, 04 Dec 2026 15:00:00 GMT.</description>
-    <category>Eredivisie</category>
-  </item>
-  <item>
-    <title>Sheffield United vs West Ham United — Home Win @ 2.06</title>
-    <link>https://xwhiz.com/predictions/sheffield-united-vs-west-ham-united-prediction.html</link>
-    <guid isPermaLink="true">https://xwhiz.com/predictions/sheffield-united-vs-west-ham-united-prediction.html</guid>
-    <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-    <description>Championship — 46% confidence. Home Win at 2.06. Match kickoff: Fri, 04 Dec 2026 15:00:00 GMT.</description>
-    <category>Championship</category>
-  </item>
   <item>
     <title>Tottenham Hotspur vs Arsenal — Away Win @ 2.17</title>
     <link>https://xwhiz.com/predictions/tottenham-hotspur-vs-arsenal-prediction.html</link>
@@ -197,6 +181,22 @@
     <guid isPermaLink="true">https://xwhiz.com/predictions/racing-club-de-lens-vs-le-havre-ac-prediction.html</guid>
     <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
     <description>Ligue 1 — 75% confidence. Home Win at 1.27. Match kickoff: Sat, 05 Dec 2026 15:00:00 GMT.</description>
+    <category>Ligue 1</category>
+  </item>
+  <item>
+    <title>Lille OSC vs AJ Auxerre — Home Win @ 1.03</title>
+    <link>https://xwhiz.com/predictions/lille-osc-vs-aj-auxerre-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/lille-osc-vs-aj-auxerre-prediction.html</guid>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+    <description>Ligue 1 — 93% confidence. Home Win at 1.03. Match kickoff: Sat, 05 Dec 2026 15:00:00 GMT.</description>
+    <category>Ligue 1</category>
+  </item>
+  <item>
+    <title>Olympique de Marseille vs OGC Nice — Home Win @ 1.72</title>
+    <link>https://xwhiz.com/predictions/olympique-de-marseille-vs-ogc-nice-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/olympique-de-marseille-vs-ogc-nice-prediction.html</guid>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+    <description>Ligue 1 — 55% confidence. Home Win at 1.72. Match kickoff: Sat, 05 Dec 2026 15:00:00 GMT.</description>
     <category>Ligue 1</category>
   </item>
 </channel>

@@ -1,32 +1,76 @@
 {
-  "lastUpdate": "2026-12-04T16:49:49.949Z",
+  "lastUpdate": "2026-12-05T00:49:05.384Z",
   "news": [
     {
-      "title": "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash",
-      "league": "Premier League",
+      "title": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+      "league": "Ligue 1",
       "time": "0h ago",
-      "published": "2026-12-04T16:23:11.000Z",
-      "excerpt": "Arteta shares his frustration with Arsenal's run of four straight draws in all competitions as they prepare for the North London Derby with ",
+      "published": "2026-12-05T00:38:51.000Z",
+      "excerpt": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50685164/arteta-frustrated-arsenal-run-draws-ahead-spurs-clash",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash.jpg",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401876378",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Chelsea boss Xabi Alonso dismisses job under threat: 'Paper talk than real talk'",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-04T16:01:24.000Z",
-      "excerpt": "Xabi Alonso dismissed as \"paper talk\" any suggestion that his job could be under threat if Wednesday's win over Crystal Palace fails to spar",
+      "title": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+      "league": "Bundesliga",
+      "time": "1h ago",
+      "published": "2026-12-04T23:31:35.000Z",
+      "excerpt": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 vict",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755508_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
+      "league": "Bundesliga",
+      "time": "1h ago",
+      "published": "2026-12-04T22:56:01.000Z",
+      "excerpt": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn i",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Alavés vs. Espanyol - Game Highlights",
+      "league": "La Liga",
+      "time": "2h ago",
+      "published": "2026-12-04T22:19:53.000Z",
+      "excerpt": "Watch the Game Highlights from Alavés vs. Espanyol, 12/05/2026",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50687057/alaves-vs-espanyol-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/3da93e9b-9d77-4c29-849e-74ddcdcab420/3da93e9b-9d77-4c29-849e-74ddcdcab420.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
+      "league": "Premier League",
+      "time": "2h ago",
+      "published": "2026-12-04T21:50:33.000Z",
+      "excerpt": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
+      "league": "Premier League",
+      "time": "7h ago",
+      "published": "2026-12-04T17:43:40.000Z",
+      "excerpt": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755538_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
       "league": "La Liga",
-      "time": "2h ago",
+      "time": "10h ago",
       "published": "2026-12-04T13:55:35.000Z",
       "excerpt": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstrin",
       "source": "ESPN",
@@ -35,20 +79,9 @@
       "category": "football"
     },
     {
-      "title": "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031",
-      "league": "La Liga",
-      "time": "5h ago",
-      "published": "2026-12-04T11:41:47.000Z",
-      "excerpt": "Real Madrid captain Federico Valverde has agreed a new contract which will run until 2031, the club confirmed on Friday.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031",
-      "image": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "Luis Enrique reveals he has 'already finished' GTA VI",
       "league": "Ligue 1",
-      "time": "17h ago",
+      "time": "03/12/2026",
       "published": "2026-12-03T23:41:29.000Z",
       "excerpt": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
       "source": "ESPN",
@@ -59,7 +92,7 @@
     {
       "title": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
       "league": "Serie A",
-      "time": "19h ago",
+      "time": "03/12/2026",
       "published": "2026-12-03T21:48:10.000Z",
       "excerpt": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
       "source": "ESPN",
@@ -87,39 +120,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha",
       "image": "https://a.espncdn.com/photo/2026/1202/r1754748_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern",
-      "league": "Bundesliga",
-      "time": "02/12/2026",
-      "published": "2026-12-02T17:52:04.000Z",
-      "excerpt": "Bayern Munich goalkeeper Jonas Urbig suffered bruising to his skull in the team's German Cup win over Hertha Berlin, the club said on Wednes",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754373_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Dortmund legend Owomoyela: Matter of time before Bellingham's first Bundesliga goal",
-      "league": "Bundesliga",
-      "time": "02/12/2026",
-      "published": "2026-12-02T16:47:32.000Z",
-      "excerpt": "Borussia Dortmund legend Patrick Owomoyela has been impressed by Jobe Bellingham's development at the club and says it's only a matter of ti",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50664905/jobe-bellingham-borussia-dortmund-patrick-owomoyela",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754516_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "January transfer window preview: What do Europe's big clubs need?",
-      "league": "Ligue 1",
-      "time": "02/12/2026",
-      "published": "2026-12-02T09:12:07.000Z",
-      "excerpt": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
       "category": "football"
     },
     {
