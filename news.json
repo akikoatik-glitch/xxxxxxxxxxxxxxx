@@ -1,10 +1,21 @@
 {
-  "lastUpdate": "2026-12-06T03:07:55.484Z",
+  "lastUpdate": "2026-12-06T13:10:18.931Z",
   "news": [
+    {
+      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-12-06T09:57:05.000Z",
+      "excerpt": "Phil Foden is facing an increasingly uncertain future at Man City, and AC Milan are still interested in Man United's Bruno Fernandes. Transf",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
       "league": "Premier League",
-      "time": "1h ago",
+      "time": "11h ago",
       "published": "2026-12-06T01:20:04.000Z",
       "excerpt": "Wayne Rooney has been cut off from any news in the past three weeks, and it's fair to say he's missed out on A LOT of things that have happe",
       "source": "ESPN",
@@ -13,20 +24,9 @@
       "category": "football"
     },
     {
-      "title": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
-      "league": "Premier League",
-      "time": "2h ago",
-      "published": "2026-12-06T01:06:19.000Z",
-      "excerpt": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
       "league": "La Liga",
-      "time": "2h ago",
+      "time": "12h ago",
       "published": "2026-12-06T00:33:40.000Z",
       "excerpt": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday",
       "source": "ESPN",
@@ -37,7 +37,7 @@
     {
       "title": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
       "league": "La Liga",
-      "time": "2h ago",
+      "time": "12h ago",
       "published": "2026-12-06T00:32:22.000Z",
       "excerpt": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
       "source": "ESPN",
@@ -48,7 +48,7 @@
     {
       "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
       "league": "Champions League",
-      "time": "3h ago",
+      "time": "13h ago",
       "published": "2026-12-05T23:15:06.000Z",
       "excerpt": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goal",
       "source": "ESPN",
@@ -59,7 +59,7 @@
     {
       "title": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
       "league": "Serie A",
-      "time": "4h ago",
+      "time": "14h ago",
       "published": "2026-12-05T22:48:09.000Z",
       "excerpt": "Scott McTominay missed a penalty as Napoli suffered a 1-0 defeat at home to Lecce in Serie A on Saturday.",
       "source": "ESPN",
@@ -70,7 +70,7 @@
     {
       "title": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
       "league": "Bundesliga",
-      "time": "17h ago",
+      "time": "05/12/2026",
       "published": "2026-12-05T09:44:04.000Z",
       "excerpt": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
       "source": "ESPN",

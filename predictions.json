@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "lastUpdate": "2026-12-06T03:07:55.541Z",
-  "predictionGenerated": "2026-12-06T03:07:55.541Z",
-  "dataTimestamp": "2026-12-06T03:07:52.377Z",
+  "lastUpdate": "2026-12-06T13:10:18.980Z",
+  "predictionGenerated": "2026-12-06T13:10:18.980Z",
+  "dataTimestamp": "2026-12-06T13:10:16.666Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:74+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:34+upcoming:30+fixtures:60)",
   "matches": [
     {
       "id": "es.1:2026-12-06:CA Osasuna:Elche CF",
@@ -13,7 +13,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "CA Osasuna",
       "away": "Elche CF",
       "league": "La Liga",
@@ -22,59 +22,59 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.55",
-      "value": "+6%",
+      "conf": 70,
+      "odds": "1.37",
+      "value": "+10%",
       "probs": {
-        "home": 61,
-        "draw": 22,
-        "away": 17
+        "home": 70,
+        "draw": 17,
+        "away": 13
       },
       "xg": {
-        "home": "1.72",
-        "away": "0.75",
-        "total": "2.47"
+        "home": "2.16",
+        "away": "0.78",
+        "total": "2.94"
       },
       "doubleChance": {
-        "12": 78,
-        "1X": 83,
-        "X2": 39
+        "12": 83,
+        "1X": 87,
+        "X2": 30
       },
       "overUnder": {
-        "over2_5": 45,
-        "under2_5": 55,
-        "oddsOver": "2.11",
-        "oddsUnder": "1.73"
+        "over2_5": 56,
+        "under2_5": 44,
+        "oddsOver": "1.70",
+        "oddsUnder": "2.16"
       },
       "btts": {
-        "yes": 43,
-        "no": 57
+        "yes": 47,
+        "no": 53
       },
       "correctScore": {
-        "score": "1-0",
-        "prob": 15
+        "score": "2-0",
+        "prob": 12
       },
       "topScores": [
-        {
-          "score": "1-0",
-          "prob": 15
-        },
         {
           "score": "2-0",
           "prob": 12
         },
         {
-          "score": "1-1",
+          "score": "1-0",
+          "prob": 12
+        },
+        {
+          "score": "2-1",
           "prob": 10
         }
       ],
-      "asianHandicap": "Home -1.0",
+      "asianHandicap": "Home -1.5",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "CA Osasuna vs Elche CF: Dixon-Coles P(H)61% D22% A17% • xG 1.72-0.75 • most likely score 1-0 (15%) • Home Win confidence 61% • strengths from real standings",
+      "whyWin": "CA Osasuna vs Elche CF: Dixon-Coles P(H)70% D17% A13% • xG 2.16-0.78 • most likely score 2-0 (12%) • Home Win confidence 70% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -86,7 +86,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Sevilla",
       "away": "Málaga CF",
       "league": "La Liga",
@@ -159,7 +159,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Deportivo Alavés",
       "away": "RCD Espanyol de Barcelona",
       "league": "La Liga",
@@ -168,59 +168,59 @@
       "status": "TIMED",
       "pred": "Away Win",
       "sub": "2 • Full Time",
-      "conf": 49,
-      "odds": "1.93",
-      "value": "+0%",
+      "conf": 57,
+      "odds": "1.68",
+      "value": "+3%",
       "probs": {
         "home": 22,
-        "draw": 28,
-        "away": 49
+        "draw": 22,
+        "away": 57
       },
       "xg": {
-        "home": "0.70",
-        "away": "1.21",
-        "total": "1.91"
+        "home": "0.96",
+        "away": "1.74",
+        "total": "2.70"
       },
       "doubleChance": {
-        "12": 72,
-        "1X": 51,
+        "12": 78,
+        "1X": 43,
         "X2": 78
       },
       "overUnder": {
-        "over2_5": 30,
-        "under2_5": 70,
-        "oddsOver": "3.17",
-        "oddsUnder": "1.36"
+        "over2_5": 51,
+        "under2_5": 49,
+        "oddsOver": "1.86",
+        "oddsUnder": "1.94"
       },
       "btts": {
-        "yes": 34,
-        "no": 66
+        "yes": 50,
+        "no": 50
       },
       "correctScore": {
         "score": "0-1",
-        "prob": 19
+        "prob": 13
       },
       "topScores": [
         {
           "score": "0-1",
-          "prob": 19
-        },
-        {
-          "score": "0-0",
-          "prob": 14
+          "prob": 13
         },
         {
           "score": "1-1",
-          "prob": 12
+          "prob": 10
+        },
+        {
+          "score": "0-2",
+          "prob": 10
         }
       ],
-      "asianHandicap": "Away +0.50",
+      "asianHandicap": "Away +0.75",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Deportivo Alavés vs RCD Espanyol de Barcelona: Dixon-Coles P(H)22% D28% A49% • xG 0.70-1.21 • most likely score 0-1 (19%) • Away Win confidence 49% • strengths from real standings",
+      "whyWin": "Deportivo Alavés vs RCD Espanyol de Barcelona: Dixon-Coles P(H)22% D22% A57% • xG 0.96-1.74 • most likely score 0-1 (13%) • Away Win confidence 57% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -232,7 +232,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Club Atlético de Madrid",
       "away": "Real Betis Balompié",
       "league": "La Liga",
@@ -305,7 +305,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Real Racing Club de Santander",
       "away": "RC Deportivo La Coruña",
       "league": "La Liga",
@@ -378,7 +378,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "FC Barcelona",
       "away": "RC Celta de Vigo",
       "league": "La Liga",
@@ -387,50 +387,50 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 95,
-      "odds": "1.01",
-      "value": "+22%",
+      "conf": 89,
+      "odds": "1.07",
+      "value": "+19%",
       "probs": {
-        "home": 95,
-        "draw": 4,
-        "away": 1
+        "home": 89,
+        "draw": 8,
+        "away": 4
       },
       "xg": {
-        "home": "4.20",
-        "away": "0.39",
-        "total": "4.59"
+        "home": "3.27",
+        "away": "0.51",
+        "total": "3.78"
       },
       "doubleChance": {
-        "12": 96,
-        "1X": 97,
-        "X2": 5
+        "12": 92,
+        "1X": 96,
+        "X2": 11
       },
       "overUnder": {
-        "over2_5": 81,
-        "under2_5": 19,
-        "oddsOver": "1.17",
-        "oddsUnder": "5.00"
+        "over2_5": 71,
+        "under2_5": 29,
+        "oddsOver": "1.34",
+        "oddsUnder": "3.28"
       },
       "btts": {
-        "yes": 32,
-        "no": 68
+        "yes": 38,
+        "no": 62
       },
       "correctScore": {
-        "score": "4-0",
-        "prob": 15
+        "score": "3-0",
+        "prob": 14
       },
       "topScores": [
-        {
-          "score": "4-0",
-          "prob": 15
-        },
         {
           "score": "3-0",
           "prob": 14
         },
         {
-          "score": "5-0",
+          "score": "2-0",
           "prob": 13
+        },
+        {
+          "score": "4-0",
+          "prob": 11
         }
       ],
       "asianHandicap": "Home -2.0",
@@ -439,7 +439,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "FC Barcelona vs RC Celta de Vigo: Dixon-Coles P(H)95% D4% A1% • xG 4.20-0.39 • most likely score 4-0 (15%) • Home Win confidence 95% • strengths from real standings",
+      "whyWin": "FC Barcelona vs RC Celta de Vigo: Dixon-Coles P(H)89% D8% A4% • xG 3.27-0.51 • most likely score 3-0 (14%) • Home Win confidence 89% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -451,7 +451,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Getafe CF",
       "away": "Valencia CF",
       "league": "La Liga",
@@ -460,59 +460,59 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 69,
-      "odds": "1.37",
-      "value": "+10%",
+      "conf": 55,
+      "odds": "1.72",
+      "value": "+3%",
       "probs": {
-        "home": 69,
-        "draw": 20,
-        "away": 10
+        "home": 55,
+        "draw": 22,
+        "away": 22
       },
       "xg": {
-        "home": "1.75",
-        "away": "0.48",
-        "total": "2.23"
+        "home": "1.71",
+        "away": "0.98",
+        "total": "2.69"
       },
       "doubleChance": {
-        "12": 80,
-        "1X": 90,
-        "X2": 31
+        "12": 78,
+        "1X": 78,
+        "X2": 45
       },
       "overUnder": {
-        "over2_5": 38,
-        "under2_5": 62,
-        "oddsOver": "2.50",
-        "oddsUnder": "1.53"
+        "over2_5": 50,
+        "under2_5": 50,
+        "oddsOver": "1.90",
+        "oddsUnder": "1.90"
       },
       "btts": {
-        "yes": 31,
-        "no": 69
+        "yes": 50,
+        "no": 50
       },
       "correctScore": {
         "score": "1-0",
-        "prob": 20
+        "prob": 13
       },
       "topScores": [
         {
           "score": "1-0",
-          "prob": 20
+          "prob": 13
+        },
+        {
+          "score": "1-1",
+          "prob": 10
         },
         {
           "score": "2-0",
-          "prob": 17
-        },
-        {
-          "score": "0-0",
           "prob": 10
         }
       ],
-      "asianHandicap": "Home -1.3",
+      "asianHandicap": "Home -0.75",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Getafe CF vs Valencia CF: Dixon-Coles P(H)69% D20% A10% • xG 1.75-0.48 • most likely score 1-0 (20%) • Home Win confidence 69% • strengths from real standings",
+      "whyWin": "Getafe CF vs Valencia CF: Dixon-Coles P(H)55% D22% A22% • xG 1.71-0.98 • most likely score 1-0 (13%) • Home Win confidence 55% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -524,7 +524,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Athletic Club",
       "away": "Real Madrid CF",
       "league": "La Liga",
@@ -533,59 +533,59 @@
       "status": "TIMED",
       "pred": "Away Win",
       "sub": "2 • Full Time",
-      "conf": 40,
-      "odds": "2.39",
+      "conf": 48,
+      "odds": "1.97",
       "value": "+0%",
       "probs": {
-        "home": 34,
-        "draw": 26,
-        "away": 40
+        "home": 28,
+        "draw": 24,
+        "away": 48
       },
       "xg": {
-        "home": "1.09",
-        "away": "1.20",
-        "total": "2.29"
+        "home": "1.10",
+        "away": "1.53",
+        "total": "2.63"
       },
       "doubleChance": {
-        "12": 74,
-        "1X": 60,
-        "X2": 66
+        "12": 76,
+        "1X": 52,
+        "X2": 72
       },
       "overUnder": {
-        "over2_5": 40,
-        "under2_5": 60,
-        "oddsOver": "2.38",
-        "oddsUnder": "1.58"
+        "over2_5": 49,
+        "under2_5": 51,
+        "oddsOver": "1.94",
+        "oddsUnder": "1.86"
       },
       "btts": {
-        "yes": 45,
-        "no": 55
+        "yes": 51,
+        "no": 49
       },
       "correctScore": {
         "score": "0-1",
-        "prob": 13
+        "prob": 12
       },
       "topScores": [
         {
           "score": "0-1",
-          "prob": 13
+          "prob": 12
         },
         {
           "score": "1-1",
-          "prob": 12
+          "prob": 11
         },
         {
-          "score": "1-0",
-          "prob": 12
+          "score": "1-2",
+          "prob": 9
         }
       ],
-      "asianHandicap": "Level (0)",
+      "asianHandicap": "Away +0.50",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Athletic Club vs Real Madrid CF: Dixon-Coles P(H)34% D26% A40% • xG 1.09-1.20 • most likely score 0-1 (13%) • Away Win confidence 40% • strengths from real standings",
+      "whyWin": "Athletic Club vs Real Madrid CF: Dixon-Coles P(H)28% D24% A48% • xG 1.10-1.53 • most likely score 0-1 (12%) • Away Win confidence 48% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -597,7 +597,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Villarreal CF",
       "away": "Real Sociedad de Fútbol",
       "league": "La Liga",
@@ -606,50 +606,50 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 95,
+      "conf": 94,
       "odds": "1.01",
-      "value": "+23%",
+      "value": "+22%",
       "probs": {
-        "home": 95,
+        "home": 94,
         "draw": 4,
-        "away": 1
+        "away": 2
       },
       "xg": {
-        "home": "4.20",
-        "away": "0.38",
-        "total": "4.58"
+        "home": "4.00",
+        "away": "0.42",
+        "total": "4.42"
       },
       "doubleChance": {
         "12": 96,
         "1X": 97,
-        "X2": 5
+        "X2": 6
       },
       "overUnder": {
-        "over2_5": 81,
-        "under2_5": 19,
-        "oddsOver": "1.17",
-        "oddsUnder": "5.00"
+        "over2_5": 79,
+        "under2_5": 21,
+        "oddsOver": "1.20",
+        "oddsUnder": "4.52"
       },
       "btts": {
-        "yes": 31,
-        "no": 69
+        "yes": 33,
+        "no": 67
       },
       "correctScore": {
         "score": "4-0",
-        "prob": 15
+        "prob": 14
       },
       "topScores": [
         {
           "score": "4-0",
-          "prob": 15
+          "prob": 14
         },
         {
           "score": "3-0",
-          "prob": 15
+          "prob": 14
         },
         {
           "score": "5-0",
-          "prob": 13
+          "prob": 12
         }
       ],
       "asianHandicap": "Home -2.0",
@@ -658,7 +658,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Villarreal CF vs Real Sociedad de Fútbol: Dixon-Coles P(H)95% D4% A1% • xG 4.20-0.38 • most likely score 4-0 (15%) • Home Win confidence 95% • strengths from real standings",
+      "whyWin": "Villarreal CF vs Real Sociedad de Fútbol: Dixon-Coles P(H)94% D4% A2% • xG 4.00-0.42 • most likely score 4-0 (14%) • Home Win confidence 94% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -670,7 +670,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Rayo Vallecano de Madrid",
       "away": "Levante UD",
       "league": "La Liga",
@@ -743,7 +743,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Genoa C",
       "away": "Torino",
       "league": "Serie A",
@@ -816,7 +816,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Juventus",
       "away": "Udinese Calcio",
       "league": "Serie A",
@@ -889,7 +889,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Frosinone Calcio",
       "away": "FC Internazionale Milano",
       "league": "Serie A",
@@ -962,7 +962,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Bologna FC 1909",
       "away": "AS Roma",
       "league": "Serie A",
@@ -1035,7 +1035,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "ACF Fiorentina",
       "away": "Cagliari Calcio",
       "league": "Serie A",
@@ -1108,7 +1108,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "SS Lazio",
       "away": "Atalanta BC",
       "league": "Serie A",
@@ -1181,7 +1181,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "AC Milan",
       "away": "Parma Calcio 1913",
       "league": "Serie A",
@@ -1254,7 +1254,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Venezia",
       "away": "US Sassuolo Calcio",
       "league": "Serie A",
@@ -1327,7 +1327,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "AC Monza",
       "away": "Como 1907",
       "league": "Serie A",
@@ -1400,7 +1400,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "SSC Napoli",
       "away": "US Lecce",
       "league": "Serie A",
@@ -1473,7 +1473,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "SC Heerenveen",
       "away": "SC Cambuur-Leeuwarden",
       "league": "Eredivisie",
@@ -1546,7 +1546,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "AFC Ajax",
       "away": "FC Utrecht",
       "league": "Eredivisie",
@@ -1619,7 +1619,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "Go Ahead Eagles",
       "away": "FC Twente '65",
       "league": "Eredivisie",
@@ -1692,7 +1692,7 @@
       "date": "2026-12-06",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "11h to kickoff",
+      "countdown": "1h to kickoff",
       "home": "ADO Den Haag",
       "away": "SBV Excelsior",
       "league": "Eredivisie",
@@ -2363,9 +2363,20 @@
   ],
   "news": [
     {
+      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-12-06T09:57:05.000Z",
+      "excerpt": "Phil Foden is facing an increasingly uncertain future at Man City, and AC Milan are still interested in Man United's Bruno Fernandes. Transf",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
       "title": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
       "league": "Premier League",
-      "time": "1h ago",
+      "time": "11h ago",
       "published": "2026-12-06T01:20:04.000Z",
       "excerpt": "Wayne Rooney has been cut off from any news in the past three weeks, and it's fair to say he's missed out on A LOT of things that have happe",
       "source": "ESPN",
@@ -2374,20 +2385,9 @@
       "category": "football"
     },
     {
-      "title": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
-      "league": "Premier League",
-      "time": "2h ago",
-      "published": "2026-12-06T01:06:19.000Z",
-      "excerpt": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
       "league": "La Liga",
-      "time": "2h ago",
+      "time": "12h ago",
       "published": "2026-12-06T00:33:40.000Z",
       "excerpt": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday",
       "source": "ESPN",
@@ -2398,7 +2398,7 @@
     {
       "title": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
       "league": "La Liga",
-      "time": "2h ago",
+      "time": "12h ago",
       "published": "2026-12-06T00:32:22.000Z",
       "excerpt": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
       "source": "ESPN",
