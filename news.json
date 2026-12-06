@@ -1,54 +1,76 @@
 {
-  "lastUpdate": "2026-12-05T20:17:03.086Z",
+  "lastUpdate": "2026-12-06T03:07:55.484Z",
   "news": [
     {
-      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
+      "title": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
       "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-05T20:14:31.000Z",
-      "excerpt": "One man was arrested and two police officers were injured, police said, after protesting fans blocked Manchester United's bus from leaving t",
+      "time": "1h ago",
+      "published": "2026-12-06T01:20:04.000Z",
+      "excerpt": "Wayne Rooney has been cut off from any news in the past three weeks, and it's fair to say he's missed out on A LOT of things that have happe",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50697413/wayne-rooney-manchester-united-im-celebrity",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756114_1295x729_16-9.png",
       "category": "football"
     },
     {
-      "title": "Man United stormed past Coventry, but one win won't stop fan protests",
+      "title": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
       "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-05T20:12:53.000Z",
-      "excerpt": "Mauricio Pochettino's Manchester United reign can finally begin after his first win in charge, but it's unlikely to be the end of the fan pr",
+      "time": "2h ago",
+      "published": "2026-12-06T01:06:19.000Z",
+      "excerpt": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at ",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Villarreal vs. Real Sociedad - Game Highlights",
-      "league": "La Liga",
-      "time": "0h ago",
-      "published": "2026-12-05T19:31:38.000Z",
-      "excerpt": "Watch the Game Highlights from Villarreal vs. Real Sociedad, 12/05/2026",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50694124/villarreal-vs-real-sociedad-game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/a1c8c803-a1a2-47b0-9de3-67fe71dc2834/a1c8c803-a1a2-47b0-9de3-67fe71dc2834.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Rayo Vallecano vs. Levante - Game Highlights",
+      "title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
       "league": "La Liga",
       "time": "2h ago",
-      "published": "2026-12-05T17:19:31.000Z",
-      "excerpt": "Watch the Game Highlights from Rayo Vallecano vs. Levante, 12/05/2026",
+      "published": "2026-12-06T00:33:40.000Z",
+      "excerpt": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50693060/rayo-vallecano-vs-levante-game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/78a56a04-f92f-455c-8523-554a27848850/78a56a04-f92f-455c-8523-554a27848850.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
+      "league": "La Liga",
+      "time": "2h ago",
+      "published": "2026-12-06T00:32:22.000Z",
+      "excerpt": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50697242/raphinha-reaches-100-barcelona-goals-win-celta-vigo",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_IA_Barcelona_16x9/dm_261205_IA_Barcelona_16x9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+      "league": "Champions League",
+      "time": "3h ago",
+      "published": "2026-12-05T23:15:06.000Z",
+      "excerpt": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goal",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
+      "league": "Serie A",
+      "time": "4h ago",
+      "published": "2026-12-05T22:48:09.000Z",
+      "excerpt": "Scott McTominay missed a penalty as Napoli suffered a 1-0 defeat at home to Lecce in Serie A on Saturday.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50696311/scott-mctominay-napoli-lecce",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756079_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
       "league": "Bundesliga",
-      "time": "10h ago",
+      "time": "17h ago",
       "published": "2026-12-05T09:44:04.000Z",
       "excerpt": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
       "source": "ESPN",
@@ -59,7 +81,7 @@
     {
       "title": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
       "league": "Ligue 1",
-      "time": "19h ago",
+      "time": "05/12/2026",
       "published": "2026-12-05T00:38:51.000Z",
       "excerpt": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead",
       "source": "ESPN",
@@ -70,7 +92,7 @@
     {
       "title": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
       "league": "Bundesliga",
-      "time": "20h ago",
+      "time": "04/12/2026",
       "published": "2026-12-04T23:31:35.000Z",
       "excerpt": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 vict",
       "source": "ESPN",
@@ -109,28 +131,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
       "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-      "league": "Serie A",
-      "time": "02/12/2026",
-      "published": "2026-12-02T23:03:05.000Z",
-      "excerpt": "Manchester United are among the clubs interested in signing Lazio center back Oliver Provstgaard. Transfer Talk has the latest.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754748_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
-      "league": "Champions League",
-      "time": "29/11/2026",
-      "published": "2026-11-29T18:50:07.000Z",
-      "excerpt": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753016_1296x729_16-9.jpg",
       "category": "football"
     }
   ]
