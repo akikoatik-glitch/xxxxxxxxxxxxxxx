@@ -1,153 +1,80 @@
 {
   "date": "2026-12-07",
-  "lastUpdate": "2026-12-07T03:15:14.156Z",
-  "predictionGenerated": "2026-12-07T03:15:14.156Z",
-  "dataTimestamp": "2026-12-07T03:15:11.491Z",
+  "lastUpdate": "2026-12-07T14:58:48.934Z",
+  "predictionGenerated": "2026-12-07T14:58:48.934Z",
+  "dataTimestamp": "2026-12-07T14:58:46.494Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:41+tomorrow:8+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:43+tomorrow:8+upcoming:30+fixtures:60)",
   "matches": [
     {
-      "id": "6ypq3nhvovvymd7",
-      "slug": "zorya-vs-kudrivka-prediction",
-      "utcDate": "2026-12-07T11:00:00+00:00",
+      "id": "401882778",
+      "slug": "sevilla-vs-malaga-prediction",
+      "utcDate": "2026-12-07T20:00:00.000Z",
       "date": "2026-12-07",
-      "time": "11:00",
-      "precise": "11:00 UTC • 12:00 CET",
-      "countdown": "7h to kickoff",
-      "home": "Zorya",
-      "away": "Kudrivka",
-      "league": "Ukrainian Premier League",
-      "code": "",
+      "time": "20:00",
+      "precise": "20:00 UTC • 21:00 CET",
+      "countdown": "5h to kickoff",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "league": "La Liga",
+      "code": "esp.1",
       "flag": "⚽",
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.56",
-      "value": "+5%",
+      "conf": 92,
+      "odds": "1.04",
+      "value": "+21%",
       "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 19
+        "home": 92,
+        "draw": 6,
+        "away": 2
       },
       "xg": {
-        "home": "1.87",
-        "away": "0.90",
-        "total": "2.77"
+        "home": "3.62",
+        "away": "0.46",
+        "total": "4.08"
       },
       "doubleChance": {
-        "12": 79,
-        "1X": 81,
-        "X2": 39
+        "12": 94,
+        "1X": 97,
+        "X2": 8
       },
       "overUnder": {
-        "over2_5": 52,
-        "under2_5": 48,
-        "oddsOver": "1.83",
-        "oddsUnder": "1.98"
+        "over2_5": 76,
+        "under2_5": 24,
+        "oddsOver": "1.25",
+        "oddsUnder": "3.96"
       },
       "btts": {
-        "yes": 49,
-        "no": 51
+        "yes": 36,
+        "no": 64
       },
       "correctScore": {
-        "score": "1-0",
-        "prob": 13
+        "score": "3-0",
+        "prob": 14
       },
       "topScores": [
         {
-          "score": "1-0",
+          "score": "3-0",
+          "prob": 14
+        },
+        {
+          "score": "4-0",
           "prob": 13
         },
         {
           "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 10
+          "prob": 12
         }
       ],
-      "asianHandicap": "Home -1.0",
+      "asianHandicap": "Home -2.0",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Zorya vs Kudrivka: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "y0or5jh8k89xqwz",
-      "slug": "veres-vs-fc-livyi-bereh-prediction",
-      "utcDate": "2026-12-07T11:00:00+00:00",
-      "date": "2026-12-07",
-      "time": "11:00",
-      "precise": "11:00 UTC • 12:00 CET",
-      "countdown": "7h to kickoff",
-      "home": "Veres",
-      "away": "FC Livyi Bereh",
-      "league": "Ukrainian Premier League",
-      "code": "",
-      "flag": "⚽",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.56",
-      "value": "+5%",
-      "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 19
-      },
-      "xg": {
-        "home": "1.87",
-        "away": "0.90",
-        "total": "2.77"
-      },
-      "doubleChance": {
-        "12": 79,
-        "1X": 81,
-        "X2": 39
-      },
-      "overUnder": {
-        "over2_5": 52,
-        "under2_5": 48,
-        "oddsOver": "1.83",
-        "oddsUnder": "1.98"
-      },
-      "btts": {
-        "yes": 49,
-        "no": 51
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Veres vs FC Livyi Bereh: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "whyWin": "Sevilla vs Málaga: Dixon-Coles P(H)92% D6% A2% • xG 3.62-0.46 • most likely score 3-0 (14%) • Home Win confidence 92% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -159,7 +86,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "Blackburn Rovers",
       "away": "Norwich City",
       "league": "Championship",
@@ -232,7 +159,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "West Bromwich Albion",
       "away": "Cardiff City",
       "league": "Championship",
@@ -305,7 +232,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "Wrexham A",
       "away": "Charlton Athletic",
       "league": "Championship",
@@ -378,7 +305,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "Millwall",
       "away": "Sheffield United",
       "league": "Championship",
@@ -451,7 +378,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "Swansea City A",
       "away": "Bolton Wanderers",
       "league": "Championship",
@@ -524,7 +451,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "Queens Park Rangers",
       "away": "Wolverhampton Wanderers",
       "league": "Championship",
@@ -597,7 +524,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "Birmingham City",
       "away": "Watford",
       "league": "Championship",
@@ -670,7 +597,7 @@
       "date": "2026-12-08",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "35h to kickoff",
+      "countdown": "24h to kickoff",
       "home": "West Ham United",
       "away": "Middlesbrough",
       "league": "Championship",
@@ -743,7 +670,7 @@
       "date": "2026-12-09",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "59h to kickoff",
+      "countdown": "48h to kickoff",
       "home": "Southampton",
       "away": "Burnley",
       "league": "Championship",
@@ -816,7 +743,7 @@
       "date": "2026-12-09",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "59h to kickoff",
+      "countdown": "48h to kickoff",
       "home": "Derby County",
       "away": "Bristol City",
       "league": "Championship",
@@ -889,7 +816,7 @@
       "date": "2026-12-09",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "59h to kickoff",
+      "countdown": "48h to kickoff",
       "home": "Lincoln City",
       "away": "Stoke City",
       "league": "Championship",
@@ -962,7 +889,7 @@
       "date": "2026-12-09",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "59h to kickoff",
+      "countdown": "48h to kickoff",
       "home": "Preston North End",
       "away": "Portsmouth",
       "league": "Championship",
@@ -1035,7 +962,7 @@
       "date": "2026-12-11",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "107h to kickoff",
+      "countdown": "96h to kickoff",
       "home": "Bolton Wanderers",
       "away": "Wrexham A",
       "league": "Championship",
@@ -1108,7 +1035,7 @@
       "date": "2026-12-12",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "131h to kickoff",
+      "countdown": "120h to kickoff",
       "home": "Fulham",
       "away": "Brentford",
       "league": "Premier League",
@@ -1181,7 +1108,7 @@
       "date": "2026-12-12",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "131h to kickoff",
+      "countdown": "120h to kickoff",
       "home": "Liverpool",
       "away": "Leeds United",
       "league": "Premier League",
@@ -1254,7 +1181,7 @@
       "date": "2026-12-12",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "131h to kickoff",
+      "countdown": "120h to kickoff",
       "home": "Manchester City",
       "away": "Chelsea",
       "league": "Premier League",
@@ -1327,7 +1254,7 @@
       "date": "2026-12-12",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "131h to kickoff",
+      "countdown": "120h to kickoff",
       "home": "Arsenal",
       "away": "AFC Bournemouth",
       "league": "Premier League",
@@ -1390,152 +1317,6 @@
       "injuries": "Lineups confirmed ~1h before kickoff",
       "whyWin": "Arsenal vs AFC Bournemouth: Dixon-Coles P(H)95% D4% A1% • xG 3.89-0.30 • most likely score 3-0 (16%) • Home Win confidence 95% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-12:Coventry City FC:Aston Villa FC",
-      "slug": "coventry-city-vs-aston-villa-prediction",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "131h to kickoff",
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 65,
-      "odds": "1.47",
-      "value": "+7%",
-      "probs": {
-        "home": 18,
-        "draw": 18,
-        "away": 65
-      },
-      "xg": {
-        "home": "1.10",
-        "away": "2.31",
-        "total": "3.41"
-      },
-      "doubleChance": {
-        "12": 82,
-        "1X": 35,
-        "X2": 82
-      },
-      "overUnder": {
-        "over2_5": 66,
-        "under2_5": 34,
-        "oddsOver": "1.44",
-        "oddsUnder": "2.79"
-      },
-      "btts": {
-        "yes": 59,
-        "no": 41
-      },
-      "correctScore": {
-        "score": "1-2",
-        "prob": 10
-      },
-      "topScores": [
-        {
-          "score": "1-2",
-          "prob": 10
-        },
-        {
-          "score": "0-2",
-          "prob": 9
-        },
-        {
-          "score": "0-1",
-          "prob": 8
-        }
-      ],
-      "asianHandicap": "Away +1.3",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Coventry City vs Aston Villa: Dixon-Coles P(H)18% D18% A65% • xG 1.10-2.31 • most likely score 1-2 (10%) • Away Win confidence 65% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-12:Ipswich Town FC:Newcastle United FC",
-      "slug": "ipswich-town-vs-newcastle-united-prediction",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "131h to kickoff",
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 68,
-      "odds": "1.40",
-      "value": "+9%",
-      "probs": {
-        "home": 15,
-        "draw": 17,
-        "away": 68
-      },
-      "xg": {
-        "home": "0.96",
-        "away": "2.31",
-        "total": "3.27"
-      },
-      "doubleChance": {
-        "12": 83,
-        "1X": 32,
-        "X2": 85
-      },
-      "overUnder": {
-        "over2_5": 63,
-        "under2_5": 37,
-        "oddsOver": "1.51",
-        "oddsUnder": "2.57"
-      },
-      "btts": {
-        "yes": 55,
-        "no": 45
-      },
-      "correctScore": {
-        "score": "0-2",
-        "prob": 10
-      },
-      "topScores": [
-        {
-          "score": "0-2",
-          "prob": 10
-        },
-        {
-          "score": "1-2",
-          "prob": 10
-        },
-        {
-          "score": "0-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Away +1.3",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Ipswich Town vs Newcastle United: Dixon-Coles P(H)15% D17% A68% • xG 0.96-2.31 • most likely score 0-2 (10%) • Away Win confidence 68% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     }
@@ -2144,47 +1925,47 @@
   ],
   "news": [
     {
-      "title": "Arsenal, Tottenham draw in EPL recap",
+      "title": "Man City officials assessed for 'suitability' by Independent Football Regulator",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2026-12-07T14:33:43.000Z",
+      "excerpt": "Man City officials are being investigated by the IFR and could be expelled from the game if the club fails to win its appeal to overturn the",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756812_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Igor Thiago, Rayan on Manchester United short list",
       "league": "Premier League",
       "time": "1h ago",
-      "published": "2026-12-07T01:41:23.000Z",
-      "excerpt": "Check out the action from the EPL on Sunday.",
+      "published": "2026-12-07T13:31:39.000Z",
+      "excerpt": "Manchester United have a seven-man short list for the January transfer window. Transfer Talk has the latest.",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50709881/arsenal-tottenham-draw-epl-recap",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_SC4U_16x9_EPL_Recap_12-6/dm_261206_SC4U_16x9_EPL_Recap_12-6.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756175_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Sunderland punish 10-man Newcastle 1-0",
-      "league": "Premier League",
+      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+      "league": "Champions League",
       "time": "3h ago",
-      "published": "2026-12-06T23:56:52.000Z",
-      "excerpt": "Sunderland emerge victorious from the Tyne-Wear derby after Amar Dedic's poor challenges leaves the Magpies reduced to 10 men.",
+      "published": "2026-12-07T11:47:24.000Z",
+      "excerpt": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goal",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50708850/sunderland-punish-10-man-newcastle-1-0",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic\n\n\n",
-      "league": "La Liga",
-      "time": "4h ago",
-      "published": "2026-12-06T22:34:06.000Z",
-      "excerpt": "Abde Ezzalzouli struck in the ninth minute of stoppage time to earn Real Betis a quite remarkable 6-5 victory over Atletico Madrid.\n\n",
+      "title": "Man United still have 'quality' - Leipzig's Arsenal-linked Antonio Nusa",
+      "league": "Champions League",
+      "time": "3h ago",
+      "published": "2026-12-07T11:31:29.000Z",
+      "excerpt": "Antonio Nusa is not getting caught up in the chaos surrounding Manchester United or reports linking him to Arsenal as the RB Leipzig talent ",
       "source": "ESPN",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401882784",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756541_3_594x334_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Real Betis wins 6-5 thriller over Atlético Madrid",
-      "league": "La Liga",
-      "time": "4h ago",
-      "published": "2026-12-06T22:26:44.000Z",
-      "excerpt": "Real Betis wins 6-5 thriller over Atlético Madrid",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/130e5f8f01a84ee89b6bc937681407ff1044/130e5f8f01a84ee89b6bc937681407ff1044.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50713178/man-united-leipzig-antonio-nusa",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756796_1296x729_16-9.jpg",
       "category": "football"
     }
   ],

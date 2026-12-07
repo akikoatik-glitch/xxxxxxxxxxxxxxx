@@ -1,32 +1,54 @@
 {
-  "lastUpdate": "2026-12-07T03:15:14.101Z",
+  "lastUpdate": "2026-12-07T14:58:48.883Z",
   "news": [
     {
-      "title": "Arsenal, Tottenham draw in EPL recap",
+      "title": "Man City officials assessed for 'suitability' by Independent Football Regulator",
       "league": "Premier League",
-      "time": "1h ago",
-      "published": "2026-12-07T01:41:23.000Z",
-      "excerpt": "Check out the action from the EPL on Sunday.",
+      "time": "0h ago",
+      "published": "2026-12-07T14:33:43.000Z",
+      "excerpt": "Man City officials are being investigated by the IFR and could be expelled from the game if the club fails to win its appeal to overturn the",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50709881/arsenal-tottenham-draw-epl-recap",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_SC4U_16x9_EPL_Recap_12-6/dm_261206_SC4U_16x9_EPL_Recap_12-6.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756812_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Sunderland punish 10-man Newcastle 1-0",
+      "title": "Transfer rumors, news: Igor Thiago, Rayan on Manchester United short list",
       "league": "Premier League",
-      "time": "3h ago",
-      "published": "2026-12-06T23:56:52.000Z",
-      "excerpt": "Sunderland emerge victorious from the Tyne-Wear derby after Amar Dedic's poor challenges leaves the Magpies reduced to 10 men.",
+      "time": "1h ago",
+      "published": "2026-12-07T13:31:39.000Z",
+      "excerpt": "Manchester United have a seven-man short list for the January transfer window. Transfer Talk has the latest.",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50708850/sunderland-punish-10-man-newcastle-1-0",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756175_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+      "league": "Champions League",
+      "time": "3h ago",
+      "published": "2026-12-07T11:47:24.000Z",
+      "excerpt": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goal",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Man United still have 'quality' - Leipzig's Arsenal-linked Antonio Nusa",
+      "league": "Champions League",
+      "time": "3h ago",
+      "published": "2026-12-07T11:31:29.000Z",
+      "excerpt": "Antonio Nusa is not getting caught up in the chaos surrounding Manchester United or reports linking him to Arsenal as the RB Leipzig talent ",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50713178/man-united-leipzig-antonio-nusa",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756796_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic\n\n\n",
       "league": "La Liga",
-      "time": "4h ago",
+      "time": "16h ago",
       "published": "2026-12-06T22:34:06.000Z",
       "excerpt": "Abde Ezzalzouli struck in the ninth minute of stoppage time to earn Real Betis a quite remarkable 6-5 victory over Atletico Madrid.\n\n",
       "source": "ESPN",
@@ -37,7 +59,7 @@
     {
       "title": "Real Betis wins 6-5 thriller over Atlético Madrid",
       "league": "La Liga",
-      "time": "4h ago",
+      "time": "16h ago",
       "published": "2026-12-06T22:26:44.000Z",
       "excerpt": "Real Betis wins 6-5 thriller over Atlético Madrid",
       "source": "ESPN",
@@ -48,7 +70,7 @@
     {
       "title": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
       "league": "Serie A",
-      "time": "5h ago",
+      "time": "17h ago",
       "published": "2026-12-06T21:57:21.000Z",
       "excerpt": "AC Milan moved level on points with rivals Inter after substitute Ardon Jashari's late overhead kick saw them beat strugglers Parma 1-0 at S",
       "source": "ESPN",
@@ -59,23 +81,12 @@
     {
       "title": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
       "league": "Bundesliga",
-      "time": "8h ago",
+      "time": "19h ago",
       "published": "2026-12-06T18:59:43.000Z",
       "excerpt": "Dozens of fans of German clubs Schalke and Borussia Dortmund clashed in the stands ahead of kickoff in one of the country's biggest rivalrie",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
-      "league": "Champions League",
-      "time": "05/12/2026",
-      "published": "2026-12-05T23:15:06.000Z",
-      "excerpt": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goal",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg",
       "category": "football"
     },
     {
@@ -120,17 +131,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
-      "category": "football"
-    },
-    {
-      "title": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
-      "league": "Champions League",
-      "time": "03/12/2026",
-      "published": "2026-12-03T10:46:25.000Z",
-      "excerpt": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
       "category": "football"
     }
   ]
