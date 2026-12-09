@@ -1,114 +1,70 @@
 {
-  "lastUpdate": "2026-12-08T18:02:08.639Z",
+  "lastUpdate": "2026-12-09T20:32:07.916Z",
   "news": [
     {
-      "title": "Champions League live updates: Barcelona host Manchester City in huge clash",
+      "title": "Champions League live updates: Mbappé brace as Madrid score three vs. Arsenal",
       "league": "Champions League",
       "time": "0h ago",
-      "published": "2026-12-08T17:52:33.000Z",
-      "excerpt": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Vi",
+      "published": "2026-12-09T20:21:05.000Z",
+      "excerpt": "The second day of Champions League Matchday 6 boasts heavyweight bouts like Arsenal-Real Madrid and Liverpool-Porto. Enjoy live updates with",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756896_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757822_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Iraola and Alisson preview 'emotional' Jota tribute ahead of Liverpool vs. Porto",
+      "title": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
+      "league": "La Liga",
+      "time": "2h ago",
+      "published": "2026-12-09T17:44:39.000Z",
+      "excerpt": "Spain's Supreme Court has unanimously upheld the acquittal of former Brazil player Dani Alves after a sexual assault conviction.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
+      "image": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+      "league": "Premier League",
+      "time": "4h ago",
+      "published": "2026-12-09T16:01:19.000Z",
+      "excerpt": "Liverpool and Manchester United have been alerted to a potential move for Tottenham Hotspur defender Destiny Udogie. Transfer Talk has the l",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757612_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?",
+      "league": "Premier League",
+      "time": "7h ago",
+      "published": "2026-12-09T12:59:53.000Z",
+      "excerpt": "Which positions are some of Europe's top clubs strongest and weakest in? We put that question to the test and explore why Arsenal struggle u",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50683796/ranking-european-team-squad-depth-transfers",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757174_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Klinsmann: Every game is a step closer for Pochettino at Manchester United",
       "league": "Champions League",
-      "time": "2h ago",
-      "published": "2026-12-08T15:46:29.000Z",
-      "excerpt": "Liverpool's Andoni Iraola and Alisson remember Diogo Jota, ahead of a planned tribute to the player in Liverpool and Porto's UEFA Champions ",
+      "time": "8h ago",
+      "published": "2026-12-09T12:24:55.000Z",
+      "excerpt": "Jürgen Klinsmann explains why Mauricio Pochettino must convince those around him that progress is being made at Manchester United, game by g",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50722498/iraola-alisson-preview-emotional-jota-tribute-ahead-liverpool-vs-porto",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Iraola_and_Alisson_preview_emotional_Jota_tribute_ahead_of_Liverpool_vs_Porto/dm_261208_Iraola_and_Alisson_preview_emotional_Jota_tribute_ahead_of_Liverpool_vs_Porto.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Arsenal's Arteta sidesteps questions about Vinícius Júnior ahead of Real Madrid clash",
-      "league": "Premier League",
-      "time": "2h ago",
-      "published": "2026-12-08T15:42:52.000Z",
-      "excerpt": "Mikel Arteta has sidestepped questions on Vinícius Júnior's future after Arsenal failed with a move to sign the Real Madrid winger last summ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757261_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Liverpool's Giovanni Leoni feels 'positive' after first return to action in 14 months",
-      "league": "Premier League",
-      "time": "3h ago",
-      "published": "2026-12-08T14:41:38.000Z",
-      "excerpt": "Liverpool defender Giovanni Leoni has said he \"felt really good\" upon his return to match action for the first time in more than a year, dur",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50722129/giovanni-leoni-liverpool-italy-acl-injury-updates",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757239_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
-      "league": "La Liga",
-      "time": "5h ago",
-      "published": "2026-12-08T12:03:08.000Z",
-      "excerpt": "Real Madrid would let Vinícius Júnior leave the club in January if they received an offer of €130 million. Transfer Talk has the latest.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1747010_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
-      "league": "La Liga",
-      "time": "6h ago",
-      "published": "2026-12-08T11:34:50.000Z",
-      "excerpt": "Florentino Pérez has undergone surgery on a ruptured Achilles tendon, Real Madrid have announced.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles",
-      "image": "https://a.espncdn.com/photo/2025/0119/r1440490_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United.jpg",
       "category": "football"
     },
     {
       "title": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
       "league": "Bundesliga",
-      "time": "14h ago",
+      "time": "08/12/2026",
       "published": "2026-12-08T03:58:10.000Z",
       "excerpt": "Both Liverpool and Bayern Munich are reportedly competing to sign Cruzeiro midfielder Eduardo Pape, Transfer Talk has the latest.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
-      "league": "Serie A",
-      "time": "06/12/2026",
-      "published": "2026-12-06T21:57:21.000Z",
-      "excerpt": "AC Milan moved level on points with rivals Inter after substitute Ardon Jashari's late overhead kick saw them beat strugglers Parma 1-0 at S",
-      "source": "ESPN",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401874995",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
-      "league": "Bundesliga",
-      "time": "06/12/2026",
-      "published": "2026-12-06T18:59:43.000Z",
-      "excerpt": "Dozens of fans of German clubs Schalke and Borussia Dortmund clashed in the stands ahead of kickoff in one of the country's biggest rivalrie",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
-      "league": "Serie A",
-      "time": "05/12/2026",
-      "published": "2026-12-05T22:48:09.000Z",
-      "excerpt": "Scott McTominay missed a penalty as Napoli suffered a 1-0 defeat at home to Lecce in Serie A on Saturday.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50696311/scott-mctominay-napoli-lecce",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756079_1296x729_16-9.jpg",
       "category": "football"
     },
     {
@@ -120,17 +76,6 @@
       "source": "ESPN",
       "url": "http://www.espn.com/soccer/report/_/gameId/401876378",
       "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Luis Enrique reveals he has 'already finished' GTA VI",
-      "league": "Ligue 1",
-      "time": "03/12/2026",
-      "published": "2026-12-03T23:41:29.000Z",
-      "excerpt": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
       "category": "football"
     }
   ]
