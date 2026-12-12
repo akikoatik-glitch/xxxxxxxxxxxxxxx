@@ -1,10 +1,43 @@
 {
-  "lastUpdate": "2026-12-11T23:13:14.639Z",
+  "lastUpdate": "2026-12-12T14:34:05.107Z",
   "news": [
+    {
+      "title": "Inter Milan drop Yann Bisseck from squad after reported car crash",
+      "league": "Serie A",
+      "time": "0h ago",
+      "published": "2026-12-12T14:24:25.000Z",
+      "excerpt": "Inter Milan have dropped defender Yann Bisseck from their squad for Sunday's Serie A game against Torino after Italian media reported he was",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50760275/inter-milan-yann-bisseck-car-crash",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758980_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-12T13:22:41.000Z",
+      "excerpt": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756321_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Mauricio Pochettino 'open' to helping Man United appoint new director of football",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-12T13:19:36.000Z",
+      "excerpt": "Mauricio Pochettino has said he would welcome the chance to help with the appointment of Manchester United's next director of football.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50759917/mauricio-pochettino-man-united-director-football",
+      "image": "https://a.espncdn.com/photo/2026/1122/r1749616_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "Elche vs. Sevilla - Game Highlights",
       "league": "La Liga",
-      "time": "1h ago",
+      "time": "16h ago",
       "published": "2026-12-11T22:02:02.000Z",
       "excerpt": "Watch the Game Highlights from Elche vs. Sevilla, 12/14/2026",
       "source": "ESPN",
@@ -13,31 +46,9 @@
       "category": "football"
     },
     {
-      "title": "Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli",
-      "league": "Premier League",
-      "time": "2h ago",
-      "published": "2026-12-11T20:42:32.000Z",
-      "excerpt": "Arsenal will reportedly look to Spain to try to boost their attack by signing Real Betis winger Abde Ezzalzouli. Transfer Talk has the lates",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758783_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Andy Burnham publishes Man City records detailing 54 events during time as mayor",
-      "league": "Premier League",
-      "time": "2h ago",
-      "published": "2026-12-11T20:38:39.000Z",
-      "excerpt": "Details of Andy Burnham's dealings with Manchester City while he served as mayor of Greater Manchester have been published in a long-awaited",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50753950/andy-burnham-man-city-54-events",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758760_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "Napoli vs. AC Milan: TV channel, kick-off time (Sun Nov 22)",
       "league": "Serie A",
-      "time": "6h ago",
+      "time": "21h ago",
       "published": "2026-12-11T16:52:05.000Z",
       "excerpt": "Where to watch Napoli vs. AC Milan on TV and live stream in the UK, plus kick-off time, latest team news, injury updates and predicted line-",
       "source": "ESPN",
@@ -47,7 +58,7 @@
     },
     {
       "title": "Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense",
-      "league": "Serie A",
+      "league": "Bundesliga",
       "time": "10/12/2026",
       "published": "2026-12-10T21:55:57.000Z",
       "excerpt": "AC Milan are reportedly looking to sign RB Leipzig defender David Raum. Transfer Talk has the latest.",
