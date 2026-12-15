@@ -5,24 +5,8 @@
   <link>https://xwhiz.com</link>
   <description>Daily statistical football predictions powered by Dixon-Coles + Elo. 1X2, Over/Under 2.5, BTTS and correct score on real fixtures.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 13:42:56 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 11:18:25 GMT</lastBuildDate>
   <atom:link href="https://xwhiz.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title>Hull City vs Tottenham Hotspur — Away Win @ 2.32</title>
-    <link>https://xwhiz.com/predictions/hull-city-vs-tottenham-hotspur-prediction.html</link>
-    <guid isPermaLink="true">https://xwhiz.com/predictions/hull-city-vs-tottenham-hotspur-prediction.html</guid>
-    <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-    <description>Premier League — 41% confidence. Away Win at 2.32. Match kickoff: Mon, 14 Dec 2026 20:00:00 GMT.</description>
-    <category>Premier League</category>
-  </item>
-  <item>
-    <title>Espanyol vs Celta Vigo — Home Win @ 1.72</title>
-    <link>https://xwhiz.com/predictions/espanyol-vs-celta-vigo-prediction.html</link>
-    <guid isPermaLink="true">https://xwhiz.com/predictions/espanyol-vs-celta-vigo-prediction.html</guid>
-    <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-    <description>La Liga — 55% confidence. Home Win at 1.72. Match kickoff: Mon, 14 Dec 2026 20:00:00 GMT.</description>
-    <category>La Liga</category>
-  </item>
   <item>
     <title>Telstar 1963 vs Willem II Tilburg — Home Win @ 1.56</title>
     <link>https://xwhiz.com/predictions/telstar-1963-vs-willem-ii-tilburg-prediction.html</link>
@@ -48,11 +32,11 @@
     <category>Premier League</category>
   </item>
   <item>
-    <title>Liverpool vs Tottenham Hotspur — Home Win @ 1.33</title>
+    <title>Liverpool vs Tottenham Hotspur — Home Win @ 1.27</title>
     <link>https://xwhiz.com/predictions/liverpool-vs-tottenham-hotspur-prediction.html</link>
     <guid isPermaLink="true">https://xwhiz.com/predictions/liverpool-vs-tottenham-hotspur-prediction.html</guid>
     <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-    <description>Premier League — 72% confidence. Home Win at 1.33. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
+    <description>Premier League — 75% confidence. Home Win at 1.27. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
     <category>Premier League</category>
   </item>
   <item>
@@ -182,6 +166,38 @@
     <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
     <description>Bundesliga — 93% confidence. Home Win at 1.02. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
     <category>Bundesliga</category>
+  </item>
+  <item>
+    <title>FC Schalke 04 vs Borussia Mönchengladbach — Home Win @ 1.56</title>
+    <link>https://xwhiz.com/predictions/fc-schalke-04-vs-borussia-moenchengladbach-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/fc-schalke-04-vs-borussia-moenchengladbach-prediction.html</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+    <description>Bundesliga — 61% confidence. Home Win at 1.56. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
+    <category>Bundesliga</category>
+  </item>
+  <item>
+    <title>FC Utrecht vs SC Heerenveen — Home Win @ 1.37</title>
+    <link>https://xwhiz.com/predictions/fc-utrecht-vs-sc-heerenveen-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/fc-utrecht-vs-sc-heerenveen-prediction.html</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+    <description>Eredivisie — 70% confidence. Home Win at 1.37. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
+    <category>Eredivisie</category>
+  </item>
+  <item>
+    <title>Fortuna Sittard vs Sparta Rotterdam — Home Win @ 1.66</title>
+    <link>https://xwhiz.com/predictions/fortuna-sittard-vs-sparta-rotterdam-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/fortuna-sittard-vs-sparta-rotterdam-prediction.html</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+    <description>Eredivisie — 57% confidence. Home Win at 1.66. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
+    <category>Eredivisie</category>
+  </item>
+  <item>
+    <title>SBV Excelsior vs AZ — Away Win @ 1.83</title>
+    <link>https://xwhiz.com/predictions/sbv-excelsior-vs-az-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/sbv-excelsior-vs-az-prediction.html</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+    <description>Eredivisie — 52% confidence. Away Win at 1.83. Match kickoff: Sat, 19 Dec 2026 15:00:00 GMT.</description>
+    <category>Eredivisie</category>
   </item>
 </channel>
 </rss>
