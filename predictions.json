@@ -1,157 +1,11 @@
 {
-  "date": "2026-12-18",
-  "lastUpdate": "2026-12-18T12:26:13.553Z",
-  "predictionGenerated": "2026-12-18T12:26:13.553Z",
-  "dataTimestamp": "2026-12-18T12:26:11.160Z",
+  "date": "2026-12-19",
+  "lastUpdate": "2026-12-18T18:44:00.906Z",
+  "predictionGenerated": "2026-12-18T18:44:00.906Z",
+  "dataTimestamp": "2026-12-18T18:43:58.500Z",
   "dataFreshness": "fresh",
   "source": "rolling 7-day pool (today:31+tomorrow:33+upcoming:30+fixtures:60)",
   "matches": [
-    {
-      "id": "nl.1:2026-12-18:Telstar 1963:Willem II Tilburg",
-      "slug": "telstar-1963-vs-willem-ii-tilburg-prediction",
-      "utcDate": "2026-12-18T15:00:00Z",
-      "date": "2026-12-18",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "2h to kickoff",
-      "home": "Telstar 1963",
-      "away": "Willem II Tilburg",
-      "league": "Eredivisie",
-      "code": "DED",
-      "flag": "🇳🇱",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.56",
-      "value": "+5%",
-      "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 19
-      },
-      "xg": {
-        "home": "1.87",
-        "away": "0.90",
-        "total": "2.77"
-      },
-      "doubleChance": {
-        "12": 79,
-        "1X": 81,
-        "X2": 39
-      },
-      "overUnder": {
-        "over2_5": 52,
-        "under2_5": 48,
-        "oddsOver": "1.83",
-        "oddsUnder": "1.98"
-      },
-      "btts": {
-        "yes": 49,
-        "no": 51
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Telstar 1963 vs Willem II Tilburg: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.2:2026-12-18:West Bromwich Albion FC:Sheffield United FC",
-      "slug": "west-bromwich-albion-vs-sheffield-united-prediction",
-      "utcDate": "2026-12-18T15:00:00Z",
-      "date": "2026-12-18",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "2h to kickoff",
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "league": "Championship",
-      "code": "ELC",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 56,
-      "odds": "1.69",
-      "value": "+3%",
-      "probs": {
-        "home": 56,
-        "draw": 22,
-        "away": 22
-      },
-      "xg": {
-        "home": "1.74",
-        "away": "0.97",
-        "total": "2.71"
-      },
-      "doubleChance": {
-        "12": 78,
-        "1X": 78,
-        "X2": 44
-      },
-      "overUnder": {
-        "over2_5": 51,
-        "under2_5": 49,
-        "oddsOver": "1.86",
-        "oddsUnder": "1.94"
-      },
-      "btts": {
-        "yes": 50,
-        "no": 50
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 13
-        },
-        {
-          "score": "1-1",
-          "prob": 10
-        },
-        {
-          "score": "2-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -0.75",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "West Bromwich Albion vs Sheffield United: Dixon-Coles P(H)56% D22% A22% • xG 1.74-0.97 • most likely score 1-0 (13%) • Home Win confidence 56% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
     {
       "id": "en.1:2026-12-19:Leeds United FC:Fulham FC",
       "slug": "leeds-united-vs-fulham-prediction",
@@ -159,7 +13,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Leeds United",
       "away": "Fulham",
       "league": "Premier League",
@@ -232,7 +86,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
       "league": "Premier League",
@@ -305,7 +159,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Nottingham Forest",
       "away": "Everton",
       "league": "Premier League",
@@ -378,7 +232,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Brentford",
       "away": "Newcastle United",
       "league": "Premier League",
@@ -451,7 +305,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Manchester City",
       "away": "Hull City A",
       "league": "Premier League",
@@ -524,7 +378,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Sunderland A",
       "away": "Crystal Palace",
       "league": "Premier League",
@@ -597,7 +451,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "AFC Bournemouth",
       "away": "Coventry City",
       "league": "Premier League",
@@ -670,7 +524,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Arsenal",
       "away": "Manchester United",
       "league": "Premier League",
@@ -743,7 +597,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Liverpool",
       "away": "Tottenham Hotspur",
       "league": "Premier League",
@@ -816,7 +670,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Chelsea",
       "away": "Aston Villa",
       "league": "Premier League",
@@ -889,7 +743,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
       "league": "Bundesliga",
@@ -962,7 +816,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "FC Bayern München",
       "away": "SV Werder Bremen",
       "league": "Bundesliga",
@@ -1035,7 +889,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
       "league": "Bundesliga",
@@ -1108,7 +962,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Bayer 04 Leverkusen",
       "away": "Eintracht Frankfurt",
       "league": "Bundesliga",
@@ -1181,7 +1035,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "league": "Bundesliga",
@@ -1254,7 +1108,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
       "league": "Bundesliga",
@@ -1327,7 +1181,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "1. FSV Mainz 05",
       "away": "1. FC Köln",
       "league": "Bundesliga",
@@ -1400,7 +1254,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "1. FC Union Berlin",
       "away": "TSG 1899 Hoffenheim",
       "league": "Bundesliga",
@@ -1473,7 +1327,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
       "league": "Bundesliga",
@@ -1546,7 +1400,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "SBV Excelsior",
       "away": "AZ",
       "league": "Eredivisie",
@@ -1619,7 +1473,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Fortuna Sittard",
       "away": "Sparta Rotterdam",
       "league": "Eredivisie",
@@ -1692,7 +1546,7 @@
       "date": "2026-12-19",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "26h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "FC Utrecht",
       "away": "SC Heerenveen",
       "league": "Eredivisie",
@@ -1754,6 +1608,152 @@
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
       "whyWin": "FC Utrecht vs SC Heerenveen: Dixon-Coles P(H)70% D17% A13% • xG 2.16-0.78 • most likely score 2-0 (12%) • Home Win confidence 70% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.2:2026-12-19:Bristol City FC:Cardiff City FC",
+      "slug": "bristol-city-vs-cardiff-city-prediction",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "league": "Championship",
+      "code": "ELC",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 56,
+      "odds": "1.69",
+      "value": "+3%",
+      "probs": {
+        "home": 56,
+        "draw": 22,
+        "away": 22
+      },
+      "xg": {
+        "home": "1.74",
+        "away": "0.97",
+        "total": "2.71"
+      },
+      "doubleChance": {
+        "12": 78,
+        "1X": 78,
+        "X2": 44
+      },
+      "overUnder": {
+        "over2_5": 51,
+        "under2_5": 49,
+        "oddsOver": "1.86",
+        "oddsUnder": "1.94"
+      },
+      "btts": {
+        "yes": 50,
+        "no": 50
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "1-1",
+          "prob": 10
+        },
+        {
+          "score": "2-0",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -0.75",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Bristol City vs Cardiff City: Dixon-Coles P(H)56% D22% A22% • xG 1.74-0.97 • most likely score 1-0 (13%) • Home Win confidence 56% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.2:2026-12-19:Millwall FC:Charlton Athletic FC",
+      "slug": "millwall-vs-charlton-athletic-prediction",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "league": "Championship",
+      "code": "ELC",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 78,
+      "odds": "1.22",
+      "value": "+14%",
+      "probs": {
+        "home": 78,
+        "draw": 14,
+        "away": 8
+      },
+      "xg": {
+        "home": "2.53",
+        "away": "0.67",
+        "total": "3.20"
+      },
+      "doubleChance": {
+        "12": 86,
+        "1X": 92,
+        "X2": 22
+      },
+      "overUnder": {
+        "over2_5": 61,
+        "under2_5": 39,
+        "oddsOver": "1.56",
+        "oddsUnder": "2.44"
+      },
+      "btts": {
+        "yes": 44,
+        "no": 56
+      },
+      "correctScore": {
+        "score": "2-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "2-0",
+          "prob": 13
+        },
+        {
+          "score": "3-0",
+          "prob": 11
+        },
+        {
+          "score": "1-0",
+          "prob": 11
+        }
+      ],
+      "asianHandicap": "Home -1.8",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Millwall vs Charlton Athletic: Dixon-Coles P(H)78% D14% A8% • xG 2.53-0.67 • most likely score 2-0 (13%) • Home Win confidence 78% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -2363,47 +2363,47 @@
   ],
   "news": [
     {
-      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-      "league": "Premier League",
+      "title": "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
+      "league": "Serie A",
       "time": "0h ago",
-      "published": "2026-12-18T12:18:12.000Z",
+      "published": "2026-12-18T18:01:06.000Z",
+      "excerpt": "Ruben Amorim is relishing his \"truly special\" period as AC Milan manager following a \"difficult time\" in his career at Manchester United.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761657_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-18T17:43:30.000Z",
+      "excerpt": "Gary O'Neil has insisted Ipswich are \"together and united\" despite heightened speculation over his future this week.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50819445/gary-oneil-ipswich",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761655_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-18T17:05:49.000Z",
+      "excerpt": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761541_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "league": "La Liga",
+      "time": "3h ago",
+      "published": "2026-12-18T15:10:42.000Z",
       "excerpt": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Enzo Maresca: Man City uncertainty won't impact January transfers",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-18T11:58:44.000Z",
-      "excerpt": "Enzo Maresca is confident players will still want to join Manchester City in January despite uncertainty over the club's status.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "league": "Champions League",
-      "time": "1h ago",
-      "published": "2026-12-18T11:07:23.000Z",
-      "excerpt": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
-      "league": "La Liga",
-      "time": "1h ago",
-      "published": "2026-12-18T10:44:00.000Z",
-      "excerpt": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
       "category": "football"
     }
   ],

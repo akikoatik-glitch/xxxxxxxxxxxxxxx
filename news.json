@@ -1,11 +1,44 @@
 {
-  "lastUpdate": "2026-12-18T12:26:13.509Z",
+  "lastUpdate": "2026-12-18T18:44:00.873Z",
   "news": [
     {
-      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-      "league": "Premier League",
+      "title": "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
+      "league": "Serie A",
       "time": "0h ago",
-      "published": "2026-12-18T12:18:12.000Z",
+      "published": "2026-12-18T18:01:06.000Z",
+      "excerpt": "Ruben Amorim is relishing his \"truly special\" period as AC Milan manager following a \"difficult time\" in his career at Manchester United.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761657_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-18T17:43:30.000Z",
+      "excerpt": "Gary O'Neil has insisted Ipswich are \"together and united\" despite heightened speculation over his future this week.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50819445/gary-oneil-ipswich",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761655_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-18T17:05:49.000Z",
+      "excerpt": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761541_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "league": "La Liga",
+      "time": "3h ago",
+      "published": "2026-12-18T15:10:42.000Z",
       "excerpt": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
@@ -13,20 +46,20 @@
       "category": "football"
     },
     {
-      "title": "Enzo Maresca: Man City uncertainty won't impact January transfers",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-18T11:58:44.000Z",
-      "excerpt": "Enzo Maresca is confident players will still want to join Manchester City in January despite uncertainty over the club's status.",
+      "title": "Marseille docked one point in financial watchdog ruling",
+      "league": "Ligue 1",
+      "time": "5h ago",
+      "published": "2026-12-18T13:34:07.000Z",
+      "excerpt": "- French soccer club Marseille has been docked one point by the French league's financial watchdog.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
+      "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Maresca confident Man City's appeal won't affect January signings",
       "league": "Champions League",
-      "time": "1h ago",
+      "time": "7h ago",
       "published": "2026-12-18T11:07:23.000Z",
       "excerpt": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
       "source": "ESPN",
@@ -37,7 +70,7 @@
     {
       "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
       "league": "La Liga",
-      "time": "1h ago",
+      "time": "7h ago",
       "published": "2026-12-18T10:44:00.000Z",
       "excerpt": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
       "source": "ESPN",
@@ -48,7 +81,7 @@
     {
       "title": "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
       "league": "Bundesliga",
-      "time": "14h ago",
+      "time": "21h ago",
       "published": "2026-12-17T21:29:01.000Z",
       "excerpt": "Emergency services rushed to Bayern Munich's training ground on Thursday after a masked man climbed a floodlight and apparently demanded to ",
       "source": "ESPN",
@@ -59,7 +92,7 @@
     {
       "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "league": "Serie A",
-      "time": "23h ago",
+      "time": "17/12/2026",
       "published": "2026-12-17T13:19:44.000Z",
       "excerpt": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over t",
       "source": "ESPN",
@@ -76,28 +109,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760654_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
-      "league": "Ligue 1",
-      "time": "16/12/2026",
-      "published": "2026-12-16T20:08:12.000Z",
-      "excerpt": "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wedn",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760847_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-      "league": "Serie A",
-      "time": "15/12/2026",
-      "published": "2026-12-15T17:07:04.000Z",
-      "excerpt": "- Roma coach Gian Piero Gasperini was handed a two-match ban Tuesday following his sending-off during the derby loss to Lazio in Serie A.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50790071/as-roma-coach-gasperini-2-match-ban-red-card-lazio-loss",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760356_1296x729_16-9.jpg",
       "category": "football"
     },
     {
