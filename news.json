@@ -1,21 +1,54 @@
 {
-  "lastUpdate": "2026-12-19T11:48:58.079Z",
+  "lastUpdate": "2026-12-19T16:53:11.288Z",
   "news": [
     {
-      "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
+      "title": "Premier League live updates: Man City host high-flying Hull; Liverpool vs. Spurs",
       "league": "Premier League",
-      "time": "1h ago",
-      "published": "2026-12-19T09:55:32.000Z",
-      "excerpt": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+      "time": "0h ago",
+      "published": "2026-12-19T16:41:58.000Z",
+      "excerpt": "Premier League live updates: Man City host high-flying Hull; Liverpool vs. Spurs",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761886_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761948_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "USMNT's Antonee Robinson sent off for Fulham vs. Leeds",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2026-12-19T16:03:55.000Z",
+      "excerpt": "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League match against Leeds United.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761952_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Sevilla vs. Racing Santander - Game Highlights",
+      "league": "La Liga",
+      "time": "1h ago",
+      "published": "2026-12-19T15:04:46.000Z",
+      "excerpt": "Watch the Game Highlights from Sevilla vs. Racing Santander, 12/21/2026",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50827160/sevilla-vs-racing-santander-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/d1017665-4d93-4082-b655-ca50d29396ef/d1017665-4d93-4082-b655-ca50d29396ef.jpg",
+      "category": "football"
+    },
+    {
+      "title": "José Mourinho: Door 'even more firmly shut' to Endrick exiting Real Madrid",
+      "league": "La Liga",
+      "time": "4h ago",
+      "published": "2026-12-19T12:35:40.000Z",
+      "excerpt": "José Mourinho has said the door is \"even more firmly shut\" to Endrick departing Real Madrid.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761898_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Bayern overcome 'difficult times' to end 'outstanding' year with latest record",
       "league": "Bundesliga",
-      "time": "9h ago",
+      "time": "14h ago",
       "published": "2026-12-19T02:14:26.000Z",
       "excerpt": "Bayern Munich coach Vincent Kompany said his team deserved to end an \"outstanding\" year with a victory, while acknowledging their challengin",
       "source": "ESPN",
@@ -26,7 +59,7 @@
     {
       "title": "Gattuso quips leader Lazio met 'safety' after rout of Frosinone",
       "league": "Serie A",
-      "time": "11h ago",
+      "time": "16h ago",
       "published": "2026-12-19T00:18:57.000Z",
       "excerpt": "After unbeaten Serie A leaders Lazio demolished Frosinone 6-2 on Friday, coach Gennaro Gattuso quipped that his side has met only its presea",
       "source": "ESPN",
@@ -36,8 +69,8 @@
     },
     {
       "title": "Will Nusa end up at Arsenal or PSG?",
-      "league": "Premier League",
-      "time": "12h ago",
+      "league": "Bundesliga",
+      "time": "17h ago",
       "published": "2026-12-18T23:03:32.000Z",
       "excerpt": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
       "source": "ESPN",
@@ -48,7 +81,7 @@
     {
       "title": "Marseille docked one point in financial watchdog ruling",
       "league": "Ligue 1",
-      "time": "16h ago",
+      "time": "21h ago",
       "published": "2026-12-18T19:18:35.000Z",
       "excerpt": "French soccer club Marseille has been docked one point by the French league's financial watchdog.",
       "source": "ESPN",
@@ -59,7 +92,7 @@
     {
       "title": "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
       "league": "Serie A",
-      "time": "17h ago",
+      "time": "22h ago",
       "published": "2026-12-18T18:01:06.000Z",
       "excerpt": "Ruben Amorim is relishing his \"truly special\" period as AC Milan manager following a \"difficult time\" in his career at Manchester United.",
       "source": "ESPN",
@@ -76,28 +109,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
-      "league": "La Liga",
-      "time": "18/12/2026",
-      "published": "2026-12-18T10:44:00.000Z",
-      "excerpt": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "league": "La Liga",
-      "time": "17/12/2026",
-      "published": "2026-12-17T13:19:44.000Z",
-      "excerpt": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over t",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
       "category": "football"
     },
     {
