@@ -1,10 +1,21 @@
 {
-  "lastUpdate": "2026-12-20T23:18:40.629Z",
+  "lastUpdate": "2026-12-21T05:08:45.143Z",
   "news": [
+    {
+      "title": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+      "league": "La Liga",
+      "time": "5h ago",
+      "published": "2026-12-20T23:51:10.000Z",
+      "excerpt": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
       "league": "La Liga",
-      "time": "0h ago",
+      "time": "6h ago",
       "published": "2026-12-20T22:42:43.000Z",
       "excerpt": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
       "source": "ESPN",
@@ -13,20 +24,9 @@
       "category": "football"
     },
     {
-      "title": "Mbappé's birthday double powers Real Madrid past Deportivo",
-      "league": "La Liga",
-      "time": "0h ago",
-      "published": "2026-12-20T22:27:24.000Z",
-      "excerpt": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-      "category": "football"
-    },
-    {
       "title": "Arsenal keep Man United bottom of the table at Christmas",
       "league": "Premier League",
-      "time": "1h ago",
+      "time": "6h ago",
       "published": "2026-12-20T22:08:46.000Z",
       "excerpt": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
       "source": "ESPN",
@@ -37,7 +37,7 @@
     {
       "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
       "league": "Premier League",
-      "time": "1h ago",
+      "time": "7h ago",
       "published": "2026-12-20T21:22:24.000Z",
       "excerpt": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of t",
       "source": "ESPN",
@@ -48,7 +48,7 @@
     {
       "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
       "league": "Serie A",
-      "time": "23h ago",
+      "time": "19/12/2026",
       "published": "2026-12-19T23:43:40.000Z",
       "excerpt": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
       "source": "ESPN",
