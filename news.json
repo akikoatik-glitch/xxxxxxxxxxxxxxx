@@ -1,48 +1,59 @@
 {
-  "lastUpdate": "2026-12-21T05:08:45.143Z",
+  "lastUpdate": "2026-12-21T14:51:30.256Z",
   "news": [
+    {
+      "title": "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2026-12-21T14:42:54.000Z",
+      "excerpt": "Enzo Maresca felt Manchester City's weekend victory over Hull demonstrated how Rayan Cherki and Enzo Fernández can operate in the same team.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762819_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
+      "league": "Bundesliga",
+      "time": "0h ago",
+      "published": "2026-12-21T14:22:25.000Z",
+      "excerpt": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+      "image": "https://a.espncdn.com/photo/2026/0819/r1704047_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
+      "league": "Premier League",
+      "time": "2h ago",
+      "published": "2026-12-21T12:00:13.000Z",
+      "excerpt": "Liverpool defender Milos Kerkez has hit back at criticism of his performances this season but admitted he is working to improve the offensiv",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762763_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal among winners",
+      "league": "La Liga",
+      "time": "6h ago",
+      "published": "2026-12-21T08:42:53.000Z",
+      "excerpt": "As we enter LaLiga's winter break Barcelona are top, Real Madrid are second and Atlético Madrid are third. So far, so normal, right? Wrong.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1026/r1736644_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
       "league": "La Liga",
-      "time": "5h ago",
+      "time": "15h ago",
       "published": "2026-12-20T23:51:10.000Z",
       "excerpt": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
-      "league": "La Liga",
-      "time": "6h ago",
-      "published": "2026-12-20T22:42:43.000Z",
-      "excerpt": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
-      "source": "ESPN",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401882763",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Arsenal keep Man United bottom of the table at Christmas",
-      "league": "Premier League",
-      "time": "6h ago",
-      "published": "2026-12-20T22:08:46.000Z",
-      "excerpt": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
-      "league": "Premier League",
-      "time": "7h ago",
-      "published": "2026-12-20T21:22:24.000Z",
-      "excerpt": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of t",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL.jpg",
       "category": "football"
     },
     {
@@ -80,7 +91,7 @@
     },
     {
       "title": "Will Nusa end up at Arsenal or PSG?",
-      "league": "Bundesliga",
+      "league": "Ligue 1",
       "time": "18/12/2026",
       "published": "2026-12-18T23:03:32.000Z",
       "excerpt": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
