@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "lastUpdate": "2026-12-22T21:21:03.832Z",
-  "predictionGenerated": "2026-12-22T21:21:03.832Z",
-  "dataTimestamp": "2026-12-22T21:21:01.135Z",
+  "lastUpdate": "2026-12-23T02:04:28.784Z",
+  "predictionGenerated": "2026-12-23T02:04:28.784Z",
+  "dataTimestamp": "2026-12-23T02:04:25.965Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:34+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (upcoming:30+fixtures:53)",
   "matches": [
     {
       "id": "en.1:2026-12-26:Newcastle United FC:Manchester City FC",
@@ -13,69 +13,69 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Newcastle United",
       "away": "Manchester City",
       "league": "Premier League",
       "code": "PL",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 38,
-      "odds": "2.49",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 47,
+      "odds": "2.04",
       "value": "+0%",
       "probs": {
-        "home": 38,
-        "draw": 24,
-        "away": 37
+        "home": 31,
+        "draw": 22,
+        "away": 47
       },
       "xg": {
-        "home": "1.30",
-        "away": "1.29",
-        "total": "2.59"
+        "home": "1.33",
+        "away": "1.69",
+        "total": "3.02"
       },
       "doubleChance": {
-        "12": 76,
-        "1X": 63,
-        "X2": 62
+        "12": 78,
+        "1X": 53,
+        "X2": 69
       },
       "overUnder": {
-        "over2_5": 48,
-        "under2_5": 52,
-        "oddsOver": "1.98",
-        "oddsUnder": "1.83"
+        "over2_5": 58,
+        "under2_5": 42,
+        "oddsOver": "1.64",
+        "oddsUnder": "2.26"
       },
       "btts": {
-        "yes": 52,
-        "no": 48
+        "yes": 59,
+        "no": 41
       },
       "correctScore": {
         "score": "1-1",
-        "prob": 12
+        "prob": 10
       },
       "topScores": [
         {
           "score": "1-1",
-          "prob": 12
+          "prob": 10
         },
         {
-          "score": "1-0",
-          "prob": 11
+          "score": "1-2",
+          "prob": 9
         },
         {
           "score": "0-1",
-          "prob": 11
+          "prob": 9
         }
       ],
-      "asianHandicap": "Level (0)",
+      "asianHandicap": "Away +0.25",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Newcastle United vs Manchester City: Dixon-Coles P(H)38% D24% A37% • xG 1.30-1.29 • most likely score 1-1 (12%) • Home Win confidence 38% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "whyWin": "Newcastle United vs Manchester City: Dixon-Coles P(H)31% D22% A47% • xG 1.33-1.69 • most likely score 1-1 (10%) • Away Win confidence 47% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     },
@@ -86,7 +86,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Hull City A",
       "away": "Liverpool",
       "league": "Premier League",
@@ -95,50 +95,50 @@
       "status": "TIMED",
       "pred": "Away Win",
       "sub": "2 • Full Time",
-      "conf": 88,
-      "odds": "1.08",
-      "value": "+19%",
+      "conf": 91,
+      "odds": "1.05",
+      "value": "+20%",
       "probs": {
-        "home": 4,
-        "draw": 8,
-        "away": 88
+        "home": 2,
+        "draw": 7,
+        "away": 91
       },
       "xg": {
-        "home": "0.53",
-        "away": "3.19",
-        "total": "3.72"
+        "home": "0.37",
+        "away": "3.24",
+        "total": "3.61"
       },
       "doubleChance": {
-        "12": 92,
-        "1X": 12,
-        "X2": 96
+        "12": 93,
+        "1X": 9,
+        "X2": 97
       },
       "overUnder": {
-        "over2_5": 70,
-        "under2_5": 30,
-        "oddsOver": "1.36",
-        "oddsUnder": "3.17"
+        "over2_5": 68,
+        "under2_5": 32,
+        "oddsOver": "1.40",
+        "oddsUnder": "2.97"
       },
       "btts": {
-        "yes": 39,
-        "no": 61
+        "yes": 29,
+        "no": 71
       },
       "correctScore": {
         "score": "0-3",
-        "prob": 14
+        "prob": 16
       },
       "topScores": [
         {
           "score": "0-3",
-          "prob": 14
+          "prob": 16
         },
         {
           "score": "0-2",
-          "prob": 13
+          "prob": 15
         },
         {
           "score": "0-4",
-          "prob": 11
+          "prob": 13
         }
       ],
       "asianHandicap": "Away +2.0",
@@ -147,7 +147,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Hull City A vs Liverpool: Dixon-Coles P(H)4% D8% A88% • xG 0.53-3.19 • most likely score 0-3 (14%) • Away Win confidence 88% • strengths from real standings",
+      "whyWin": "Hull City A vs Liverpool: Dixon-Coles P(H)2% D7% A91% • xG 0.37-3.24 • most likely score 0-3 (16%) • Away Win confidence 91% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -159,69 +159,69 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Ipswich Town",
       "away": "Brentford",
       "league": "Premier League",
       "code": "PL",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 41,
-      "odds": "2.33",
-      "value": "+0%",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 74,
+      "odds": "1.29",
+      "value": "+12%",
       "probs": {
-        "home": 41,
-        "draw": 24,
-        "away": 35
+        "home": 11,
+        "draw": 15,
+        "away": 74
       },
       "xg": {
-        "home": "1.36",
-        "away": "1.24",
-        "total": "2.60"
+        "home": "0.81",
+        "away": "2.44",
+        "total": "3.25"
       },
       "doubleChance": {
-        "12": 76,
-        "1X": 65,
-        "X2": 59
+        "12": 85,
+        "1X": 26,
+        "X2": 89
       },
       "overUnder": {
-        "over2_5": 48,
-        "under2_5": 52,
-        "oddsOver": "1.98",
-        "oddsUnder": "1.83"
+        "over2_5": 63,
+        "under2_5": 37,
+        "oddsOver": "1.51",
+        "oddsUnder": "2.57"
       },
       "btts": {
-        "yes": 52,
-        "no": 48
+        "yes": 50,
+        "no": 50
       },
       "correctScore": {
-        "score": "1-1",
+        "score": "0-2",
         "prob": 12
       },
       "topScores": [
         {
-          "score": "1-1",
+          "score": "0-2",
           "prob": 12
-        },
-        {
-          "score": "1-0",
-          "prob": 11
         },
         {
           "score": "0-1",
           "prob": 10
+        },
+        {
+          "score": "0-3",
+          "prob": 9
         }
       ],
-      "asianHandicap": "Home -0.25",
+      "asianHandicap": "Away +1.8",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Ipswich Town vs Brentford: Dixon-Coles P(H)41% D24% A35% • xG 1.36-1.24 • most likely score 1-1 (12%) • Home Win confidence 41% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "whyWin": "Ipswich Town vs Brentford: Dixon-Coles P(H)11% D15% A74% • xG 0.81-2.44 • most likely score 0-2 (12%) • Away Win confidence 74% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     },
@@ -232,7 +232,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
       "league": "Premier League",
@@ -241,59 +241,59 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 77,
-      "odds": "1.23",
-      "value": "+14%",
+      "conf": 71,
+      "odds": "1.34",
+      "value": "+10%",
       "probs": {
-        "home": 77,
-        "draw": 14,
-        "away": 9
+        "home": 71,
+        "draw": 19,
+        "away": 10
       },
       "xg": {
-        "home": "2.49",
-        "away": "0.67",
-        "total": "3.16"
+        "home": "1.87",
+        "away": "0.51",
+        "total": "2.38"
       },
       "doubleChance": {
-        "12": 86,
-        "1X": 91,
-        "X2": 23
+        "12": 81,
+        "1X": 90,
+        "X2": 29
       },
       "overUnder": {
-        "over2_5": 61,
-        "under2_5": 39,
-        "oddsOver": "1.56",
-        "oddsUnder": "2.44"
+        "over2_5": 42,
+        "under2_5": 58,
+        "oddsOver": "2.26",
+        "oddsUnder": "1.64"
       },
       "btts": {
-        "yes": 44,
-        "no": 56
+        "yes": 33,
+        "no": 67
       },
       "correctScore": {
-        "score": "2-0",
-        "prob": 13
+        "score": "1-0",
+        "prob": 18
       },
       "topScores": [
         {
-          "score": "2-0",
-          "prob": 13
+          "score": "1-0",
+          "prob": 18
         },
         {
-          "score": "1-0",
-          "prob": 11
+          "score": "2-0",
+          "prob": 16
         },
         {
           "score": "3-0",
-          "prob": 11
+          "prob": 10
         }
       ],
-      "asianHandicap": "Home -1.8",
+      "asianHandicap": "Home -1.3",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Tottenham Hotspur vs AFC Bournemouth: Dixon-Coles P(H)77% D14% A9% • xG 2.49-0.67 • most likely score 2-0 (13%) • Home Win confidence 77% • strengths from real standings",
+      "whyWin": "Tottenham Hotspur vs AFC Bournemouth: Dixon-Coles P(H)71% D19% A10% • xG 1.87-0.51 • most likely score 1-0 (18%) • Home Win confidence 71% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -305,7 +305,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
       "league": "Premier League",
@@ -314,50 +314,50 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 91,
-      "odds": "1.04",
-      "value": "+21%",
+      "conf": 80,
+      "odds": "1.19",
+      "value": "+15%",
       "probs": {
-        "home": 91,
-        "draw": 6,
-        "away": 3
+        "home": 80,
+        "draw": 14,
+        "away": 6
       },
       "xg": {
-        "home": "3.57",
-        "away": "0.47",
-        "total": "4.04"
+        "home": "2.36",
+        "away": "0.48",
+        "total": "2.84"
       },
       "doubleChance": {
-        "12": 94,
-        "1X": 97,
-        "X2": 9
+        "12": 86,
+        "1X": 94,
+        "X2": 20
       },
       "overUnder": {
-        "over2_5": 75,
-        "under2_5": 25,
-        "oddsOver": "1.27",
-        "oddsUnder": "3.80"
+        "over2_5": 53,
+        "under2_5": 47,
+        "oddsOver": "1.79",
+        "oddsUnder": "2.02"
       },
       "btts": {
-        "yes": 36,
-        "no": 64
+        "yes": 34,
+        "no": 66
       },
       "correctScore": {
-        "score": "3-0",
-        "prob": 14
+        "score": "2-0",
+        "prob": 16
       },
       "topScores": [
         {
-          "score": "3-0",
+          "score": "2-0",
+          "prob": 16
+        },
+        {
+          "score": "1-0",
           "prob": 14
         },
         {
-          "score": "4-0",
+          "score": "3-0",
           "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 12
         }
       ],
       "asianHandicap": "Home -2.0",
@@ -366,7 +366,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Fulham vs Brighton & Hove Albion: Dixon-Coles P(H)91% D6% A3% • xG 3.57-0.47 • most likely score 3-0 (14%) • Home Win confidence 91% • strengths from real standings",
+      "whyWin": "Fulham vs Brighton & Hove Albion: Dixon-Coles P(H)80% D14% A6% • xG 2.36-0.48 • most likely score 2-0 (16%) • Home Win confidence 80% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -378,7 +378,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Everton",
       "away": "Sunderland A",
       "league": "Premier League",
@@ -387,96 +387,23 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 90,
-      "odds": "1.05",
-      "value": "+20%",
+      "conf": 84,
+      "odds": "1.12",
+      "value": "+17%",
       "probs": {
-        "home": 90,
-        "draw": 7,
-        "away": 3
+        "home": 84,
+        "draw": 11,
+        "away": 5
       },
       "xg": {
-        "home": "3.47",
-        "away": "0.48",
-        "total": "3.95"
+        "home": "2.76",
+        "away": "0.49",
+        "total": "3.25"
       },
       "doubleChance": {
-        "12": 93,
-        "1X": 97,
-        "X2": 10
-      },
-      "overUnder": {
-        "over2_5": 74,
-        "under2_5": 26,
-        "oddsOver": "1.28",
-        "oddsUnder": "3.65"
-      },
-      "btts": {
-        "yes": 37,
-        "no": 63
-      },
-      "correctScore": {
-        "score": "3-0",
-        "prob": 14
-      },
-      "topScores": [
-        {
-          "score": "3-0",
-          "prob": 14
-        },
-        {
-          "score": "4-0",
-          "prob": 12
-        },
-        {
-          "score": "2-0",
-          "prob": 12
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Everton vs Sunderland A: Dixon-Coles P(H)90% D7% A3% • xG 3.47-0.48 • most likely score 3-0 (14%) • Home Win confidence 90% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-26:Aston Villa FC:Leeds United FC",
-      "slug": "aston-villa-vs-leeds-united-prediction",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "date": "2026-12-26",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 79,
-      "odds": "1.21",
-      "value": "+14%",
-      "probs": {
-        "home": 79,
-        "draw": 13,
-        "away": 8
-      },
-      "xg": {
-        "home": "2.56",
-        "away": "0.66",
-        "total": "3.22"
-      },
-      "doubleChance": {
-        "12": 87,
-        "1X": 92,
-        "X2": 21
+        "12": 89,
+        "1X": 95,
+        "X2": 16
       },
       "overUnder": {
         "over2_5": 62,
@@ -485,21 +412,21 @@
         "oddsUnder": "2.50"
       },
       "btts": {
-        "yes": 44,
-        "no": 56
+        "yes": 36,
+        "no": 64
       },
       "correctScore": {
         "score": "2-0",
-        "prob": 13
+        "prob": 15
       },
       "topScores": [
         {
           "score": "2-0",
-          "prob": 13
+          "prob": 15
         },
         {
           "score": "3-0",
-          "prob": 11
+          "prob": 14
         },
         {
           "score": "1-0",
@@ -512,7 +439,80 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Aston Villa vs Leeds United: Dixon-Coles P(H)79% D13% A8% • xG 2.56-0.66 • most likely score 2-0 (13%) • Home Win confidence 79% • strengths from real standings",
+      "whyWin": "Everton vs Sunderland A: Dixon-Coles P(H)84% D11% A5% • xG 2.76-0.49 • most likely score 2-0 (15%) • Home Win confidence 84% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-26:Aston Villa FC:Leeds United FC",
+      "slug": "aston-villa-vs-leeds-united-prediction",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "date": "2026-12-26",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "84h to kickoff",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 65,
+      "odds": "1.47",
+      "value": "+7%",
+      "probs": {
+        "home": 65,
+        "draw": 21,
+        "away": 14
+      },
+      "xg": {
+        "home": "1.74",
+        "away": "0.65",
+        "total": "2.39"
+      },
+      "doubleChance": {
+        "12": 79,
+        "1X": 86,
+        "X2": 35
+      },
+      "overUnder": {
+        "over2_5": 43,
+        "under2_5": 57,
+        "oddsOver": "2.21",
+        "oddsUnder": "1.67"
+      },
+      "btts": {
+        "yes": 38,
+        "no": 62
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 17
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 17
+        },
+        {
+          "score": "2-0",
+          "prob": 14
+        },
+        {
+          "score": "1-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Aston Villa vs Leeds United: Dixon-Coles P(H)65% D21% A14% • xG 1.74-0.65 • most likely score 1-0 (17%) • Home Win confidence 65% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -524,7 +524,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Charlton Athletic",
       "away": "Southampton",
       "league": "Championship",
@@ -597,7 +597,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Preston North End",
       "away": "Derby County",
       "league": "Championship",
@@ -670,7 +670,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Lincoln City",
       "away": "West Bromwich Albion",
       "league": "Championship",
@@ -743,7 +743,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Cardiff City",
       "away": "Millwall",
       "league": "Championship",
@@ -816,7 +816,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Stoke City",
       "away": "Wrexham A",
       "league": "Championship",
@@ -889,7 +889,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Queens Park Rangers",
       "away": "Bristol City",
       "league": "Championship",
@@ -962,7 +962,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Wolverhampton Wanderers",
       "away": "Swansea City A",
       "league": "Championship",
@@ -1035,7 +1035,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "West Ham United",
       "away": "Norwich City",
       "league": "Championship",
@@ -1108,7 +1108,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Blackburn Rovers",
       "away": "Birmingham City",
       "league": "Championship",
@@ -1181,7 +1181,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Portsmouth",
       "away": "Watford",
       "league": "Championship",
@@ -1254,7 +1254,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "league": "Championship",
@@ -1327,7 +1327,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "89h to kickoff",
+      "countdown": "84h to kickoff",
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "league": "Championship",
@@ -1400,7 +1400,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "113h to kickoff",
+      "countdown": "108h to kickoff",
       "home": "Crystal Palace",
       "away": "Arsenal",
       "league": "Premier League",
@@ -1409,59 +1409,59 @@
       "status": "TIMED",
       "pred": "Away Win",
       "sub": "2 • Full Time",
-      "conf": 54,
-      "odds": "1.77",
-      "value": "+2%",
+      "conf": 89,
+      "odds": "1.07",
+      "value": "+19%",
       "probs": {
-        "home": 24,
-        "draw": 22,
-        "away": 54
+        "home": 4,
+        "draw": 8,
+        "away": 89
       },
       "xg": {
-        "home": "1.01",
-        "away": "1.67",
-        "total": "2.68"
+        "home": "0.60",
+        "away": "3.47",
+        "total": "4.07"
       },
       "doubleChance": {
-        "12": 78,
-        "1X": 46,
-        "X2": 76
+        "12": 92,
+        "1X": 11,
+        "X2": 96
       },
       "overUnder": {
-        "over2_5": 50,
-        "under2_5": 50,
-        "oddsOver": "1.90",
-        "oddsUnder": "1.90"
+        "over2_5": 76,
+        "under2_5": 24,
+        "oddsOver": "1.25",
+        "oddsUnder": "3.96"
       },
       "btts": {
-        "yes": 51,
-        "no": 49
+        "yes": 43,
+        "no": 57
       },
       "correctScore": {
-        "score": "0-1",
-        "prob": 12
+        "score": "0-3",
+        "prob": 13
       },
       "topScores": [
         {
-          "score": "0-1",
-          "prob": 12
+          "score": "0-3",
+          "prob": 13
         },
         {
-          "score": "1-1",
+          "score": "0-4",
           "prob": 11
         },
         {
-          "score": "1-2",
-          "prob": 10
+          "score": "0-2",
+          "prob": 11
         }
       ],
-      "asianHandicap": "Away +0.75",
+      "asianHandicap": "Away +2.0",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Crystal Palace vs Arsenal: Dixon-Coles P(H)24% D22% A54% • xG 1.01-1.67 • most likely score 0-1 (12%) • Away Win confidence 54% • strengths from real standings",
+      "whyWin": "Crystal Palace vs Arsenal: Dixon-Coles P(H)4% D8% A89% • xG 0.60-3.47 • most likely score 0-3 (13%) • Away Win confidence 89% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1473,7 +1473,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "113h to kickoff",
+      "countdown": "108h to kickoff",
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "league": "Premier League",
@@ -1482,59 +1482,59 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 76,
-      "odds": "1.25",
-      "value": "+13%",
+      "conf": 67,
+      "odds": "1.41",
+      "value": "+9%",
       "probs": {
-        "home": 76,
-        "draw": 15,
-        "away": 9
+        "home": 67,
+        "draw": 18,
+        "away": 14
       },
       "xg": {
-        "home": "2.42",
-        "away": "0.69",
-        "total": "3.11"
+        "home": "2.08",
+        "away": "0.81",
+        "total": "2.89"
       },
       "doubleChance": {
-        "12": 85,
-        "1X": 91,
-        "X2": 24
+        "12": 82,
+        "1X": 86,
+        "X2": 33
       },
       "overUnder": {
-        "over2_5": 60,
-        "under2_5": 40,
-        "oddsOver": "1.58",
-        "oddsUnder": "2.38"
+        "over2_5": 55,
+        "under2_5": 45,
+        "oddsOver": "1.73",
+        "oddsUnder": "2.11"
       },
       "btts": {
-        "yes": 45,
-        "no": 55
+        "yes": 48,
+        "no": 52
       },
       "correctScore": {
-        "score": "2-0",
-        "prob": 13
+        "score": "1-0",
+        "prob": 12
       },
       "topScores": [
         {
-          "score": "2-0",
-          "prob": 13
-        },
-        {
           "score": "1-0",
-          "prob": 11
+          "prob": 12
         },
         {
-          "score": "3-0",
-          "prob": 11
+          "score": "2-0",
+          "prob": 12
+        },
+        {
+          "score": "2-1",
+          "prob": 10
         }
       ],
-      "asianHandicap": "Home -1.8",
+      "asianHandicap": "Home -1.3",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Manchester United vs Nottingham Forest: Dixon-Coles P(H)76% D15% A9% • xG 2.42-0.69 • most likely score 2-0 (13%) • Home Win confidence 76% • strengths from real standings",
+      "whyWin": "Manchester United vs Nottingham Forest: Dixon-Coles P(H)67% D18% A14% • xG 2.08-0.81 • most likely score 1-0 (12%) • Home Win confidence 67% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1546,7 +1546,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "113h to kickoff",
+      "countdown": "108h to kickoff",
       "home": "Coventry City",
       "away": "Chelsea",
       "league": "Premier League",
@@ -1555,59 +1555,59 @@
       "status": "TIMED",
       "pred": "Away Win",
       "sub": "2 • Full Time",
-      "conf": 53,
-      "odds": "1.80",
-      "value": "+1%",
+      "conf": 81,
+      "odds": "1.18",
+      "value": "+15%",
       "probs": {
-        "home": 24,
-        "draw": 23,
-        "away": 53
+        "home": 8,
+        "draw": 11,
+        "away": 81
       },
       "xg": {
-        "home": "1.02",
-        "away": "1.65",
-        "total": "2.67"
+        "home": "0.98",
+        "away": "3.28",
+        "total": "4.26"
       },
       "doubleChance": {
-        "12": 77,
-        "1X": 47,
-        "X2": 76
+        "12": 89,
+        "1X": 19,
+        "X2": 92
       },
       "overUnder": {
-        "over2_5": 50,
-        "under2_5": 50,
-        "oddsOver": "1.90",
-        "oddsUnder": "1.90"
+        "over2_5": 79,
+        "under2_5": 21,
+        "oddsOver": "1.20",
+        "oddsUnder": "4.52"
       },
       "btts": {
-        "yes": 51,
-        "no": 49
+        "yes": 60,
+        "no": 40
       },
       "correctScore": {
-        "score": "0-1",
-        "prob": 12
+        "score": "0-3",
+        "prob": 9
       },
       "topScores": [
         {
-          "score": "0-1",
-          "prob": 12
+          "score": "0-3",
+          "prob": 9
         },
         {
-          "score": "1-1",
-          "prob": 11
+          "score": "1-3",
+          "prob": 9
         },
         {
-          "score": "1-2",
-          "prob": 10
+          "score": "0-2",
+          "prob": 8
         }
       ],
-      "asianHandicap": "Away +0.75",
+      "asianHandicap": "Away +2.0",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Coventry City vs Chelsea: Dixon-Coles P(H)24% D23% A53% • xG 1.02-1.65 • most likely score 0-1 (12%) • Away Win confidence 53% • strengths from real standings",
+      "whyWin": "Coventry City vs Chelsea: Dixon-Coles P(H)8% D11% A81% • xG 0.98-3.28 • most likely score 0-3 (9%) • Away Win confidence 81% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1619,7 +1619,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "113h to kickoff",
+      "countdown": "108h to kickoff",
       "home": "GD Estoril Praia",
       "away": "FC Alverca",
       "league": "Primeira Liga",
@@ -1692,7 +1692,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "113h to kickoff",
+      "countdown": "108h to kickoff",
       "home": "CS Marítimo",
       "away": "Sporting Clube de Braga",
       "league": "Primeira Liga",
@@ -2363,20 +2363,31 @@
   ],
   "news": [
     {
-      "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
+      "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
       "league": "Premier League",
-      "time": "4h ago",
-      "published": "2026-12-22T16:38:23.000Z",
-      "excerpt": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
+      "time": "3h ago",
+      "published": "2026-12-22T22:56:26.000Z",
+      "excerpt": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763150_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Are Arsenal's attacking options worst than last season?",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-12-22T22:54:50.000Z",
+      "excerpt": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas debate Arsenal's attacking options under Mikel Arteta.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50862271/are-arsenal-attacking-options-worst-last-season",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_attacking_options_worst_than_last_season3F__GLOBAL_2026-12-22/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_attacking_options_worst_than_last_season3F__GLOBAL_2026-12-22.jpg",
       "category": "football"
     },
     {
       "title": "Emotional Jude Bellingham 'humbled' to receive Freedom of Dudley",
       "league": "La Liga",
-      "time": "5h ago",
+      "time": "10h ago",
       "published": "2026-12-22T15:56:07.000Z",
       "excerpt": "England and Real Madrid star Jude Bellingham has received the freedom of his home borough at an emotional ceremony.",
       "source": "ESPN",
@@ -2385,20 +2396,9 @@
       "category": "football"
     },
     {
-      "title": "Alonso: Chelsea are conceding too many goals from small chances",
-      "league": "Premier League",
-      "time": "10h ago",
-      "published": "2026-12-22T10:29:17.000Z",
-      "excerpt": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL.jpg",
-      "category": "football"
-    },
-    {
       "title": "Could Endrick leave Real Madrid in January?",
       "league": "La Liga",
-      "time": "21h ago",
+      "time": "22/12/2026",
       "published": "2026-12-22T00:18:19.000Z",
       "excerpt": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
       "source": "ESPN",
