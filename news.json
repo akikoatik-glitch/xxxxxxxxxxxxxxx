@@ -1,48 +1,59 @@
 {
-  "lastUpdate": "2026-12-24T08:38:31.257Z",
+  "lastUpdate": "2026-12-24T17:09:05.530Z",
   "news": [
     {
-      "title": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "league": "Premier League",
       "time": "0h ago",
-      "published": "2026-12-24T08:28:06.000Z",
-      "excerpt": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an",
+      "published": "2026-12-24T16:38:59.000Z",
+      "excerpt": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
       "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-24T07:56:11.000Z",
-      "excerpt": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+      "time": "3h ago",
+      "published": "2026-12-24T13:24:13.000Z",
+      "excerpt": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their se",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Has Hansi Flick created the perfect winning culture at Barcelona?",
+      "league": "La Liga",
+      "time": "6h ago",
+      "published": "2026-12-24T10:45:08.000Z",
+      "excerpt": "ESPN's Steve Nicol and Shaka Hislop join Dan Thomas to discuss Hansi Flick's time as Barcelona head coach.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "league": "Serie A",
+      "time": "8h ago",
+      "published": "2026-12-24T08:57:04.000Z",
+      "excerpt": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over t",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "league": "La Liga",
-      "time": "21h ago",
+      "league": "Champions League",
+      "time": "23/12/2026",
       "published": "2026-12-23T11:30:22.000Z",
       "excerpt": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763565_1206x678_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Jude Bellingham receives freedom of home borough",
-      "league": "La Liga",
-      "time": "22h ago",
-      "published": "2026-12-23T10:03:16.000Z",
-      "excerpt": "Real Madrid's Jude Bellingham receives the freedom of Dudley.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50865736/jude-bellingham-receives-freedom-home-borough",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_COM_SOC_News_Jude_Bellingham_receives_freedom_of_home_borough_20261223_GLOBAL/dm_261223_COM_SOC_News_Jude_Bellingham_receives_freedom_of_home_borough_20261223_GLOBAL.jpg",
       "category": "football"
     },
     {
@@ -54,72 +65,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
-      "league": "Bundesliga",
-      "time": "21/12/2026",
-      "published": "2026-12-21T20:21:06.000Z",
-      "excerpt": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762950_2_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
-      "league": "Serie A",
-      "time": "19/12/2026",
-      "published": "2026-12-19T23:43:40.000Z",
-      "excerpt": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Bayern overcome 'difficult times' to end 'outstanding' year with latest record",
-      "league": "Bundesliga",
-      "time": "19/12/2026",
-      "published": "2026-12-19T02:14:26.000Z",
-      "excerpt": "Bayern Munich coach Vincent Kompany said his team deserved to end an \"outstanding\" year with a victory, while acknowledging their challengin",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50822547/bayern-munich-wereder-bremen-2026-bundesliga-kompany",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761815_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Gattuso quips leader Lazio met 'safety' after rout of Frosinone",
-      "league": "Serie A",
-      "time": "19/12/2026",
-      "published": "2026-12-19T00:18:57.000Z",
-      "excerpt": "After unbeaten Serie A leaders Lazio demolished Frosinone 6-2 on Friday, coach Gennaro Gattuso quipped that his side has met only its presea",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50821749/gattuso-quips-leader-lazio-safety-goal-rout-frosinone",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761782_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Will Nusa end up at Arsenal or PSG?",
-      "league": "Ligue 1",
-      "time": "18/12/2026",
-      "published": "2026-12-18T23:03:32.000Z",
-      "excerpt": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Marseille docked one point in financial watchdog ruling",
-      "league": "Ligue 1",
-      "time": "18/12/2026",
-      "published": "2026-12-18T19:18:35.000Z",
-      "excerpt": "French soccer club Marseille has been docked one point by the French league's financial watchdog.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
-      "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
       "category": "football"
     }
   ]
