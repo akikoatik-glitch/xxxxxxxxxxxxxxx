@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "lastUpdate": "2026-12-25T19:41:17.283Z",
-  "predictionGenerated": "2026-12-25T19:41:17.283Z",
-  "dataTimestamp": "2026-12-25T19:41:14.909Z",
+  "lastUpdate": "2026-12-25T23:50:27.297Z",
+  "predictionGenerated": "2026-12-25T23:50:27.297Z",
+  "dataTimestamp": "2026-12-25T23:50:24.709Z",
   "dataFreshness": "fresh",
   "source": "rolling 7-day pool (today:23+tomorrow:19+upcoming:30+fixtures:60)",
   "matches": [
@@ -13,7 +13,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Aston Villa",
       "away": "Leeds United",
       "league": "Premier League",
@@ -86,7 +86,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Everton",
       "away": "Sunderland A",
       "league": "Premier League",
@@ -159,7 +159,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
       "league": "Premier League",
@@ -232,7 +232,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
       "league": "Premier League",
@@ -305,7 +305,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Ipswich Town",
       "away": "Brentford",
       "league": "Premier League",
@@ -378,7 +378,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Hull City A",
       "away": "Liverpool",
       "league": "Premier League",
@@ -451,7 +451,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Newcastle United",
       "away": "Manchester City",
       "league": "Premier League",
@@ -524,7 +524,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "league": "Championship",
@@ -597,7 +597,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "league": "Championship",
@@ -670,7 +670,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Portsmouth",
       "away": "Watford",
       "league": "Championship",
@@ -743,7 +743,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Blackburn Rovers",
       "away": "Birmingham City",
       "league": "Championship",
@@ -816,7 +816,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "West Ham United",
       "away": "Norwich City",
       "league": "Championship",
@@ -889,7 +889,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Wolverhampton Wanderers",
       "away": "Swansea City A",
       "league": "Championship",
@@ -962,7 +962,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Queens Park Rangers",
       "away": "Bristol City",
       "league": "Championship",
@@ -1035,7 +1035,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Stoke City",
       "away": "Wrexham A",
       "league": "Championship",
@@ -1108,7 +1108,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Cardiff City",
       "away": "Millwall",
       "league": "Championship",
@@ -1181,7 +1181,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Lincoln City",
       "away": "West Bromwich Albion",
       "league": "Championship",
@@ -1254,7 +1254,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Preston North End",
       "away": "Derby County",
       "league": "Championship",
@@ -1327,7 +1327,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "19h to kickoff",
+      "countdown": "15h to kickoff",
       "home": "Charlton Athletic",
       "away": "Southampton",
       "league": "Championship",
@@ -1400,7 +1400,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "43h to kickoff",
+      "countdown": "39h to kickoff",
       "home": "Crystal Palace",
       "away": "Arsenal",
       "league": "Premier League",
@@ -1473,7 +1473,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "43h to kickoff",
+      "countdown": "39h to kickoff",
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "league": "Premier League",
@@ -1546,7 +1546,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "43h to kickoff",
+      "countdown": "39h to kickoff",
       "home": "Coventry City",
       "away": "Chelsea",
       "league": "Premier League",
@@ -1613,148 +1613,148 @@
       "locked": false
     },
     {
-      "id": "en.1:2026-12-29:Everton FC:Manchester City FC",
-      "slug": "everton-vs-manchester-city-prediction",
-      "utcDate": "2026-12-29T15:00:00Z",
-      "date": "2026-12-29",
+      "id": "pt.1:2026-12-27:GD Estoril Praia:FC Alverca",
+      "slug": "gd-estoril-praia-vs-fc-alverca-prediction",
+      "utcDate": "2026-12-27T15:00:00Z",
+      "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "91h to kickoff",
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "countdown": "39h to kickoff",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "code": "PPL",
+      "flag": "🇵🇹",
       "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 80,
-      "odds": "1.18",
-      "value": "+15%",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
       "probs": {
-        "home": 7,
-        "draw": 12,
-        "away": 80
+        "home": 61,
+        "draw": 21,
+        "away": 19
       },
       "xg": {
-        "home": "0.66",
-        "away": "2.69",
-        "total": "3.35"
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
       },
       "doubleChance": {
-        "12": 88,
-        "1X": 20,
-        "X2": 93
+        "12": 79,
+        "1X": 81,
+        "X2": 39
       },
       "overUnder": {
-        "over2_5": 64,
-        "under2_5": 36,
-        "oddsOver": "1.48",
-        "oddsUnder": "2.64"
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
       },
       "btts": {
-        "yes": 44,
-        "no": 56
+        "yes": 49,
+        "no": 51
       },
       "correctScore": {
-        "score": "0-2",
+        "score": "1-0",
         "prob": 13
       },
       "topScores": [
         {
-          "score": "0-2",
+          "score": "1-0",
           "prob": 13
         },
         {
-          "score": "0-3",
-          "prob": 12
+          "score": "2-0",
+          "prob": 11
         },
         {
-          "score": "0-1",
+          "score": "2-1",
           "prob": 10
         }
       ],
-      "asianHandicap": "Away +2.0",
+      "asianHandicap": "Home -1.0",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Everton vs Manchester City: Dixon-Coles P(H)7% D12% A80% • xG 0.66-2.69 • most likely score 0-2 (13%) • Away Win confidence 80% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "whyWin": "GD Estoril Praia vs FC Alverca: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     },
     {
-      "id": "en.1:2026-12-29:Tottenham Hotspur FC:Brighton & Hove Albion FC",
-      "slug": "tottenham-hotspur-vs-brighton-hove-albion-prediction",
-      "utcDate": "2026-12-29T15:00:00Z",
-      "date": "2026-12-29",
+      "id": "pt.1:2026-12-27:CS Marítimo:Sporting Clube de Braga",
+      "slug": "cs-maritimo-vs-sporting-clube-de-braga-prediction",
+      "utcDate": "2026-12-27T15:00:00Z",
+      "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "91h to kickoff",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "countdown": "39h to kickoff",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "code": "PPL",
+      "flag": "🇵🇹",
       "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 94,
-      "odds": "1.02",
-      "value": "+22%",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 48,
+      "odds": "1.97",
+      "value": "+0%",
       "probs": {
-        "home": 94,
-        "draw": 5,
-        "away": 1
+        "home": 28,
+        "draw": 24,
+        "away": 48
       },
       "xg": {
-        "home": "3.57",
-        "away": "0.30",
-        "total": "3.87"
+        "home": "1.10",
+        "away": "1.53",
+        "total": "2.63"
       },
       "doubleChance": {
-        "12": 95,
-        "1X": 97,
-        "X2": 6
+        "12": 76,
+        "1X": 52,
+        "X2": 72
       },
       "overUnder": {
-        "over2_5": 72,
-        "under2_5": 28,
-        "oddsOver": "1.32",
-        "oddsUnder": "3.39"
+        "over2_5": 49,
+        "under2_5": 51,
+        "oddsOver": "1.94",
+        "oddsUnder": "1.86"
       },
       "btts": {
-        "yes": 25,
-        "no": 75
+        "yes": 51,
+        "no": 49
       },
       "correctScore": {
-        "score": "3-0",
-        "prob": 17
+        "score": "0-1",
+        "prob": 12
       },
       "topScores": [
         {
-          "score": "3-0",
-          "prob": 17
+          "score": "0-1",
+          "prob": 12
         },
         {
-          "score": "4-0",
-          "prob": 15
+          "score": "1-1",
+          "prob": 11
         },
         {
-          "score": "2-0",
-          "prob": 14
+          "score": "1-2",
+          "prob": 9
         }
       ],
-      "asianHandicap": "Home -2.0",
+      "asianHandicap": "Away +0.50",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Tottenham Hotspur vs Brighton & Hove Albion: Dixon-Coles P(H)94% D5% A1% • xG 3.57-0.30 • most likely score 3-0 (17%) • Home Win confidence 94% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "whyWin": "CS Marítimo vs Sporting Clube de Braga: Dixon-Coles P(H)28% D24% A48% • xG 1.10-1.53 • most likely score 0-1 (12%) • Away Win confidence 48% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     }
@@ -2363,25 +2363,25 @@
   ],
   "news": [
     {
+      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "league": "Premier League",
+      "time": "1h ago",
+      "published": "2026-12-25T22:44:37.000Z",
+      "excerpt": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+      "image": "https://a.espncdn.com/photo/2026/1031/r1738998_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
       "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
       "league": "Premier League",
-      "time": "8h ago",
-      "published": "2026-12-25T11:27:06.000Z",
+      "time": "3h ago",
+      "published": "2026-12-25T20:20:52.000Z",
       "excerpt": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-      "league": "Premier League",
-      "time": "11h ago",
-      "published": "2026-12-25T08:26:15.000Z",
-      "excerpt": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-      "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_01_16x9.jpg",
       "category": "football"
     },
     {
