@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "lastUpdate": "2026-12-25T23:50:27.297Z",
-  "predictionGenerated": "2026-12-25T23:50:27.297Z",
-  "dataTimestamp": "2026-12-25T23:50:24.709Z",
+  "lastUpdate": "2026-12-26T05:33:14.362Z",
+  "predictionGenerated": "2026-12-26T05:33:14.362Z",
+  "dataTimestamp": "2026-12-26T05:33:11.781Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:23+tomorrow:19+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:48+tomorrow:12+upcoming:30+fixtures:60)",
   "matches": [
     {
       "id": "en.1:2026-12-26:Aston Villa FC:Leeds United FC",
@@ -13,7 +13,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Aston Villa",
       "away": "Leeds United",
       "league": "Premier League",
@@ -86,7 +86,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Everton",
       "away": "Sunderland A",
       "league": "Premier League",
@@ -159,7 +159,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
       "league": "Premier League",
@@ -232,7 +232,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
       "league": "Premier League",
@@ -305,7 +305,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Ipswich Town",
       "away": "Brentford",
       "league": "Premier League",
@@ -378,7 +378,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Hull City A",
       "away": "Liverpool",
       "league": "Premier League",
@@ -451,7 +451,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Newcastle United",
       "away": "Manchester City",
       "league": "Premier League",
@@ -524,7 +524,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "league": "Championship",
@@ -597,7 +597,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "league": "Championship",
@@ -670,7 +670,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Portsmouth",
       "away": "Watford",
       "league": "Championship",
@@ -743,7 +743,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Blackburn Rovers",
       "away": "Birmingham City",
       "league": "Championship",
@@ -816,7 +816,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "West Ham United",
       "away": "Norwich City",
       "league": "Championship",
@@ -889,7 +889,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Wolverhampton Wanderers",
       "away": "Swansea City A",
       "league": "Championship",
@@ -962,7 +962,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Queens Park Rangers",
       "away": "Bristol City",
       "league": "Championship",
@@ -1035,7 +1035,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Stoke City",
       "away": "Wrexham A",
       "league": "Championship",
@@ -1108,7 +1108,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Cardiff City",
       "away": "Millwall",
       "league": "Championship",
@@ -1181,7 +1181,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Lincoln City",
       "away": "West Bromwich Albion",
       "league": "Championship",
@@ -1254,7 +1254,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Preston North End",
       "away": "Derby County",
       "league": "Championship",
@@ -1327,7 +1327,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "15h to kickoff",
+      "countdown": "9h to kickoff",
       "home": "Charlton Athletic",
       "away": "Southampton",
       "league": "Championship",
@@ -1394,159 +1394,13 @@
       "locked": false
     },
     {
-      "id": "en.1:2026-12-27:Crystal Palace FC:Arsenal FC",
-      "slug": "crystal-palace-vs-arsenal-prediction",
-      "utcDate": "2026-12-27T15:00:00Z",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "39h to kickoff",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 89,
-      "odds": "1.07",
-      "value": "+19%",
-      "probs": {
-        "home": 4,
-        "draw": 8,
-        "away": 89
-      },
-      "xg": {
-        "home": "0.60",
-        "away": "3.47",
-        "total": "4.07"
-      },
-      "doubleChance": {
-        "12": 92,
-        "1X": 11,
-        "X2": 96
-      },
-      "overUnder": {
-        "over2_5": 76,
-        "under2_5": 24,
-        "oddsOver": "1.25",
-        "oddsUnder": "3.96"
-      },
-      "btts": {
-        "yes": 43,
-        "no": 57
-      },
-      "correctScore": {
-        "score": "0-3",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "0-3",
-          "prob": 13
-        },
-        {
-          "score": "0-4",
-          "prob": 11
-        },
-        {
-          "score": "0-2",
-          "prob": 11
-        }
-      ],
-      "asianHandicap": "Away +2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Crystal Palace vs Arsenal: Dixon-Coles P(H)4% D8% A89% • xG 0.60-3.47 • most likely score 0-3 (13%) • Away Win confidence 89% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2026-12-27:Manchester United FC:Nottingham Forest FC",
-      "slug": "manchester-united-vs-nottingham-forest-prediction",
-      "utcDate": "2026-12-27T15:00:00Z",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "39h to kickoff",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 67,
-      "odds": "1.41",
-      "value": "+9%",
-      "probs": {
-        "home": 67,
-        "draw": 18,
-        "away": 14
-      },
-      "xg": {
-        "home": "2.08",
-        "away": "0.81",
-        "total": "2.89"
-      },
-      "doubleChance": {
-        "12": 82,
-        "1X": 86,
-        "X2": 33
-      },
-      "overUnder": {
-        "over2_5": 55,
-        "under2_5": 45,
-        "oddsOver": "1.73",
-        "oddsUnder": "2.11"
-      },
-      "btts": {
-        "yes": 48,
-        "no": 52
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 12
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 12
-        },
-        {
-          "score": "2-0",
-          "prob": 12
-        },
-        {
-          "score": "2-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.3",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Manchester United vs Nottingham Forest: Dixon-Coles P(H)67% D18% A14% • xG 2.08-0.81 • most likely score 1-0 (12%) • Home Win confidence 67% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
       "id": "en.1:2026-12-27:Coventry City FC:Chelsea FC",
       "slug": "coventry-city-vs-chelsea-prediction",
       "utcDate": "2026-12-27T15:00:00Z",
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "39h to kickoff",
+      "countdown": "33h to kickoff",
       "home": "Coventry City",
       "away": "Chelsea",
       "league": "Premier League",
@@ -1613,48 +1467,267 @@
       "locked": false
     },
     {
-      "id": "pt.1:2026-12-27:GD Estoril Praia:FC Alverca",
-      "slug": "gd-estoril-praia-vs-fc-alverca-prediction",
+      "id": "en.1:2026-12-27:Manchester United FC:Nottingham Forest FC",
+      "slug": "manchester-united-vs-nottingham-forest-prediction",
       "utcDate": "2026-12-27T15:00:00Z",
       "date": "2026-12-27",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "39h to kickoff",
-      "home": "GD Estoril Praia",
-      "away": "FC Alverca",
+      "countdown": "33h to kickoff",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 67,
+      "odds": "1.41",
+      "value": "+9%",
+      "probs": {
+        "home": 67,
+        "draw": 18,
+        "away": 14
+      },
+      "xg": {
+        "home": "2.08",
+        "away": "0.81",
+        "total": "2.89"
+      },
+      "doubleChance": {
+        "12": 82,
+        "1X": 86,
+        "X2": 33
+      },
+      "overUnder": {
+        "over2_5": 55,
+        "under2_5": 45,
+        "oddsOver": "1.73",
+        "oddsUnder": "2.11"
+      },
+      "btts": {
+        "yes": 48,
+        "no": 52
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 12
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 12
+        },
+        {
+          "score": "2-0",
+          "prob": 12
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.3",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Manchester United vs Nottingham Forest: Dixon-Coles P(H)67% D18% A14% • xG 2.08-0.81 • most likely score 1-0 (12%) • Home Win confidence 67% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2026-12-27:Crystal Palace FC:Arsenal FC",
+      "slug": "crystal-palace-vs-arsenal-prediction",
+      "utcDate": "2026-12-27T15:00:00Z",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "33h to kickoff",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 89,
+      "odds": "1.07",
+      "value": "+19%",
+      "probs": {
+        "home": 4,
+        "draw": 8,
+        "away": 89
+      },
+      "xg": {
+        "home": "0.60",
+        "away": "3.47",
+        "total": "4.07"
+      },
+      "doubleChance": {
+        "12": 92,
+        "1X": 11,
+        "X2": 96
+      },
+      "overUnder": {
+        "over2_5": 76,
+        "under2_5": 24,
+        "oddsOver": "1.25",
+        "oddsUnder": "3.96"
+      },
+      "btts": {
+        "yes": 43,
+        "no": 57
+      },
+      "correctScore": {
+        "score": "0-3",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "0-3",
+          "prob": 13
+        },
+        {
+          "score": "0-4",
+          "prob": 11
+        },
+        {
+          "score": "0-2",
+          "prob": 11
+        }
+      ],
+      "asianHandicap": "Away +2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Crystal Palace vs Arsenal: Dixon-Coles P(H)4% D8% A89% • xG 0.60-3.47 • most likely score 0-3 (13%) • Away Win confidence 89% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "pt.1:2026-12-27:Vitória Guimarães:Rio Ave FC",
+      "slug": "vitoria-guimaraes-vs-rio-ave-prediction",
+      "utcDate": "2026-12-27T15:00:00Z",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "33h to kickoff",
+      "home": "Vitória Guimarães",
+      "away": "Rio Ave",
       "league": "Primeira Liga",
       "code": "PPL",
       "flag": "🇵🇹",
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.56",
-      "value": "+5%",
+      "conf": 68,
+      "odds": "1.40",
+      "value": "+9%",
       "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 19
+        "home": 68,
+        "draw": 18,
+        "away": 14
       },
       "xg": {
-        "home": "1.87",
-        "away": "0.90",
-        "total": "2.77"
+        "home": "2.09",
+        "away": "0.80",
+        "total": "2.89"
       },
       "doubleChance": {
-        "12": 79,
-        "1X": 81,
-        "X2": 39
+        "12": 82,
+        "1X": 86,
+        "X2": 32
       },
       "overUnder": {
-        "over2_5": 52,
-        "under2_5": 48,
-        "oddsOver": "1.83",
-        "oddsUnder": "1.98"
+        "over2_5": 55,
+        "under2_5": 45,
+        "oddsOver": "1.73",
+        "oddsUnder": "2.11"
       },
       "btts": {
-        "yes": 49,
-        "no": 51
+        "yes": 48,
+        "no": 52
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 12
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 12
+        },
+        {
+          "score": "2-0",
+          "prob": 12
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.3",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Vitória Guimarães vs Rio Ave: Dixon-Coles P(H)68% D18% A14% • xG 2.09-0.80 • most likely score 1-0 (12%) • Home Win confidence 68% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "pt.1:2026-12-27:Casa Pia AC:FC Famalicão",
+      "slug": "casa-pia-ac-vs-fc-famalicao-prediction",
+      "utcDate": "2026-12-27T15:00:00Z",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "33h to kickoff",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "code": "PPL",
+      "flag": "🇵🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 56,
+      "odds": "1.69",
+      "value": "+3%",
+      "probs": {
+        "home": 56,
+        "draw": 22,
+        "away": 22
+      },
+      "xg": {
+        "home": "1.74",
+        "away": "0.97",
+        "total": "2.71"
+      },
+      "doubleChance": {
+        "12": 78,
+        "1X": 78,
+        "X2": 44
+      },
+      "overUnder": {
+        "over2_5": 51,
+        "under2_5": 49,
+        "oddsOver": "1.86",
+        "oddsUnder": "1.94"
+      },
+      "btts": {
+        "yes": 50,
+        "no": 50
       },
       "correctScore": {
         "score": "1-0",
@@ -1666,95 +1739,22 @@
           "prob": 13
         },
         {
-          "score": "2-0",
-          "prob": 11
+          "score": "1-1",
+          "prob": 10
         },
         {
-          "score": "2-1",
+          "score": "2-0",
           "prob": 10
         }
       ],
-      "asianHandicap": "Home -1.0",
+      "asianHandicap": "Home -0.75",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "GD Estoril Praia vs FC Alverca: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "whyWin": "Casa Pia AC vs FC Famalicão: Dixon-Coles P(H)56% D22% A22% • xG 1.74-0.97 • most likely score 1-0 (13%) • Home Win confidence 56% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "pt.1:2026-12-27:CS Marítimo:Sporting Clube de Braga",
-      "slug": "cs-maritimo-vs-sporting-clube-de-braga-prediction",
-      "utcDate": "2026-12-27T15:00:00Z",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "39h to kickoff",
-      "home": "CS Marítimo",
-      "away": "Sporting Clube de Braga",
-      "league": "Primeira Liga",
-      "code": "PPL",
-      "flag": "🇵🇹",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 48,
-      "odds": "1.97",
-      "value": "+0%",
-      "probs": {
-        "home": 28,
-        "draw": 24,
-        "away": 48
-      },
-      "xg": {
-        "home": "1.10",
-        "away": "1.53",
-        "total": "2.63"
-      },
-      "doubleChance": {
-        "12": 76,
-        "1X": 52,
-        "X2": 72
-      },
-      "overUnder": {
-        "over2_5": 49,
-        "under2_5": 51,
-        "oddsOver": "1.94",
-        "oddsUnder": "1.86"
-      },
-      "btts": {
-        "yes": 51,
-        "no": 49
-      },
-      "correctScore": {
-        "score": "0-1",
-        "prob": 12
-      },
-      "topScores": [
-        {
-          "score": "0-1",
-          "prob": 12
-        },
-        {
-          "score": "1-1",
-          "prob": 11
-        },
-        {
-          "score": "1-2",
-          "prob": 9
-        }
-      ],
-      "asianHandicap": "Away +0.50",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "CS Marítimo vs Sporting Clube de Braga: Dixon-Coles P(H)28% D24% A48% • xG 1.10-1.53 • most likely score 0-1 (12%) • Away Win confidence 48% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     }
@@ -2365,7 +2365,7 @@
     {
       "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
       "league": "Premier League",
-      "time": "1h ago",
+      "time": "6h ago",
       "published": "2026-12-25T22:44:37.000Z",
       "excerpt": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
       "source": "ESPN",
@@ -2376,7 +2376,7 @@
     {
       "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
       "league": "Premier League",
-      "time": "3h ago",
+      "time": "9h ago",
       "published": "2026-12-25T20:20:52.000Z",
       "excerpt": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
       "source": "ESPN",
