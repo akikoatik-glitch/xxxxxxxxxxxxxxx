@@ -1,10 +1,21 @@
 {
-  "lastUpdate": "2026-12-27T23:39:21.851Z",
+  "lastUpdate": "2026-12-28T05:53:10.428Z",
   "news": [
+    {
+      "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+      "league": "Premier League",
+      "time": "5h ago",
+      "published": "2026-12-28T00:19:32.000Z",
+      "excerpt": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be g",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764777_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "Man United move out of relegation zone with win over Forest",
       "league": "Premier League",
-      "time": "0h ago",
+      "time": "6h ago",
       "published": "2026-12-27T23:27:09.000Z",
       "excerpt": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
       "source": "ESPN",
@@ -13,20 +24,9 @@
       "category": "football"
     },
     {
-      "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-27T23:21:05.000Z",
-      "excerpt": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be g",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764777_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
       "league": "Bundesliga",
-      "time": "7h ago",
+      "time": "13h ago",
       "published": "2026-12-27T15:56:01.000Z",
       "excerpt": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
       "source": "ESPN",
@@ -37,7 +37,7 @@
     {
       "title": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
       "league": "La Liga",
-      "time": "23h ago",
+      "time": "26/12/2026",
       "published": "2026-12-26T23:59:37.000Z",
       "excerpt": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
       "source": "ESPN",
