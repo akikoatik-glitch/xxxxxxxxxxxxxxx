@@ -1,59 +1,70 @@
 {
-  "lastUpdate": "2026-12-28T05:53:10.428Z",
+  "lastUpdate": "2026-12-28T16:11:24.188Z",
   "news": [
     {
-      "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "league": "Premier League",
-      "time": "5h ago",
-      "published": "2026-12-28T00:19:32.000Z",
-      "excerpt": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be g",
+      "title": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
+      "league": "La Liga",
+      "time": "0h ago",
+      "published": "2026-12-28T15:59:30.000Z",
+      "excerpt": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, B",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764777_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764953_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Man United move out of relegation zone with win over Forest",
+      "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
       "league": "Premier League",
-      "time": "6h ago",
-      "published": "2026-12-27T23:27:09.000Z",
-      "excerpt": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+      "time": "1h ago",
+      "published": "2026-12-28T14:18:29.000Z",
+      "excerpt": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
       "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764915_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-12-28T12:56:58.000Z",
+      "excerpt": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764914_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+      "league": "La Liga",
+      "time": "6h ago",
+      "published": "2026-12-28T09:43:22.000Z",
+      "excerpt": "Real Madrid believe rivals Barcelona are a better fit for Manchester City striker Erling Haaland. Transfer Talk has the latest.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Which summer free agents should top clubs look to sign in January?",
+      "league": "Serie A",
+      "time": "6h ago",
+      "published": "2026-12-28T09:42:31.000Z",
+      "excerpt": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which tea",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764786_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
       "league": "Bundesliga",
-      "time": "13h ago",
+      "time": "27/12/2026",
       "published": "2026-12-27T15:56:01.000Z",
       "excerpt": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
-      "league": "La Liga",
-      "time": "26/12/2026",
-      "published": "2026-12-26T23:59:37.000Z",
-      "excerpt": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
-      "league": "La Liga",
-      "time": "26/12/2026",
-      "published": "2026-12-26T20:28:52.000Z",
-      "excerpt": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "image": "https://a.espncdn.com/photo/2026/1106/r1741947_1296x729_16-9.jpg",
       "category": "football"
     },
     {
@@ -65,17 +76,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "league": "Serie A",
-      "time": "24/12/2026",
-      "published": "2026-12-24T08:57:04.000Z",
-      "excerpt": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over t",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
       "category": "football"
     },
     {
