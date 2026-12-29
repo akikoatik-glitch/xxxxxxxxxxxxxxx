@@ -1,54 +1,54 @@
 {
-  "lastUpdate": "2026-12-28T16:11:24.188Z",
+  "lastUpdate": "2026-12-29T01:42:52.226Z",
   "news": [
+    {
+      "title": "Olley: Don't rule out Rashford leaving Man United in January",
+      "league": "Premier League",
+      "time": "2h ago",
+      "published": "2026-12-28T23:08:12.000Z",
+      "excerpt": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
+      "league": "Premier League",
+      "time": "2h ago",
+      "published": "2026-12-28T22:50:40.000Z",
+      "excerpt": "James Olley assesses Arsenal's hopes in the January transfer window.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Ronaldo: 1,000 goals will be better than winning Ballon d'Or",
+      "league": "Champions League",
+      "time": "4h ago",
+      "published": "2026-12-28T21:19:40.000Z",
+      "excerpt": "Cristiano Ronaldo looks ahead to scoring the 1,000th competitive goal of his career.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50903442/1000-goals-better-winning-ballon-dor",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Interview_Ronaldo_1000_goals_will_be_better_than_winning_Ballon_dOr_20261228_GLOBAL/dm_261228_COM_SOC_Interview_Ronaldo_1000_goals_will_be_better_than_winning_Ballon_dOr_20261228_GLOBAL.jpg",
+      "category": "football"
+    },
     {
       "title": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
       "league": "La Liga",
-      "time": "0h ago",
-      "published": "2026-12-28T15:59:30.000Z",
+      "time": "9h ago",
+      "published": "2026-12-28T16:16:50.000Z",
       "excerpt": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, B",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764953_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
-      "league": "Premier League",
-      "time": "1h ago",
-      "published": "2026-12-28T14:18:29.000Z",
-      "excerpt": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764915_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
-      "league": "Premier League",
-      "time": "3h ago",
-      "published": "2026-12-28T12:56:58.000Z",
-      "excerpt": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764914_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-      "league": "La Liga",
-      "time": "6h ago",
-      "published": "2026-12-28T09:43:22.000Z",
-      "excerpt": "Real Madrid believe rivals Barcelona are a better fit for Manchester City striker Erling Haaland. Transfer Talk has the latest.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764968_2_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Which summer free agents should top clubs look to sign in January?",
       "league": "Serie A",
-      "time": "6h ago",
+      "time": "16h ago",
       "published": "2026-12-28T09:42:31.000Z",
       "excerpt": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which tea",
       "source": "ESPN",
@@ -76,28 +76,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "league": "Champions League",
-      "time": "23/12/2026",
-      "published": "2026-12-23T11:30:22.000Z",
-      "excerpt": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763565_1206x678_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Could Endrick leave Real Madrid in January?",
-      "league": "Champions League",
-      "time": "22/12/2026",
-      "published": "2026-12-22T00:18:19.000Z",
-      "excerpt": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22.jpg",
       "category": "football"
     }
   ]
