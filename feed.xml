@@ -5,7 +5,7 @@
   <link>https://xwhiz.com</link>
   <description>Daily statistical football predictions powered by Dixon-Coles + Elo. 1X2, Over/Under 2.5, BTTS and correct score on real fixtures.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 02:23:24 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 12:06:03 GMT</lastBuildDate>
   <atom:link href="https://xwhiz.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Leeds United vs Everton — Home Win @ 1.27</title>
@@ -166,6 +166,14 @@
     <pubDate>Sat, 02 Jan 2027 15:00:00 GMT</pubDate>
     <description>Premier League — 67% confidence. Away Win at 1.42. Match kickoff: Sat, 02 Jan 2027 15:00:00 GMT.</description>
     <category>Premier League</category>
+  </item>
+  <item>
+    <title>Lille OSC vs RC Strasbourg Alsace — Home Win @ 1.19</title>
+    <link>https://xwhiz.com/predictions/lille-osc-vs-rc-strasbourg-alsace-prediction.html</link>
+    <guid isPermaLink="true">https://xwhiz.com/predictions/lille-osc-vs-rc-strasbourg-alsace-prediction.html</guid>
+    <pubDate>Sat, 02 Jan 2027 15:00:00 GMT</pubDate>
+    <description>Ligue 1 — 80% confidence. Home Win at 1.19. Match kickoff: Sat, 02 Jan 2027 15:00:00 GMT.</description>
+    <category>Ligue 1</category>
   </item>
 </channel>
 </rss>
