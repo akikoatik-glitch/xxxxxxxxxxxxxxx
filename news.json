@@ -1,34 +1,45 @@
 {
-  "lastUpdate": "2026-12-31T12:06:03.089Z",
+  "lastUpdate": "2026-12-31T20:51:01.508Z",
   "news": [
     {
-      "title": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-31T12:02:59.000Z",
-      "excerpt": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
-      "image": "https://a.espncdn.com/photo/2026/0818/r1703351_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
-      "league": "Premier League",
-      "time": "0h ago",
-      "published": "2026-12-31T11:38:30.000Z",
-      "excerpt": "Xabi Alonso has promised more opportunities for Chelsea's teenage forward Chizaram Ezenwata after an encouraging first start in Wednesday's ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765993_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-      "league": "Serie A",
+      "title": "Madrid say Endrick set for surgery after breaking foot in training",
+      "league": "La Liga",
       "time": "2h ago",
-      "published": "2026-12-31T10:00:04.000Z",
-      "excerpt": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the",
+      "published": "2026-12-31T18:10:59.000Z",
+      "excerpt": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session ",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2026-12-31T17:32:44.000Z",
+      "excerpt": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January tra",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Daniel Farke signs new contract at high-flying Leeds United",
+      "league": "Premier League",
+      "time": "6h ago",
+      "published": "2026-12-31T14:11:10.000Z",
+      "excerpt": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "image": "https://a.espncdn.com/photo/2026/0207/r1611552_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+      "league": "Serie A",
+      "time": "8h ago",
+      "published": "2026-12-31T12:50:49.000Z",
+      "excerpt": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
@@ -37,7 +48,7 @@
     {
       "title": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
       "league": "Ligue 1",
-      "time": "13h ago",
+      "time": "21h ago",
       "published": "2026-12-30T23:03:23.000Z",
       "excerpt": "Could Paris Saint-Germain's Warren Zaïre-Emery be headed to the Premier League? Transfer Talk has the latest.",
       "source": "ESPN",
@@ -47,7 +58,7 @@
     },
     {
       "title": "January transfer window preview: What do Europe's big clubs need?",
-      "league": "La Liga",
+      "league": "Serie A",
       "time": "30/12/2026",
       "published": "2026-12-30T10:57:55.000Z",
       "excerpt": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
