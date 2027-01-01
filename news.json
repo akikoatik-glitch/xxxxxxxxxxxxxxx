@@ -1,43 +1,54 @@
 {
-  "lastUpdate": "2027-01-01T02:35:16.376Z",
+  "lastUpdate": "2027-01-01T12:29:46.225Z",
   "news": [
     {
-      "title": "Madrid say Endrick set for surgery after breaking foot in training",
-      "league": "La Liga",
+      "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+      "league": "Premier League",
       "time": "2h ago",
-      "published": "2027-01-01T00:31:37.000Z",
-      "excerpt": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session ",
+      "published": "2027-01-01T10:24:28.000Z",
+      "excerpt": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is t",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765993_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+      "title": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
+      "league": "La Liga",
+      "time": "3h ago",
+      "published": "2027-01-01T08:47:39.000Z",
+      "excerpt": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from ",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50569291/jj-gabriel-real-madrid-transfers",
+      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
       "league": "Premier League",
       "time": "3h ago",
-      "published": "2026-12-31T23:32:17.000Z",
-      "excerpt": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
+      "published": "2027-01-01T08:40:38.000Z",
+      "excerpt": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1766108_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766164_1296x729_16-9.jpg",
       "category": "football"
     },
     {
-      "title": "Everton hope to have new owners in place before 2027/28 season - reports",
-      "league": "Premier League",
-      "time": "4h ago",
-      "published": "2026-12-31T22:07:15.000Z",
-      "excerpt": "Everton hope to have new owners before next season as current incumbent The Friedkin Group has been encouraged by the quality and interest o",
+      "title": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
+      "league": "La Liga",
+      "time": "3h ago",
+      "published": "2027-01-01T08:39:00.000Z",
+      "excerpt": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 ",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50931535/everton-premier-league-ownership-takeover",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1766084_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763168_1296x729_16-9.jpg",
       "category": "football"
     },
     {
       "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
       "league": "Serie A",
-      "time": "13h ago",
+      "time": "23h ago",
       "published": "2026-12-31T12:50:49.000Z",
       "excerpt": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the",
       "source": "ESPN",
@@ -68,17 +79,6 @@
       "category": "football"
     },
     {
-      "title": "Disney+ to show every LaLiga match in UK and Ireland",
-      "league": "La Liga",
-      "time": "30/12/2026",
-      "published": "2026-12-30T10:42:12.000Z",
-      "excerpt": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "Could Arsenal return to sign Vinícius Júnior in January?",
       "league": "Champions League",
       "time": "28/12/2026",
@@ -87,17 +87,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Ronaldo: 1,000 goals will be better than winning Ballon d'Or",
-      "league": "Champions League",
-      "time": "28/12/2026",
-      "published": "2026-12-28T21:19:40.000Z",
-      "excerpt": "Cristiano Ronaldo looks ahead to scoring the 1,000th competitive goal of his career.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50903442/1000-goals-better-winning-ballon-dor",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Interview_Ronaldo_1000_goals_will_be_better_than_winning_Ballon_dOr_20261228_GLOBAL/dm_261228_COM_SOC_Interview_Ronaldo_1000_goals_will_be_better_than_winning_Ballon_dOr_20261228_GLOBAL.jpg",
       "category": "football"
     },
     {
