@@ -1,59 +1,70 @@
 {
-  "lastUpdate": "2027-01-02T11:15:52.407Z",
+  "lastUpdate": "2027-01-02T18:09:13.606Z",
   "news": [
     {
-      "title": "Disney+ to show every LaLiga match in UK and Ireland",
+      "title": "Nicol can't believe Liverpool haven't offered Alexis Mac Allister a new deal",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2027-01-02T17:42:27.000Z",
+      "excerpt": "Steve Nicol shares his disbelief at Liverpool's decision to not offer Alexis Mac Allister a new contract, after the midfielder's match-winni",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50946090/nicol-believe-liverpool-offered-alexis-mac-allister-new-deal",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0102/dm_270102_Nicol_cant_believe_Liverpool_havent_offered_Alexis_Mac_Allister_a_new_deal/dm_270102_Nicol_cant_believe_Liverpool_havent_offered_Alexis_Mac_Allister_a_new_deal.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Lazio's unbeaten run ends as Serie A leaders fall to shock 5-2 loss at Fiorentina",
+      "league": "Serie A",
+      "time": "0h ago",
+      "published": "2027-01-02T17:35:50.000Z",
+      "excerpt": "Serie A leader Lazio fell to their first defeat of the season in a 5-2 loss at Fiorentina on Saturday, bringing an end to the last remaining",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50945960/lazio-fiorentina-serie-a",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766523_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Nicol: Saka's return huge to aid Arsenal's 'struggling' attack",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2027-01-02T17:31:32.000Z",
+      "excerpt": "Steve Nicol discusses the importance of Bukayo Saka for Arsenal, after the forward returned to the pitch in their 2-0 win over Ipswich Town.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50946029/saka-return-huge-aid-arsenal-struggling-attack",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0102/dm_270102_Nicol_Sakas_return_huge_to_aid_Arsenals_struggling_attack/dm_270102_Nicol_Sakas_return_huge_to_aid_Arsenals_struggling_attack.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Levante vs. Valencia - Game Highlights",
+      "league": "La Liga",
+      "time": "0h ago",
+      "published": "2027-01-02T17:19:32.000Z",
+      "excerpt": "Watch the Game Highlights from Levante vs. Valencia, 01/02/2027",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50945953/levante-vs-valencia-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0102/680d84c5-868f-4bd9-b141-03ef584e51c8/680d84c5-868f-4bd9-b141-03ef584e51c8.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
+      "league": "Serie A",
+      "time": "1h ago",
+      "published": "2027-01-02T16:26:28.000Z",
+      "excerpt": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766416_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Simeone hits winner after Álvarez strike as Atlético Madrid see off Rayo Vallecano",
       "league": "La Liga",
       "time": "2h ago",
-      "published": "2027-01-02T08:49:49.000Z",
-      "excerpt": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+",
+      "published": "2027-01-02T15:52:26.000Z",
+      "excerpt": "Giuliano Simeone hit the winning goal as Atlético Madrid put away Rayo Vallecano 2-1 to start the year with three points.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
-      "league": "Premier League",
-      "time": "11h ago",
-      "published": "2027-01-01T23:31:33.000Z",
-      "excerpt": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
-      "league": "Premier League",
-      "time": "11h ago",
-      "published": "2027-01-01T23:28:02.000Z",
-      "excerpt": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
-      "league": "Serie A",
-      "time": "18h ago",
-      "published": "2027-01-01T16:19:58.000Z",
-      "excerpt": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
-      "league": "La Liga",
-      "time": "01/01/2027",
-      "published": "2027-01-01T08:47:39.000Z",
-      "excerpt": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from ",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50569291/jj-gabriel-real-madrid-transfers",
-      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401882750",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766474_1296x729_16-9.jpg",
       "category": "football"
     },
     {
@@ -65,17 +76,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
       "image": "https://a.espncdn.com/photo/2026/1222/r1763168_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
-      "league": "Serie A",
-      "time": "31/12/2026",
-      "published": "2026-12-31T12:50:49.000Z",
-      "excerpt": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
       "category": "football"
     },
     {

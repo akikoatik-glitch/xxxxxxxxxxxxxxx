@@ -1,1106 +1,11 @@
 {
-  "date": "2027-01-02",
-  "lastUpdate": "2027-01-02T11:15:52.447Z",
-  "predictionGenerated": "2027-01-02T11:15:52.447Z",
-  "dataTimestamp": "2027-01-02T11:15:49.870Z",
+  "date": "2027-01-03",
+  "lastUpdate": "2027-01-02T18:09:13.652Z",
+  "predictionGenerated": "2027-01-02T18:09:13.652Z",
+  "dataTimestamp": "2027-01-02T18:09:10.551Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:46+tomorrow:23+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:47+tomorrow:23+upcoming:30+fixtures:60)",
   "matches": [
-    {
-      "id": "en.1:2027-01-02:Brighton & Hove Albion FC:Manchester United FC",
-      "slug": "brighton-hove-albion-vs-manchester-united-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 67,
-      "odds": "1.42",
-      "value": "+8%",
-      "probs": {
-        "home": 16,
-        "draw": 17,
-        "away": 67
-      },
-      "xg": {
-        "home": "0.99",
-        "away": "2.28",
-        "total": "3.27"
-      },
-      "doubleChance": {
-        "12": 83,
-        "1X": 33,
-        "X2": 84
-      },
-      "overUnder": {
-        "over2_5": 63,
-        "under2_5": 37,
-        "oddsOver": "1.51",
-        "oddsUnder": "2.57"
-      },
-      "btts": {
-        "yes": 56,
-        "no": 44
-      },
-      "correctScore": {
-        "score": "0-2",
-        "prob": 10
-      },
-      "topScores": [
-        {
-          "score": "0-2",
-          "prob": 10
-        },
-        {
-          "score": "1-2",
-          "prob": 10
-        },
-        {
-          "score": "0-1",
-          "prob": 9
-        }
-      ],
-      "asianHandicap": "Away +1.3",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Brighton & Hove Albion vs Manchester United: Dixon-Coles P(H)16% D17% A67% • xG 0.99-2.28 • most likely score 0-2 (10%) • Away Win confidence 67% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2027-01-02:Brentford FC:Crystal Palace FC",
-      "slug": "brentford-vs-crystal-palace-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 91,
-      "odds": "1.04",
-      "value": "+21%",
-      "probs": {
-        "home": 91,
-        "draw": 6,
-        "away": 3
-      },
-      "xg": {
-        "home": "3.78",
-        "away": "0.57",
-        "total": "4.35"
-      },
-      "doubleChance": {
-        "12": 94,
-        "1X": 97,
-        "X2": 9
-      },
-      "overUnder": {
-        "over2_5": 79,
-        "under2_5": 21,
-        "oddsOver": "1.20",
-        "oddsUnder": "4.52"
-      },
-      "btts": {
-        "yes": 42,
-        "no": 58
-      },
-      "correctScore": {
-        "score": "3-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "3-0",
-          "prob": 13
-        },
-        {
-          "score": "4-0",
-          "prob": 12
-        },
-        {
-          "score": "2-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Brentford vs Crystal Palace: Dixon-Coles P(H)91% D6% A3% • xG 3.78-0.57 • most likely score 3-0 (13%) • Home Win confidence 91% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2027-01-02:Arsenal FC:Ipswich Town FC",
-      "slug": "arsenal-vs-ipswich-town-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 96,
-      "odds": "1.01",
-      "value": "+23%",
-      "probs": {
-        "home": 96,
-        "draw": 3,
-        "away": 1
-      },
-      "xg": {
-        "home": "4.20",
-        "away": "0.30",
-        "total": "4.50"
-      },
-      "doubleChance": {
-        "12": 97,
-        "1X": 97,
-        "X2": 4
-      },
-      "overUnder": {
-        "over2_5": 80,
-        "under2_5": 20,
-        "oddsOver": "1.19",
-        "oddsUnder": "4.75"
-      },
-      "btts": {
-        "yes": 25,
-        "no": 75
-      },
-      "correctScore": {
-        "score": "4-0",
-        "prob": 17
-      },
-      "topScores": [
-        {
-          "score": "4-0",
-          "prob": 17
-        },
-        {
-          "score": "3-0",
-          "prob": 16
-        },
-        {
-          "score": "5-0",
-          "prob": 14
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Arsenal vs Ipswich Town: Dixon-Coles P(H)96% D3% A1% • xG 4.20-0.30 • most likely score 4-0 (17%) • Home Win confidence 96% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2027-01-02:Sunderland AFC:Hull City AFC",
-      "slug": "sunderland-a-vs-hull-city-a-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Sunderland A",
-      "away": "Hull City A",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.56",
-      "value": "+5%",
-      "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 19
-      },
-      "xg": {
-        "home": "1.87",
-        "away": "0.90",
-        "total": "2.77"
-      },
-      "doubleChance": {
-        "12": 79,
-        "1X": 81,
-        "X2": 39
-      },
-      "overUnder": {
-        "over2_5": 52,
-        "under2_5": 48,
-        "oddsOver": "1.83",
-        "oddsUnder": "1.98"
-      },
-      "btts": {
-        "yes": 49,
-        "no": 51
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Sunderland A vs Hull City A: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2027-01-02:Liverpool FC:Coventry City FC",
-      "slug": "liverpool-vs-coventry-city-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 96,
-      "odds": "1.01",
-      "value": "+23%",
-      "probs": {
-        "home": 96,
-        "draw": 3,
-        "away": 1
-      },
-      "xg": {
-        "home": "4.20",
-        "away": "0.30",
-        "total": "4.50"
-      },
-      "doubleChance": {
-        "12": 97,
-        "1X": 97,
-        "X2": 4
-      },
-      "overUnder": {
-        "over2_5": 80,
-        "under2_5": 20,
-        "oddsOver": "1.19",
-        "oddsUnder": "4.75"
-      },
-      "btts": {
-        "yes": 25,
-        "no": 75
-      },
-      "correctScore": {
-        "score": "4-0",
-        "prob": 17
-      },
-      "topScores": [
-        {
-          "score": "4-0",
-          "prob": 17
-        },
-        {
-          "score": "3-0",
-          "prob": 16
-        },
-        {
-          "score": "5-0",
-          "prob": 14
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Liverpool vs Coventry City: Dixon-Coles P(H)96% D3% A1% • xG 4.20-0.30 • most likely score 4-0 (17%) • Home Win confidence 96% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2027-01-02:Nottingham Forest FC:Fulham FC",
-      "slug": "nottingham-forest-vs-fulham-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 66,
-      "odds": "1.44",
-      "value": "+8%",
-      "probs": {
-        "home": 66,
-        "draw": 22,
-        "away": 12
-      },
-      "xg": {
-        "home": "1.66",
-        "away": "0.53",
-        "total": "2.19"
-      },
-      "doubleChance": {
-        "12": 78,
-        "1X": 88,
-        "X2": 34
-      },
-      "overUnder": {
-        "over2_5": 37,
-        "under2_5": 63,
-        "oddsOver": "2.57",
-        "oddsUnder": "1.51"
-      },
-      "btts": {
-        "yes": 33,
-        "no": 67
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 19
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 19
-        },
-        {
-          "score": "2-0",
-          "prob": 15
-        },
-        {
-          "score": "0-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Nottingham Forest vs Fulham: Dixon-Coles P(H)66% D22% A12% • xG 1.66-0.53 • most likely score 1-0 (19%) • Home Win confidence 66% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "en.1:2027-01-02:AFC Bournemouth:Aston Villa FC",
-      "slug": "afc-bournemouth-vs-aston-villa-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "Premier League",
-      "code": "PL",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 41,
-      "odds": "2.29",
-      "value": "+0%",
-      "probs": {
-        "home": 41,
-        "draw": 22,
-        "away": 36
-      },
-      "xg": {
-        "home": "1.61",
-        "away": "1.49",
-        "total": "3.10"
-      },
-      "doubleChance": {
-        "12": 78,
-        "1X": 64,
-        "X2": 59
-      },
-      "overUnder": {
-        "over2_5": 60,
-        "under2_5": 40,
-        "oddsOver": "1.58",
-        "oddsUnder": "2.38"
-      },
-      "btts": {
-        "yes": 61,
-        "no": 39
-      },
-      "correctScore": {
-        "score": "1-1",
-        "prob": 10
-      },
-      "topScores": [
-        {
-          "score": "1-1",
-          "prob": 10
-        },
-        {
-          "score": "2-1",
-          "prob": 9
-        },
-        {
-          "score": "1-0",
-          "prob": 8
-        }
-      ],
-      "asianHandicap": "Level (0)",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "AFC Bournemouth vs Aston Villa: Dixon-Coles P(H)41% D22% A36% • xG 1.61-1.49 • most likely score 1-1 (10%) • Home Win confidence 41% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:Le Mans FC:Olympique Lyonnais",
-      "slug": "le-mans-vs-olympique-lyonnais-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Le Mans",
-      "away": "Olympique Lyonnais",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 71,
-      "odds": "1.34",
-      "value": "+11%",
-      "probs": {
-        "home": 12,
-        "draw": 17,
-        "away": 71
-      },
-      "xg": {
-        "home": "0.75",
-        "away": "2.20",
-        "total": "2.95"
-      },
-      "doubleChance": {
-        "12": 83,
-        "1X": 29,
-        "X2": 88
-      },
-      "overUnder": {
-        "over2_5": 56,
-        "under2_5": 44,
-        "oddsOver": "1.70",
-        "oddsUnder": "2.16"
-      },
-      "btts": {
-        "yes": 46,
-        "no": 54
-      },
-      "correctScore": {
-        "score": "0-2",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "0-2",
-          "prob": 13
-        },
-        {
-          "score": "0-1",
-          "prob": 12
-        },
-        {
-          "score": "1-2",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Away +1.5",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Le Mans vs Olympique Lyonnais: Dixon-Coles P(H)12% D17% A71% • xG 0.75-2.20 • most likely score 0-2 (13%) • Away Win confidence 71% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:Stade Brestois 29:Olympique de Marseille",
-      "slug": "stade-brestois-29-vs-olympique-de-marseille-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Stade Brestois 29",
-      "away": "Olympique de Marseille",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.57",
-      "value": "+5%",
-      "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 18
-      },
-      "xg": {
-        "home": "1.82",
-        "away": "0.86",
-        "total": "2.68"
-      },
-      "doubleChance": {
-        "12": 79,
-        "1X": 82,
-        "X2": 39
-      },
-      "overUnder": {
-        "over2_5": 50,
-        "under2_5": 50,
-        "oddsOver": "1.90",
-        "oddsUnder": "1.90"
-      },
-      "btts": {
-        "yes": 48,
-        "no": 52
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "1-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Stade Brestois 29 vs Olympique de Marseille: Dixon-Coles P(H)61% D21% A18% • xG 1.82-0.86 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:ES Troyes AC:Stade Rennais FC 1901",
-      "slug": "es-troyes-ac-vs-stade-rennais-fc-1901-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 61,
-      "odds": "1.56",
-      "value": "+5%",
-      "probs": {
-        "home": 61,
-        "draw": 21,
-        "away": 19
-      },
-      "xg": {
-        "home": "1.87",
-        "away": "0.90",
-        "total": "2.77"
-      },
-      "doubleChance": {
-        "12": 79,
-        "1X": 81,
-        "X2": 39
-      },
-      "overUnder": {
-        "over2_5": 52,
-        "under2_5": 48,
-        "oddsOver": "1.83",
-        "oddsUnder": "1.98"
-      },
-      "btts": {
-        "yes": 49,
-        "no": 51
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 13
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 13
-        },
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "2-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "ES Troyes AC vs Stade Rennais FC 1901: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:Toulouse FC:Angers SCO",
-      "slug": "toulouse-vs-angers-sco-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Toulouse",
-      "away": "Angers SCO",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 96,
-      "odds": "1.01",
-      "value": "+23%",
-      "probs": {
-        "home": 96,
-        "draw": 3,
-        "away": 1
-      },
-      "xg": {
-        "home": "4.20",
-        "away": "0.33",
-        "total": "4.53"
-      },
-      "doubleChance": {
-        "12": 97,
-        "1X": 97,
-        "X2": 4
-      },
-      "overUnder": {
-        "over2_5": 80,
-        "under2_5": 20,
-        "oddsOver": "1.19",
-        "oddsUnder": "4.75"
-      },
-      "btts": {
-        "yes": 27,
-        "no": 73
-      },
-      "correctScore": {
-        "score": "4-0",
-        "prob": 16
-      },
-      "topScores": [
-        {
-          "score": "4-0",
-          "prob": 16
-        },
-        {
-          "score": "3-0",
-          "prob": 15
-        },
-        {
-          "score": "5-0",
-          "prob": 14
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Toulouse vs Angers SCO: Dixon-Coles P(H)96% D3% A1% • xG 4.20-0.33 • most likely score 4-0 (16%) • Home Win confidence 96% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:AS Monaco FC:OGC Nice",
-      "slug": "as-monaco-vs-ogc-nice-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 65,
-      "odds": "1.47",
-      "value": "+7%",
-      "probs": {
-        "home": 65,
-        "draw": 20,
-        "away": 16
-      },
-      "xg": {
-        "home": "1.91",
-        "away": "0.79",
-        "total": "2.70"
-      },
-      "doubleChance": {
-        "12": 80,
-        "1X": 84,
-        "X2": 35
-      },
-      "overUnder": {
-        "over2_5": 51,
-        "under2_5": 49,
-        "oddsOver": "1.86",
-        "oddsUnder": "1.94"
-      },
-      "btts": {
-        "yes": 46,
-        "no": 54
-      },
-      "correctScore": {
-        "score": "1-0",
-        "prob": 14
-      },
-      "topScores": [
-        {
-          "score": "1-0",
-          "prob": 14
-        },
-        {
-          "score": "2-0",
-          "prob": 12
-        },
-        {
-          "score": "2-1",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "AS Monaco vs OGC Nice: Dixon-Coles P(H)65% D20% A16% • xG 1.91-0.79 • most likely score 1-0 (14%) • Home Win confidence 65% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:Paris FC:Le Havre AC",
-      "slug": "paris-vs-le-havre-ac-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Paris",
-      "away": "Le Havre AC",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Away Win",
-      "sub": "2 • Full Time",
-      "conf": 41,
-      "odds": "2.32",
-      "value": "+0%",
-      "probs": {
-        "home": 35,
-        "draw": 24,
-        "away": 41
-      },
-      "xg": {
-        "home": "1.23",
-        "away": "1.37",
-        "total": "2.60"
-      },
-      "doubleChance": {
-        "12": 76,
-        "1X": 59,
-        "X2": 65
-      },
-      "overUnder": {
-        "over2_5": 48,
-        "under2_5": 52,
-        "oddsOver": "1.98",
-        "oddsUnder": "1.83"
-      },
-      "btts": {
-        "yes": 52,
-        "no": 48
-      },
-      "correctScore": {
-        "score": "1-1",
-        "prob": 12
-      },
-      "topScores": [
-        {
-          "score": "1-1",
-          "prob": 12
-        },
-        {
-          "score": "0-1",
-          "prob": 11
-        },
-        {
-          "score": "1-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Away +0.25",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Paris vs Le Havre AC: Dixon-Coles P(H)35% D24% A41% • xG 1.23-1.37 • most likely score 1-1 (12%) • Away Win confidence 41% • strengths from real standings",
-      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:FC Lorient:AJ Auxerre",
-      "slug": "fc-lorient-vs-aj-auxerre-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "FC Lorient",
-      "away": "AJ Auxerre",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 76,
-      "odds": "1.25",
-      "value": "+13%",
-      "probs": {
-        "home": 76,
-        "draw": 14,
-        "away": 10
-      },
-      "xg": {
-        "home": "2.50",
-        "away": "0.75",
-        "total": "3.25"
-      },
-      "doubleChance": {
-        "12": 86,
-        "1X": 90,
-        "X2": 24
-      },
-      "overUnder": {
-        "over2_5": 62,
-        "under2_5": 38,
-        "oddsOver": "1.53",
-        "oddsUnder": "2.50"
-      },
-      "btts": {
-        "yes": 48,
-        "no": 52
-      },
-      "correctScore": {
-        "score": "2-0",
-        "prob": 12
-      },
-      "topScores": [
-        {
-          "score": "2-0",
-          "prob": 12
-        },
-        {
-          "score": "1-0",
-          "prob": 10
-        },
-        {
-          "score": "3-0",
-          "prob": 10
-        }
-      ],
-      "asianHandicap": "Home -1.8",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "FC Lorient vs AJ Auxerre: Dixon-Coles P(H)76% D14% A10% • xG 2.50-0.75 • most likely score 2-0 (12%) • Home Win confidence 76% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
-    {
-      "id": "fr.1:2027-01-02:Lille OSC:RC Strasbourg Alsace",
-      "slug": "lille-osc-vs-rc-strasbourg-alsace-prediction",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "date": "2027-01-02",
-      "time": "15:00",
-      "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "3h to kickoff",
-      "home": "Lille OSC",
-      "away": "RC Strasbourg Alsace",
-      "league": "Ligue 1",
-      "code": "FL1",
-      "flag": "🇫🇷",
-      "status": "TIMED",
-      "pred": "Home Win",
-      "sub": "1 • Full Time",
-      "conf": 80,
-      "odds": "1.19",
-      "value": "+15%",
-      "probs": {
-        "home": 80,
-        "draw": 12,
-        "away": 8
-      },
-      "xg": {
-        "home": "2.89",
-        "away": "0.79",
-        "total": "3.68"
-      },
-      "doubleChance": {
-        "12": 88,
-        "1X": 92,
-        "X2": 20
-      },
-      "overUnder": {
-        "over2_5": 70,
-        "under2_5": 30,
-        "oddsOver": "1.36",
-        "oddsUnder": "3.17"
-      },
-      "btts": {
-        "yes": 51,
-        "no": 49
-      },
-      "correctScore": {
-        "score": "2-0",
-        "prob": 11
-      },
-      "topScores": [
-        {
-          "score": "2-0",
-          "prob": 11
-        },
-        {
-          "score": "3-0",
-          "prob": 10
-        },
-        {
-          "score": "2-1",
-          "prob": 9
-        }
-      ],
-      "asianHandicap": "Home -2.0",
-      "form": {
-        "home": null,
-        "away": null
-      },
-      "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Lille OSC vs RC Strasbourg Alsace: Dixon-Coles P(H)80% D12% A8% • xG 2.89-0.79 • most likely score 2-0 (11%) • Home Win confidence 80% • strengths from real standings",
-      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
-      "model": "Dixon-Coles + Elo",
-      "locked": false
-    },
     {
       "id": "en.1:2027-01-03:Chelsea FC:Newcastle United FC",
       "slug": "chelsea-vs-newcastle-united-prediction",
@@ -1108,7 +13,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Chelsea",
       "away": "Newcastle United",
       "league": "Premier League",
@@ -1118,7 +23,7 @@
       "pred": "Home Win",
       "sub": "1 • Full Time",
       "conf": 68,
-      "odds": "1.39",
+      "odds": "1.40",
       "value": "+9%",
       "probs": {
         "home": 68,
@@ -1126,9 +31,9 @@
         "away": 16
       },
       "xg": {
-        "home": "2.63",
-        "away": "1.18",
-        "total": "3.81"
+        "home": "2.57",
+        "away": "1.16",
+        "total": "3.73"
       },
       "doubleChance": {
         "12": 84,
@@ -1136,14 +41,14 @@
         "X2": 32
       },
       "overUnder": {
-        "over2_5": 73,
-        "under2_5": 27,
-        "oddsOver": "1.30",
-        "oddsUnder": "3.52"
+        "over2_5": 72,
+        "under2_5": 28,
+        "oddsOver": "1.32",
+        "oddsUnder": "3.39"
       },
       "btts": {
-        "yes": 64,
-        "no": 36
+        "yes": 63,
+        "no": 37
       },
       "correctScore": {
         "score": "2-1",
@@ -1155,11 +60,11 @@
           "prob": 9
         },
         {
-          "score": "3-1",
+          "score": "2-0",
           "prob": 8
         },
         {
-          "score": "2-0",
+          "score": "3-1",
           "prob": 8
         }
       ],
@@ -1169,7 +74,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Chelsea vs Newcastle United: Dixon-Coles P(H)68% D16% A16% • xG 2.63-1.18 • most likely score 2-1 (9%) • Home Win confidence 68% • strengths from real standings",
+      "whyWin": "Chelsea vs Newcastle United: Dixon-Coles P(H)68% D16% A16% • xG 2.57-1.16 • most likely score 2-1 (9%) • Home Win confidence 68% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1181,7 +86,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Manchester City",
       "away": "Tottenham Hotspur",
       "league": "Premier League",
@@ -1190,29 +95,29 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 86,
+      "conf": 85,
       "odds": "1.11",
       "value": "+18%",
       "probs": {
-        "home": 86,
-        "draw": 10,
+        "home": 85,
+        "draw": 11,
         "away": 4
       },
       "xg": {
-        "home": "2.67",
+        "home": "2.62",
         "away": "0.38",
-        "total": "3.05"
+        "total": "3.00"
       },
       "doubleChance": {
-        "12": 90,
+        "12": 89,
         "1X": 96,
-        "X2": 14
+        "X2": 15
       },
       "overUnder": {
-        "over2_5": 58,
-        "under2_5": 42,
-        "oddsOver": "1.64",
-        "oddsUnder": "2.26"
+        "over2_5": 57,
+        "under2_5": 43,
+        "oddsOver": "1.67",
+        "oddsUnder": "2.21"
       },
       "btts": {
         "yes": 29,
@@ -1233,7 +138,7 @@
         },
         {
           "score": "1-0",
-          "prob": 13
+          "prob": 14
         }
       ],
       "asianHandicap": "Home -2.0",
@@ -1242,7 +147,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Manchester City vs Tottenham Hotspur: Dixon-Coles P(H)86% D10% A4% • xG 2.67-0.38 • most likely score 2-0 (17%) • Home Win confidence 86% • strengths from real standings",
+      "whyWin": "Manchester City vs Tottenham Hotspur: Dixon-Coles P(H)85% D11% A4% • xG 2.62-0.38 • most likely score 2-0 (17%) • Home Win confidence 85% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1254,7 +159,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Real Madrid CF",
       "away": "Getafe CF",
       "league": "La Liga",
@@ -1327,7 +232,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Real Sociedad de Fútbol",
       "away": "CA Osasuna",
       "league": "La Liga",
@@ -1346,8 +251,8 @@
       },
       "xg": {
         "home": "1.37",
-        "away": "1.01",
-        "total": "2.38"
+        "away": "1.02",
+        "total": "2.39"
       },
       "doubleChance": {
         "12": 75,
@@ -1355,14 +260,14 @@
         "X2": 54
       },
       "overUnder": {
-        "over2_5": 42,
-        "under2_5": 58,
-        "oddsOver": "2.26",
-        "oddsUnder": "1.64"
+        "over2_5": 43,
+        "under2_5": 57,
+        "oddsOver": "2.21",
+        "oddsUnder": "1.67"
       },
       "btts": {
-        "yes": 46,
-        "no": 54
+        "yes": 47,
+        "no": 53
       },
       "correctScore": {
         "score": "1-0",
@@ -1388,7 +293,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Real Sociedad de Fútbol vs CA Osasuna: Dixon-Coles P(H)46% D25% A29% • xG 1.37-1.01 • most likely score 1-0 (14%) • Home Win confidence 46% • strengths from real standings",
+      "whyWin": "Real Sociedad de Fútbol vs CA Osasuna: Dixon-Coles P(H)46% D25% A29% • xG 1.37-1.02 • most likely score 1-0 (14%) • Home Win confidence 46% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1400,7 +305,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Levante UD",
       "away": "Valencia CF",
       "league": "La Liga",
@@ -1409,42 +314,42 @@
       "status": "TIMED",
       "pred": "Home Win",
       "sub": "1 • Full Time",
-      "conf": 37,
-      "odds": "2.57",
+      "conf": 36,
+      "odds": "2.60",
       "value": "+0%",
       "probs": {
-        "home": 37,
-        "draw": 29,
-        "away": 34
+        "home": 36,
+        "draw": 30,
+        "away": 33
       },
       "xg": {
-        "home": "1.01",
-        "away": "0.95",
-        "total": "1.96"
+        "home": "0.96",
+        "away": "0.90",
+        "total": "1.86"
       },
       "doubleChance": {
-        "12": 71,
-        "1X": 66,
-        "X2": 63
+        "12": 70,
+        "1X": 67,
+        "X2": 64
       },
       "overUnder": {
-        "over2_5": 31,
-        "under2_5": 69,
-        "oddsOver": "3.06",
-        "oddsUnder": "1.38"
+        "over2_5": 28,
+        "under2_5": 72,
+        "oddsOver": "3.39",
+        "oddsUnder": "1.32"
       },
       "btts": {
-        "yes": 38,
-        "no": 62
+        "yes": 35,
+        "no": 65
       },
       "correctScore": {
         "score": "1-0",
-        "prob": 15
+        "prob": 16
       },
       "topScores": [
         {
           "score": "1-0",
-          "prob": 15
+          "prob": 16
         },
         {
           "score": "0-1",
@@ -1452,7 +357,7 @@
         },
         {
           "score": "0-0",
-          "prob": 13
+          "prob": 15
         }
       ],
       "asianHandicap": "Level (0)",
@@ -1461,7 +366,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Levante UD vs Valencia CF: Dixon-Coles P(H)37% D29% A34% • xG 1.01-0.95 • most likely score 1-0 (15%) • Home Win confidence 37% • strengths from real standings",
+      "whyWin": "Levante UD vs Valencia CF: Dixon-Coles P(H)36% D30% A33% • xG 0.96-0.90 • most likely score 1-0 (16%) • Home Win confidence 36% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1473,7 +378,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Real Racing Club de Santander",
       "away": "Athletic Club",
       "league": "La Liga",
@@ -1491,9 +396,9 @@
         "away": 57
       },
       "xg": {
-        "home": "0.80",
-        "away": "1.60",
-        "total": "2.40"
+        "home": "0.81",
+        "away": "1.61",
+        "total": "2.42"
       },
       "doubleChance": {
         "12": 77,
@@ -1534,7 +439,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Real Racing Club de Santander vs Athletic Club: Dixon-Coles P(H)20% D23% A57% • xG 0.80-1.60 • most likely score 0-1 (15%) • Away Win confidence 57% • strengths from real standings",
+      "whyWin": "Real Racing Club de Santander vs Athletic Club: Dixon-Coles P(H)20% D23% A57% • xG 0.81-1.61 • most likely score 0-1 (15%) • Away Win confidence 57% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1546,7 +451,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Málaga CF",
       "away": "Elche CF",
       "league": "La Liga",
@@ -1556,28 +461,28 @@
       "pred": "Home Win",
       "sub": "1 • Full Time",
       "conf": 50,
-      "odds": "1.92",
+      "odds": "1.91",
       "value": "+0%",
       "probs": {
         "home": 50,
-        "draw": 26,
+        "draw": 25,
         "away": 25
       },
       "xg": {
-        "home": "1.38",
+        "home": "1.39",
         "away": "0.88",
-        "total": "2.26"
+        "total": "2.27"
       },
       "doubleChance": {
-        "12": 74,
+        "12": 75,
         "1X": 75,
         "X2": 50
       },
       "overUnder": {
-        "over2_5": 39,
-        "under2_5": 61,
-        "oddsOver": "2.44",
-        "oddsUnder": "1.56"
+        "over2_5": 40,
+        "under2_5": 60,
+        "oddsOver": "2.38",
+        "oddsUnder": "1.58"
       },
       "btts": {
         "yes": 43,
@@ -1607,7 +512,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Málaga CF vs Elche CF: Dixon-Coles P(H)50% D26% A25% • xG 1.38-0.88 • most likely score 1-0 (15%) • Home Win confidence 50% • strengths from real standings",
+      "whyWin": "Málaga CF vs Elche CF: Dixon-Coles P(H)50% D25% A25% • xG 1.39-0.88 • most likely score 1-0 (15%) • Home Win confidence 50% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1619,7 +524,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "Real Betis Balompié",
       "away": "Deportivo Alavés",
       "league": "La Liga",
@@ -1637,9 +542,9 @@
         "away": 48
       },
       "xg": {
-        "home": "1.08",
-        "away": "1.52",
-        "total": "2.60"
+        "home": "1.09",
+        "away": "1.53",
+        "total": "2.62"
       },
       "doubleChance": {
         "12": 76,
@@ -1647,10 +552,10 @@
         "X2": 72
       },
       "overUnder": {
-        "over2_5": 48,
-        "under2_5": 52,
-        "oddsOver": "1.98",
-        "oddsUnder": "1.83"
+        "over2_5": 49,
+        "under2_5": 51,
+        "oddsOver": "1.94",
+        "oddsUnder": "1.86"
       },
       "btts": {
         "yes": 51,
@@ -1680,7 +585,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Real Betis Balompié vs Deportivo Alavés: Dixon-Coles P(H)28% D24% A48% • xG 1.08-1.52 • most likely score 0-1 (12%) • Away Win confidence 48% • strengths from real standings",
+      "whyWin": "Real Betis Balompié vs Deportivo Alavés: Dixon-Coles P(H)28% D24% A48% • xG 1.09-1.53 • most likely score 0-1 (12%) • Away Win confidence 48% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1692,7 +597,7 @@
       "date": "2027-01-03",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "27h to kickoff",
+      "countdown": "20h to kickoff",
       "home": "RC Celta de Vigo",
       "away": "RC Deportivo La Coruña",
       "league": "La Liga",
@@ -1755,6 +660,1028 @@
       "injuries": "Lineups confirmed ~1h before kickoff",
       "whyWin": "RC Celta de Vigo vs RC Deportivo La Coruña: Dixon-Coles P(H)89% D8% A3% • xG 3.32-0.51 • most likely score 3-0 (14%) • Home Win confidence 89% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:RCD Espanyol de Barcelona:FC Barcelona",
+      "slug": "rcd-espanyol-de-barcelona-vs-fc-barcelona-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "FC Barcelona",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 53,
+      "odds": "1.78",
+      "value": "+2%",
+      "probs": {
+        "home": 23,
+        "draw": 23,
+        "away": 53
+      },
+      "xg": {
+        "home": "0.92",
+        "away": "1.57",
+        "total": "2.49"
+      },
+      "doubleChance": {
+        "12": 77,
+        "1X": 47,
+        "X2": 77
+      },
+      "overUnder": {
+        "over2_5": 45,
+        "under2_5": 55,
+        "oddsOver": "2.11",
+        "oddsUnder": "1.73"
+      },
+      "btts": {
+        "yes": 47,
+        "no": 53
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 14
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 14
+        },
+        {
+          "score": "1-1",
+          "prob": 11
+        },
+        {
+          "score": "0-2",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Away +0.75",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "RCD Espanyol de Barcelona vs FC Barcelona: Dixon-Coles P(H)23% D23% A53% • xG 0.92-1.57 • most likely score 0-1 (14%) • Away Win confidence 53% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Villarreal CF:Sevilla FC",
+      "slug": "villarreal-cf-vs-sevilla-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Villarreal CF",
+      "away": "Sevilla",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 75,
+      "odds": "1.26",
+      "value": "+13%",
+      "probs": {
+        "home": 75,
+        "draw": 15,
+        "away": 10
+      },
+      "xg": {
+        "home": "2.34",
+        "away": "0.67",
+        "total": "3.01"
+      },
+      "doubleChance": {
+        "12": 85,
+        "1X": 90,
+        "X2": 25
+      },
+      "overUnder": {
+        "over2_5": 57,
+        "under2_5": 43,
+        "oddsOver": "1.67",
+        "oddsUnder": "2.21"
+      },
+      "btts": {
+        "yes": 43,
+        "no": 57
+      },
+      "correctScore": {
+        "score": "2-0",
+        "prob": 14
+      },
+      "topScores": [
+        {
+          "score": "2-0",
+          "prob": 14
+        },
+        {
+          "score": "1-0",
+          "prob": 12
+        },
+        {
+          "score": "3-0",
+          "prob": 11
+        }
+      ],
+      "asianHandicap": "Home -1.8",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Villarreal CF vs Sevilla: Dixon-Coles P(H)75% D15% A10% • xG 2.34-0.67 • most likely score 2-0 (14%) • Home Win confidence 75% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Rayo Vallecano de Madrid:Club Atlético de Madrid",
+      "slug": "rayo-vallecano-de-madrid-vs-club-atletico-de-madrid-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Club Atlético de Madrid",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
+      "probs": {
+        "home": 61,
+        "draw": 21,
+        "away": 19
+      },
+      "xg": {
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
+      },
+      "doubleChance": {
+        "12": 79,
+        "1X": 81,
+        "X2": 39
+      },
+      "overUnder": {
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
+      },
+      "btts": {
+        "yes": 49,
+        "no": 51
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Rayo Vallecano de Madrid vs Club Atlético de Madrid: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:Udinese Calcio:Atalanta BC",
+      "slug": "udinese-calcio-vs-atalanta-bc-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Udinese Calcio",
+      "away": "Atalanta BC",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
+      "probs": {
+        "home": 61,
+        "draw": 21,
+        "away": 19
+      },
+      "xg": {
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
+      },
+      "doubleChance": {
+        "12": 79,
+        "1X": 81,
+        "X2": 39
+      },
+      "overUnder": {
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
+      },
+      "btts": {
+        "yes": 49,
+        "no": 51
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Udinese Calcio vs Atalanta BC: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:Como 1907:US Lecce",
+      "slug": "como-1907-vs-us-lecce-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Como 1907",
+      "away": "US Lecce",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 41,
+      "odds": "2.32",
+      "value": "+0%",
+      "probs": {
+        "home": 35,
+        "draw": 24,
+        "away": 41
+      },
+      "xg": {
+        "home": "1.23",
+        "away": "1.37",
+        "total": "2.60"
+      },
+      "doubleChance": {
+        "12": 76,
+        "1X": 59,
+        "X2": 65
+      },
+      "overUnder": {
+        "over2_5": 48,
+        "under2_5": 52,
+        "oddsOver": "1.98",
+        "oddsUnder": "1.83"
+      },
+      "btts": {
+        "yes": 52,
+        "no": 48
+      },
+      "correctScore": {
+        "score": "1-1",
+        "prob": 12
+      },
+      "topScores": [
+        {
+          "score": "1-1",
+          "prob": 12
+        },
+        {
+          "score": "0-1",
+          "prob": 11
+        },
+        {
+          "score": "1-0",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Away +0.25",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Como 1907 vs US Lecce: Dixon-Coles P(H)35% D24% A41% • xG 1.23-1.37 • most likely score 1-1 (12%) • Away Win confidence 41% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:AS Roma:Frosinone Calcio",
+      "slug": "as-roma-vs-frosinone-calcio-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "AS Roma",
+      "away": "Frosinone Calcio",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 96,
+      "odds": "1.01",
+      "value": "+23%",
+      "probs": {
+        "home": 96,
+        "draw": 3,
+        "away": 1
+      },
+      "xg": {
+        "home": "4.20",
+        "away": "0.30",
+        "total": "4.50"
+      },
+      "doubleChance": {
+        "12": 97,
+        "1X": 97,
+        "X2": 4
+      },
+      "overUnder": {
+        "over2_5": 80,
+        "under2_5": 20,
+        "oddsOver": "1.19",
+        "oddsUnder": "4.75"
+      },
+      "btts": {
+        "yes": 25,
+        "no": 75
+      },
+      "correctScore": {
+        "score": "4-0",
+        "prob": 17
+      },
+      "topScores": [
+        {
+          "score": "4-0",
+          "prob": 17
+        },
+        {
+          "score": "3-0",
+          "prob": 16
+        },
+        {
+          "score": "5-0",
+          "prob": 14
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "AS Roma vs Frosinone Calcio: Dixon-Coles P(H)96% D3% A1% • xG 4.20-0.30 • most likely score 4-0 (17%) • Home Win confidence 96% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:Parma Calcio 1913:SSC Napoli",
+      "slug": "parma-calcio-1913-vs-ssc-napoli-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Parma Calcio 1913",
+      "away": "SSC Napoli",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 76,
+      "odds": "1.25",
+      "value": "+13%",
+      "probs": {
+        "home": 9,
+        "draw": 15,
+        "away": 76
+      },
+      "xg": {
+        "home": "0.69",
+        "away": "2.43",
+        "total": "3.12"
+      },
+      "doubleChance": {
+        "12": 85,
+        "1X": 24,
+        "X2": 91
+      },
+      "overUnder": {
+        "over2_5": 60,
+        "under2_5": 40,
+        "oddsOver": "1.58",
+        "oddsUnder": "2.38"
+      },
+      "btts": {
+        "yes": 45,
+        "no": 55
+      },
+      "correctScore": {
+        "score": "0-2",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "0-2",
+          "prob": 13
+        },
+        {
+          "score": "0-1",
+          "prob": 11
+        },
+        {
+          "score": "0-3",
+          "prob": 11
+        }
+      ],
+      "asianHandicap": "Away +1.8",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Parma Calcio 1913 vs SSC Napoli: Dixon-Coles P(H)9% D15% A76% • xG 0.69-2.43 • most likely score 0-2 (13%) • Away Win confidence 76% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:Cagliari Calcio:Genoa CFC",
+      "slug": "cagliari-calcio-vs-genoa-c-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Cagliari Calcio",
+      "away": "Genoa C",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
+      "probs": {
+        "home": 61,
+        "draw": 21,
+        "away": 19
+      },
+      "xg": {
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
+      },
+      "doubleChance": {
+        "12": 79,
+        "1X": 81,
+        "X2": 39
+      },
+      "overUnder": {
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
+      },
+      "btts": {
+        "yes": 49,
+        "no": 51
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Cagliari Calcio vs Genoa C: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:Torino FC:Venezia FC",
+      "slug": "torino-vs-venezia-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Torino",
+      "away": "Venezia",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 84,
+      "odds": "1.13",
+      "value": "+17%",
+      "probs": {
+        "home": 84,
+        "draw": 12,
+        "away": 4
+      },
+      "xg": {
+        "home": "2.37",
+        "away": "0.31",
+        "total": "2.68"
+      },
+      "doubleChance": {
+        "12": 88,
+        "1X": 96,
+        "X2": 16
+      },
+      "overUnder": {
+        "over2_5": 50,
+        "under2_5": 50,
+        "oddsOver": "1.90",
+        "oddsUnder": "1.90"
+      },
+      "btts": {
+        "yes": 24,
+        "no": 76
+      },
+      "correctScore": {
+        "score": "2-0",
+        "prob": 19
+      },
+      "topScores": [
+        {
+          "score": "2-0",
+          "prob": 19
+        },
+        {
+          "score": "1-0",
+          "prob": 17
+        },
+        {
+          "score": "3-0",
+          "prob": 15
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Torino vs Venezia: Dixon-Coles P(H)84% D12% A4% • xG 2.37-0.31 • most likely score 2-0 (19%) • Home Win confidence 84% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:AC Monza:AC Milan",
+      "slug": "ac-monza-vs-ac-milan-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 68,
+      "odds": "1.39",
+      "value": "+9%",
+      "probs": {
+        "home": 13,
+        "draw": 19,
+        "away": 68
+      },
+      "xg": {
+        "home": "0.69",
+        "away": "1.98",
+        "total": "2.67"
+      },
+      "doubleChance": {
+        "12": 81,
+        "1X": 32,
+        "X2": 87
+      },
+      "overUnder": {
+        "over2_5": 50,
+        "under2_5": 50,
+        "oddsOver": "1.90",
+        "oddsUnder": "1.90"
+      },
+      "btts": {
+        "yes": 42,
+        "no": 58
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 15
+        },
+        {
+          "score": "0-2",
+          "prob": 14
+        },
+        {
+          "score": "1-2",
+          "prob": 9
+        }
+      ],
+      "asianHandicap": "Away +1.3",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "AC Monza vs AC Milan: Dixon-Coles P(H)13% D19% A68% • xG 0.69-1.98 • most likely score 0-1 (15%) • Away Win confidence 68% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:FC Internazionale Milano:US Sassuolo Calcio",
+      "slug": "fc-internazionale-milano-vs-us-sassuolo-calcio-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "FC Internazionale Milano",
+      "away": "US Sassuolo Calcio",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 61,
+      "odds": "1.56",
+      "value": "+5%",
+      "probs": {
+        "home": 61,
+        "draw": 21,
+        "away": 19
+      },
+      "xg": {
+        "home": "1.87",
+        "away": "0.90",
+        "total": "2.77"
+      },
+      "doubleChance": {
+        "12": 79,
+        "1X": 81,
+        "X2": 39
+      },
+      "overUnder": {
+        "over2_5": 52,
+        "under2_5": 48,
+        "oddsOver": "1.83",
+        "oddsUnder": "1.98"
+      },
+      "btts": {
+        "yes": 49,
+        "no": 51
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "2-0",
+          "prob": 11
+        },
+        {
+          "score": "2-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -1.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "FC Internazionale Milano vs US Sassuolo Calcio: Dixon-Coles P(H)61% D21% A19% • xG 1.87-0.90 • most likely score 1-0 (13%) • Home Win confidence 61% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:Bologna FC 1909:Juventus FC",
+      "slug": "bologna-fc-1909-vs-juventus-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Bologna FC 1909",
+      "away": "Juventus",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 82,
+      "odds": "1.16",
+      "value": "+16%",
+      "probs": {
+        "home": 6,
+        "draw": 12,
+        "away": 82
+      },
+      "xg": {
+        "home": "0.48",
+        "away": "2.53",
+        "total": "3.01"
+      },
+      "doubleChance": {
+        "12": 88,
+        "1X": 18,
+        "X2": 94
+      },
+      "overUnder": {
+        "over2_5": 57,
+        "under2_5": 43,
+        "oddsOver": "1.67",
+        "oddsUnder": "2.21"
+      },
+      "btts": {
+        "yes": 35,
+        "no": 65
+      },
+      "correctScore": {
+        "score": "0-2",
+        "prob": 16
+      },
+      "topScores": [
+        {
+          "score": "0-2",
+          "prob": 16
+        },
+        {
+          "score": "0-3",
+          "prob": 13
+        },
+        {
+          "score": "0-1",
+          "prob": 13
+        }
+      ],
+      "asianHandicap": "Away +2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Bologna FC 1909 vs Juventus: Dixon-Coles P(H)6% D12% A82% • xG 0.48-2.53 • most likely score 0-2 (16%) • Away Win confidence 82% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "it.1:2027-01-03:ACF Fiorentina:SS Lazio",
+      "slug": "acf-fiorentina-vs-ss-lazio-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "league": "Serie A",
+      "code": "SA",
+      "flag": "🇮🇹",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 56,
+      "odds": "1.69",
+      "value": "+3%",
+      "probs": {
+        "home": 56,
+        "draw": 22,
+        "away": 22
+      },
+      "xg": {
+        "home": "1.74",
+        "away": "0.97",
+        "total": "2.71"
+      },
+      "doubleChance": {
+        "12": 78,
+        "1X": 78,
+        "X2": 44
+      },
+      "overUnder": {
+        "over2_5": 51,
+        "under2_5": 49,
+        "oddsOver": "1.86",
+        "oddsUnder": "1.94"
+      },
+      "btts": {
+        "yes": 50,
+        "no": 50
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 13
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 13
+        },
+        {
+          "score": "1-1",
+          "prob": 10
+        },
+        {
+          "score": "2-0",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -0.75",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "ACF Fiorentina vs SS Lazio: Dixon-Coles P(H)56% D22% A22% • xG 1.74-0.97 • most likely score 1-0 (13%) • Home Win confidence 56% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "fr.1:2027-01-03:Racing Club de Lens:Paris Saint-Germain FC",
+      "slug": "racing-club-de-lens-vs-paris-saint-germain-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "20h to kickoff",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain",
+      "league": "Ligue 1",
+      "code": "FL1",
+      "flag": "🇫🇷",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 42,
+      "odds": "2.27",
+      "value": "+0%",
+      "probs": {
+        "home": 34,
+        "draw": 24,
+        "away": 42
+      },
+      "xg": {
+        "home": "1.21",
+        "away": "1.39",
+        "total": "2.60"
+      },
+      "doubleChance": {
+        "12": 76,
+        "1X": 58,
+        "X2": 66
+      },
+      "overUnder": {
+        "over2_5": 48,
+        "under2_5": 52,
+        "oddsOver": "1.98",
+        "oddsUnder": "1.83"
+      },
+      "btts": {
+        "yes": 52,
+        "no": 48
+      },
+      "correctScore": {
+        "score": "1-1",
+        "prob": 12
+      },
+      "topScores": [
+        {
+          "score": "1-1",
+          "prob": 12
+        },
+        {
+          "score": "0-1",
+          "prob": 11
+        },
+        {
+          "score": "1-0",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Away +0.25",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Racing Club de Lens vs Paris Saint-Germain: Dixon-Coles P(H)34% D24% A42% • xG 1.21-1.39 • most likely score 1-1 (12%) • Away Win confidence 42% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
     }
@@ -2363,47 +2290,47 @@
   ],
   "news": [
     {
-      "title": "Disney+ to show every LaLiga match in UK and Ireland",
-      "league": "La Liga",
-      "time": "2h ago",
-      "published": "2027-01-02T08:49:49.000Z",
-      "excerpt": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "title": "Nicol can't believe Liverpool haven't offered Alexis Mac Allister a new deal",
       "league": "Premier League",
-      "time": "11h ago",
-      "published": "2027-01-01T23:31:33.000Z",
-      "excerpt": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land ",
+      "time": "0h ago",
+      "published": "2027-01-02T17:42:27.000Z",
+      "excerpt": "Steve Nicol shares his disbelief at Liverpool's decision to not offer Alexis Mac Allister a new contract, after the midfielder's match-winni",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50946090/nicol-believe-liverpool-offered-alexis-mac-allister-new-deal",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0102/dm_270102_Nicol_cant_believe_Liverpool_havent_offered_Alexis_Mac_Allister_a_new_deal/dm_270102_Nicol_cant_believe_Liverpool_havent_offered_Alexis_Mac_Allister_a_new_deal.jpg",
       "category": "football"
     },
     {
-      "title": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
-      "league": "Premier League",
-      "time": "11h ago",
-      "published": "2027-01-01T23:28:02.000Z",
-      "excerpt": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+      "title": "Lazio's unbeaten run ends as Serie A leaders fall to shock 5-2 loss at Fiorentina",
       "league": "Serie A",
-      "time": "18h ago",
-      "published": "2027-01-01T16:19:58.000Z",
-      "excerpt": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent ",
+      "time": "0h ago",
+      "published": "2027-01-02T17:35:50.000Z",
+      "excerpt": "Serie A leader Lazio fell to their first defeat of the season in a 5-2 loss at Fiorentina on Saturday, bringing an end to the last remaining",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/soccer/story/_/id/50945960/lazio-fiorentina-serie-a",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766523_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Nicol: Saka's return huge to aid Arsenal's 'struggling' attack",
+      "league": "Premier League",
+      "time": "0h ago",
+      "published": "2027-01-02T17:31:32.000Z",
+      "excerpt": "Steve Nicol discusses the importance of Bukayo Saka for Arsenal, after the forward returned to the pitch in their 2-0 win over Ipswich Town.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50946029/saka-return-huge-aid-arsenal-struggling-attack",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0102/dm_270102_Nicol_Sakas_return_huge_to_aid_Arsenals_struggling_attack/dm_270102_Nicol_Sakas_return_huge_to_aid_Arsenals_struggling_attack.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Levante vs. Valencia - Game Highlights",
+      "league": "La Liga",
+      "time": "0h ago",
+      "published": "2027-01-02T17:19:32.000Z",
+      "excerpt": "Watch the Game Highlights from Levante vs. Valencia, 01/02/2027",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50945953/levante-vs-valencia-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0102/680d84c5-868f-4bd9-b141-03ef584e51c8/680d84c5-868f-4bd9-b141-03ef584e51c8.jpg",
       "category": "football"
     }
   ],
