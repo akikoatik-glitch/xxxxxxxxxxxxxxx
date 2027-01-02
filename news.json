@@ -1,10 +1,21 @@
 {
-  "lastUpdate": "2027-01-02T02:33:26.973Z",
+  "lastUpdate": "2027-01-02T11:15:52.407Z",
   "news": [
+    {
+      "title": "Disney+ to show every LaLiga match in UK and Ireland",
+      "league": "La Liga",
+      "time": "2h ago",
+      "published": "2027-01-02T08:49:49.000Z",
+      "excerpt": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
+      "category": "football"
+    },
     {
       "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
       "league": "Premier League",
-      "time": "3h ago",
+      "time": "11h ago",
       "published": "2027-01-01T23:31:33.000Z",
       "excerpt": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land ",
       "source": "ESPN",
@@ -15,7 +26,7 @@
     {
       "title": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
       "league": "Premier League",
-      "time": "3h ago",
+      "time": "11h ago",
       "published": "2027-01-01T23:28:02.000Z",
       "excerpt": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
       "source": "ESPN",
@@ -26,7 +37,7 @@
     {
       "title": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
       "league": "Serie A",
-      "time": "10h ago",
+      "time": "18h ago",
       "published": "2027-01-01T16:19:58.000Z",
       "excerpt": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent ",
       "source": "ESPN",
@@ -37,7 +48,7 @@
     {
       "title": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
       "league": "La Liga",
-      "time": "17h ago",
+      "time": "01/01/2027",
       "published": "2027-01-01T08:47:39.000Z",
       "excerpt": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from ",
       "source": "ESPN",
@@ -47,8 +58,8 @@
     },
     {
       "title": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "league": "La Liga",
-      "time": "17h ago",
+      "league": "Champions League",
+      "time": "01/01/2027",
       "published": "2027-01-01T08:39:00.000Z",
       "excerpt": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 ",
       "source": "ESPN",
