@@ -1,10 +1,10 @@
 {
   "date": "2027-01-02",
-  "lastUpdate": "2027-01-01T21:14:30.040Z",
-  "predictionGenerated": "2027-01-01T21:14:30.040Z",
-  "dataTimestamp": "2027-01-01T21:14:27.268Z",
+  "lastUpdate": "2027-01-02T02:33:27.020Z",
+  "predictionGenerated": "2027-01-02T02:33:27.020Z",
+  "dataTimestamp": "2027-01-02T02:33:24.084Z",
   "dataFreshness": "fresh",
-  "source": "rolling 7-day pool (today:50+tomorrow:15+upcoming:30+fixtures:60)",
+  "source": "rolling 7-day pool (today:46+tomorrow:23+upcoming:30+fixtures:60)",
   "matches": [
     {
       "id": "en.1:2027-01-02:Brighton & Hove Albion FC:Manchester United FC",
@@ -13,7 +13,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
       "league": "Premier League",
@@ -31,9 +31,9 @@
         "away": 67
       },
       "xg": {
-        "home": "1.00",
-        "away": "2.29",
-        "total": "3.29"
+        "home": "0.99",
+        "away": "2.28",
+        "total": "3.27"
       },
       "doubleChance": {
         "12": 83,
@@ -74,7 +74,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Brighton & Hove Albion vs Manchester United: Dixon-Coles P(H)16% D17% A67% • xG 1.00-2.29 • most likely score 0-2 (10%) • Away Win confidence 67% • strengths from real standings",
+      "whyWin": "Brighton & Hove Albion vs Manchester United: Dixon-Coles P(H)16% D17% A67% • xG 0.99-2.28 • most likely score 0-2 (10%) • Away Win confidence 67% • strengths from real standings",
       "betExplain": "Bet: Away team wins ('2'). Underdog value.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -86,7 +86,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Brentford",
       "away": "Crystal Palace",
       "league": "Premier League",
@@ -104,9 +104,9 @@
         "away": 3
       },
       "xg": {
-        "home": "3.80",
-        "away": "0.58",
-        "total": "4.38"
+        "home": "3.78",
+        "away": "0.57",
+        "total": "4.35"
       },
       "doubleChance": {
         "12": 94,
@@ -120,8 +120,8 @@
         "oddsUnder": "4.52"
       },
       "btts": {
-        "yes": 43,
-        "no": 57
+        "yes": 42,
+        "no": 58
       },
       "correctScore": {
         "score": "3-0",
@@ -147,7 +147,7 @@
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Brentford vs Crystal Palace: Dixon-Coles P(H)91% D6% A3% • xG 3.80-0.58 • most likely score 3-0 (13%) • Home Win confidence 91% • strengths from real standings",
+      "whyWin": "Brentford vs Crystal Palace: Dixon-Coles P(H)91% D6% A3% • xG 3.78-0.57 • most likely score 3-0 (13%) • Home Win confidence 91% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -159,7 +159,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Arsenal",
       "away": "Ipswich Town",
       "league": "Premier League",
@@ -232,7 +232,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Sunderland A",
       "away": "Hull City A",
       "league": "Premier League",
@@ -305,7 +305,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Liverpool",
       "away": "Coventry City",
       "league": "Premier League",
@@ -378,7 +378,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Nottingham Forest",
       "away": "Fulham",
       "league": "Premier League",
@@ -396,9 +396,9 @@
         "away": 12
       },
       "xg": {
-        "home": "1.67",
+        "home": "1.66",
         "away": "0.53",
-        "total": "2.20"
+        "total": "2.19"
       },
       "doubleChance": {
         "12": 78,
@@ -406,10 +406,10 @@
         "X2": 34
       },
       "overUnder": {
-        "over2_5": 38,
-        "under2_5": 62,
-        "oddsOver": "2.50",
-        "oddsUnder": "1.53"
+        "over2_5": 37,
+        "under2_5": 63,
+        "oddsOver": "2.57",
+        "oddsUnder": "1.51"
       },
       "btts": {
         "yes": 33,
@@ -433,13 +433,13 @@
           "prob": 10
         }
       ],
-      "asianHandicap": "Home -1.3",
+      "asianHandicap": "Home -1.0",
       "form": {
         "home": null,
         "away": null
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
-      "whyWin": "Nottingham Forest vs Fulham: Dixon-Coles P(H)66% D22% A12% • xG 1.67-0.53 • most likely score 1-0 (19%) • Home Win confidence 66% • strengths from real standings",
+      "whyWin": "Nottingham Forest vs Fulham: Dixon-Coles P(H)66% D22% A12% • xG 1.66-0.53 • most likely score 1-0 (19%) • Home Win confidence 66% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -451,7 +451,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "AFC Bournemouth",
       "away": "Aston Villa",
       "league": "Premier League",
@@ -524,7 +524,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Le Mans",
       "away": "Olympique Lyonnais",
       "league": "Ligue 1",
@@ -597,7 +597,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Stade Brestois 29",
       "away": "Olympique de Marseille",
       "league": "Ligue 1",
@@ -670,7 +670,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "ES Troyes AC",
       "away": "Stade Rennais FC 1901",
       "league": "Ligue 1",
@@ -743,7 +743,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Toulouse",
       "away": "Angers SCO",
       "league": "Ligue 1",
@@ -816,7 +816,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "AS Monaco",
       "away": "OGC Nice",
       "league": "Ligue 1",
@@ -889,7 +889,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Paris",
       "away": "Le Havre AC",
       "league": "Ligue 1",
@@ -962,7 +962,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "FC Lorient",
       "away": "AJ Auxerre",
       "league": "Ligue 1",
@@ -1035,7 +1035,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "precise": "15:00 UTC • 16:00 CET",
-      "countdown": "17h to kickoff",
+      "countdown": "12h to kickoff",
       "home": "Lille OSC",
       "away": "RC Strasbourg Alsace",
       "league": "Ligue 1",
@@ -1097,6 +1097,663 @@
       },
       "injuries": "Lineups confirmed ~1h before kickoff",
       "whyWin": "Lille OSC vs RC Strasbourg Alsace: Dixon-Coles P(H)80% D12% A8% • xG 2.89-0.79 • most likely score 2-0 (11%) • Home Win confidence 80% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2027-01-03:Chelsea FC:Newcastle United FC",
+      "slug": "chelsea-vs-newcastle-united-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 68,
+      "odds": "1.39",
+      "value": "+9%",
+      "probs": {
+        "home": 68,
+        "draw": 16,
+        "away": 16
+      },
+      "xg": {
+        "home": "2.63",
+        "away": "1.18",
+        "total": "3.81"
+      },
+      "doubleChance": {
+        "12": 84,
+        "1X": 84,
+        "X2": 32
+      },
+      "overUnder": {
+        "over2_5": 73,
+        "under2_5": 27,
+        "oddsOver": "1.30",
+        "oddsUnder": "3.52"
+      },
+      "btts": {
+        "yes": 64,
+        "no": 36
+      },
+      "correctScore": {
+        "score": "2-1",
+        "prob": 9
+      },
+      "topScores": [
+        {
+          "score": "2-1",
+          "prob": 9
+        },
+        {
+          "score": "3-1",
+          "prob": 8
+        },
+        {
+          "score": "2-0",
+          "prob": 8
+        }
+      ],
+      "asianHandicap": "Home -1.5",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Chelsea vs Newcastle United: Dixon-Coles P(H)68% D16% A16% • xG 2.63-1.18 • most likely score 2-1 (9%) • Home Win confidence 68% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "en.1:2027-01-03:Manchester City FC:Tottenham Hotspur FC",
+      "slug": "manchester-city-vs-tottenham-hotspur-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "league": "Premier League",
+      "code": "PL",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 86,
+      "odds": "1.11",
+      "value": "+18%",
+      "probs": {
+        "home": 86,
+        "draw": 10,
+        "away": 4
+      },
+      "xg": {
+        "home": "2.67",
+        "away": "0.38",
+        "total": "3.05"
+      },
+      "doubleChance": {
+        "12": 90,
+        "1X": 96,
+        "X2": 14
+      },
+      "overUnder": {
+        "over2_5": 58,
+        "under2_5": 42,
+        "oddsOver": "1.64",
+        "oddsUnder": "2.26"
+      },
+      "btts": {
+        "yes": 29,
+        "no": 71
+      },
+      "correctScore": {
+        "score": "2-0",
+        "prob": 17
+      },
+      "topScores": [
+        {
+          "score": "2-0",
+          "prob": 17
+        },
+        {
+          "score": "3-0",
+          "prob": 15
+        },
+        {
+          "score": "1-0",
+          "prob": 13
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Manchester City vs Tottenham Hotspur: Dixon-Coles P(H)86% D10% A4% • xG 2.67-0.38 • most likely score 2-0 (17%) • Home Win confidence 86% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Real Madrid CF:Getafe CF",
+      "slug": "real-madrid-cf-vs-getafe-cf-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Real Madrid CF",
+      "away": "Getafe CF",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 95,
+      "odds": "1.01",
+      "value": "+22%",
+      "probs": {
+        "home": 95,
+        "draw": 4,
+        "away": 1
+      },
+      "xg": {
+        "home": "4.20",
+        "away": "0.40",
+        "total": "4.60"
+      },
+      "doubleChance": {
+        "12": 96,
+        "1X": 97,
+        "X2": 5
+      },
+      "overUnder": {
+        "over2_5": 81,
+        "under2_5": 19,
+        "oddsOver": "1.17",
+        "oddsUnder": "5.00"
+      },
+      "btts": {
+        "yes": 32,
+        "no": 68
+      },
+      "correctScore": {
+        "score": "4-0",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "4-0",
+          "prob": 15
+        },
+        {
+          "score": "3-0",
+          "prob": 14
+        },
+        {
+          "score": "5-0",
+          "prob": 13
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Real Madrid CF vs Getafe CF: Dixon-Coles P(H)95% D4% A1% • xG 4.20-0.40 • most likely score 4-0 (15%) • Home Win confidence 95% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Real Sociedad de Fútbol:CA Osasuna",
+      "slug": "real-sociedad-de-futbol-vs-ca-osasuna-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 46,
+      "odds": "2.07",
+      "value": "+0%",
+      "probs": {
+        "home": 46,
+        "draw": 25,
+        "away": 29
+      },
+      "xg": {
+        "home": "1.37",
+        "away": "1.01",
+        "total": "2.38"
+      },
+      "doubleChance": {
+        "12": 75,
+        "1X": 71,
+        "X2": 54
+      },
+      "overUnder": {
+        "over2_5": 42,
+        "under2_5": 58,
+        "oddsOver": "2.26",
+        "oddsUnder": "1.64"
+      },
+      "btts": {
+        "yes": 46,
+        "no": 54
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 14
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 14
+        },
+        {
+          "score": "1-1",
+          "prob": 12
+        },
+        {
+          "score": "0-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -0.25",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Real Sociedad de Fútbol vs CA Osasuna: Dixon-Coles P(H)46% D25% A29% • xG 1.37-1.01 • most likely score 1-0 (14%) • Home Win confidence 46% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Levante UD:Valencia CF",
+      "slug": "levante-ud-vs-valencia-cf-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 37,
+      "odds": "2.57",
+      "value": "+0%",
+      "probs": {
+        "home": 37,
+        "draw": 29,
+        "away": 34
+      },
+      "xg": {
+        "home": "1.01",
+        "away": "0.95",
+        "total": "1.96"
+      },
+      "doubleChance": {
+        "12": 71,
+        "1X": 66,
+        "X2": 63
+      },
+      "overUnder": {
+        "over2_5": 31,
+        "under2_5": 69,
+        "oddsOver": "3.06",
+        "oddsUnder": "1.38"
+      },
+      "btts": {
+        "yes": 38,
+        "no": 62
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 15
+        },
+        {
+          "score": "0-1",
+          "prob": 15
+        },
+        {
+          "score": "0-0",
+          "prob": 13
+        }
+      ],
+      "asianHandicap": "Level (0)",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Levante UD vs Valencia CF: Dixon-Coles P(H)37% D29% A34% • xG 1.01-0.95 • most likely score 1-0 (15%) • Home Win confidence 37% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Real Racing Club de Santander:Athletic Club",
+      "slug": "real-racing-club-de-santander-vs-athletic-club-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Real Racing Club de Santander",
+      "away": "Athletic Club",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 57,
+      "odds": "1.66",
+      "value": "+4%",
+      "probs": {
+        "home": 20,
+        "draw": 23,
+        "away": 57
+      },
+      "xg": {
+        "home": "0.80",
+        "away": "1.60",
+        "total": "2.40"
+      },
+      "doubleChance": {
+        "12": 77,
+        "1X": 43,
+        "X2": 80
+      },
+      "overUnder": {
+        "over2_5": 43,
+        "under2_5": 57,
+        "oddsOver": "2.21",
+        "oddsUnder": "1.67"
+      },
+      "btts": {
+        "yes": 43,
+        "no": 57
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 15
+        },
+        {
+          "score": "0-2",
+          "prob": 12
+        },
+        {
+          "score": "1-1",
+          "prob": 11
+        }
+      ],
+      "asianHandicap": "Away +0.75",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Real Racing Club de Santander vs Athletic Club: Dixon-Coles P(H)20% D23% A57% • xG 0.80-1.60 • most likely score 0-1 (15%) • Away Win confidence 57% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Málaga CF:Elche CF",
+      "slug": "malaga-cf-vs-elche-cf-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Málaga CF",
+      "away": "Elche CF",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 50,
+      "odds": "1.92",
+      "value": "+0%",
+      "probs": {
+        "home": 50,
+        "draw": 26,
+        "away": 25
+      },
+      "xg": {
+        "home": "1.38",
+        "away": "0.88",
+        "total": "2.26"
+      },
+      "doubleChance": {
+        "12": 74,
+        "1X": 75,
+        "X2": 50
+      },
+      "overUnder": {
+        "over2_5": 39,
+        "under2_5": 61,
+        "oddsOver": "2.44",
+        "oddsUnder": "1.56"
+      },
+      "btts": {
+        "yes": 43,
+        "no": 57
+      },
+      "correctScore": {
+        "score": "1-0",
+        "prob": 15
+      },
+      "topScores": [
+        {
+          "score": "1-0",
+          "prob": 15
+        },
+        {
+          "score": "1-1",
+          "prob": 12
+        },
+        {
+          "score": "0-1",
+          "prob": 10
+        }
+      ],
+      "asianHandicap": "Home -0.50",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Málaga CF vs Elche CF: Dixon-Coles P(H)50% D26% A25% • xG 1.38-0.88 • most likely score 1-0 (15%) • Home Win confidence 50% • strengths from real standings",
+      "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:Real Betis Balompié:Deportivo Alavés",
+      "slug": "real-betis-balompie-vs-deportivo-alaves-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "Real Betis Balompié",
+      "away": "Deportivo Alavés",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Away Win",
+      "sub": "2 • Full Time",
+      "conf": 48,
+      "odds": "1.97",
+      "value": "+0%",
+      "probs": {
+        "home": 28,
+        "draw": 24,
+        "away": 48
+      },
+      "xg": {
+        "home": "1.08",
+        "away": "1.52",
+        "total": "2.60"
+      },
+      "doubleChance": {
+        "12": 76,
+        "1X": 52,
+        "X2": 72
+      },
+      "overUnder": {
+        "over2_5": 48,
+        "under2_5": 52,
+        "oddsOver": "1.98",
+        "oddsUnder": "1.83"
+      },
+      "btts": {
+        "yes": 51,
+        "no": 49
+      },
+      "correctScore": {
+        "score": "0-1",
+        "prob": 12
+      },
+      "topScores": [
+        {
+          "score": "0-1",
+          "prob": 12
+        },
+        {
+          "score": "1-1",
+          "prob": 11
+        },
+        {
+          "score": "1-2",
+          "prob": 9
+        }
+      ],
+      "asianHandicap": "Away +0.50",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "Real Betis Balompié vs Deportivo Alavés: Dixon-Coles P(H)28% D24% A48% • xG 1.08-1.52 • most likely score 0-1 (12%) • Away Win confidence 48% • strengths from real standings",
+      "betExplain": "Bet: Away team wins ('2'). Underdog value.",
+      "model": "Dixon-Coles + Elo",
+      "locked": false
+    },
+    {
+      "id": "es.1:2027-01-03:RC Celta de Vigo:RC Deportivo La Coruña",
+      "slug": "rc-celta-de-vigo-vs-rc-deportivo-la-coruna-prediction",
+      "utcDate": "2027-01-03T15:00:00Z",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "precise": "15:00 UTC • 16:00 CET",
+      "countdown": "36h to kickoff",
+      "home": "RC Celta de Vigo",
+      "away": "RC Deportivo La Coruña",
+      "league": "La Liga",
+      "code": "PD",
+      "flag": "🇪🇸",
+      "status": "TIMED",
+      "pred": "Home Win",
+      "sub": "1 • Full Time",
+      "conf": 89,
+      "odds": "1.07",
+      "value": "+20%",
+      "probs": {
+        "home": 89,
+        "draw": 8,
+        "away": 3
+      },
+      "xg": {
+        "home": "3.32",
+        "away": "0.51",
+        "total": "3.83"
+      },
+      "doubleChance": {
+        "12": 92,
+        "1X": 97,
+        "X2": 11
+      },
+      "overUnder": {
+        "over2_5": 72,
+        "under2_5": 28,
+        "oddsOver": "1.32",
+        "oddsUnder": "3.39"
+      },
+      "btts": {
+        "yes": 38,
+        "no": 62
+      },
+      "correctScore": {
+        "score": "3-0",
+        "prob": 14
+      },
+      "topScores": [
+        {
+          "score": "3-0",
+          "prob": 14
+        },
+        {
+          "score": "2-0",
+          "prob": 13
+        },
+        {
+          "score": "4-0",
+          "prob": 12
+        }
+      ],
+      "asianHandicap": "Home -2.0",
+      "form": {
+        "home": null,
+        "away": null
+      },
+      "injuries": "Lineups confirmed ~1h before kickoff",
+      "whyWin": "RC Celta de Vigo vs RC Deportivo La Coruña: Dixon-Coles P(H)89% D8% A3% • xG 3.32-0.51 • most likely score 3-0 (14%) • Home Win confidence 89% • strengths from real standings",
       "betExplain": "Bet: Home team wins in 90 mins. Choose '1' in the 1X2 market.",
       "model": "Dixon-Coles + Elo",
       "locked": false
@@ -1706,9 +2363,31 @@
   ],
   "news": [
     {
+      "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2027-01-01T23:31:33.000Z",
+      "excerpt": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land ",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+      "category": "football"
+    },
+    {
+      "title": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
+      "league": "Premier League",
+      "time": "3h ago",
+      "published": "2027-01-01T23:28:02.000Z",
+      "excerpt": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL.jpg",
+      "category": "football"
+    },
+    {
       "title": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
       "league": "Serie A",
-      "time": "4h ago",
+      "time": "10h ago",
       "published": "2027-01-01T16:19:58.000Z",
       "excerpt": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent ",
       "source": "ESPN",
@@ -1717,31 +2396,9 @@
       "category": "football"
     },
     {
-      "title": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
-      "league": "Premier League",
-      "time": "5h ago",
-      "published": "2027-01-01T15:32:05.000Z",
-      "excerpt": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_PRESSER_Iraola_rules_Van_Dijk_out_of_Liverpools_clash_with_Coventry_2027_1_1/dm_270101_COM_SOC_PRESSER_Iraola_rules_Van_Dijk_out_of_Liverpools_clash_with_Coventry_2027_1_1.jpg",
-      "category": "football"
-    },
-    {
-      "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
-      "league": "Premier League",
-      "time": "8h ago",
-      "published": "2027-01-01T13:00:57.000Z",
-      "excerpt": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766206_1296x729_16-9.jpg",
-      "category": "football"
-    },
-    {
       "title": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
       "league": "La Liga",
-      "time": "12h ago",
+      "time": "17h ago",
       "published": "2027-01-01T08:47:39.000Z",
       "excerpt": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from ",
       "source": "ESPN",
